@@ -1,9 +1,4 @@
-import BookOpenIcon from 'phosphor-svelte/lib/BookOpenIcon';
-import ChartBarIcon from 'phosphor-svelte/lib/ChartBarIcon';
 import LeafIcon from 'phosphor-svelte/lib/LeafIcon';
-import ListIcon from 'phosphor-svelte/lib/ListIcon';
-import TextAaIcon from 'phosphor-svelte/lib/TextAaIcon';
-import TranslateIcon from 'phosphor-svelte/lib/TranslateIcon';
 import { m } from '$lib/paraglide/messages';
 import { transparencyEntries } from '$lib/transparency';
 
@@ -38,12 +33,3 @@ export function isCurrentPath(pathname: string, path: string): boolean {
 	if (path === '/') return pathname === '/';
 	return pathname === path || pathname.startsWith(`${path}/`);
 }
-
-/** 关于页的引擎流程，每格两行说明 */
-export const engineFlow: { icon: PhosphorIcon; title: Text; lines: [Text, Text] }[] = [
-	{ icon: TextAaIcon, title: m.flow_segment_title, lines: [m.flow_segment_1, m.flow_segment_2] },
-	{ icon: BookOpenIcon, title: m.flow_lookup_title, lines: [m.flow_lookup_1, m.flow_lookup_2] },
-	{ icon: ListIcon, title: m.flow_sentence_title, lines: [m.flow_sentence_1, m.flow_sentence_2] },
-	{ icon: ChartBarIcon, title: m.flow_rank_title, lines: [m.flow_rank_1, m.flow_rank_2] },
-	{ icon: TranslateIcon, title: m.flow_gloss_title, lines: [m.flow_gloss_1, m.flow_gloss_2] }
-];

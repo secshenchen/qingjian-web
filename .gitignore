@@ -12,6 +12,8 @@ node_modules
 /src/content/themes.json
 /src/content/themes
 /static/themes-assets
+# 关于页的 GitHub 贡献者列表（scripts/sync-contributors.mjs）
+/src/content/contributors.json
 # 公开说明页的同步产物（scripts/sync-transparency.mjs），内容只在私有仓库
 /src/content/transparency
 /static/transparency-assets

@@ -1,0 +1,913 @@
+[
+  {
+    "file": "00-n.png",
+    "input": "n",
+    "context": null,
+    "committed": null,
+    "marked": "n",
+    "cursor": 1,
+    "window": {
+      "preedit": [
+        [
+          "n",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 1,
+      "rows": [
+        {
+          "index": "1",
+          "text": "你",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "n",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "年",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "那",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "能",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/101",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "01-ni.png",
+    "input": "ni",
+    "context": null,
+    "committed": null,
+    "marked": "ni",
+    "cursor": 2,
+    "window": {
+      "preedit": [
+        [
+          "ni",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 2,
+      "rows": [
+        {
+          "index": "1",
+          "text": "你",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "Ni",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "尼",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "妮",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "拟",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/101",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "02-nib.png",
+    "input": "nib",
+    "context": null,
+    "committed": null,
+    "marked": "ni'b",
+    "cursor": 4,
+    "window": {
+      "preedit": [
+        [
+          "ni'b",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 4,
+      "rows": [
+        {
+          "index": "1",
+          "text": "nib",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "✒",
+          "annotation": [
+            [
+              "nib",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "🔏",
+          "annotation": [
+            [
+              "nib",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "你别",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "你比",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/80",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "03-nibi.png",
+    "input": "nibi",
+    "context": null,
+    "committed": null,
+    "marked": "ni'bi",
+    "cursor": 5,
+    "window": {
+      "preedit": [
+        [
+          "ni'bi",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 5,
+      "rows": [
+        {
+          "index": "1",
+          "text": "你比",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "溺毙",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "你别",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "你变",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "逆变",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/37",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "04-nibie.png",
+    "input": "nibie",
+    "context": null,
+    "committed": null,
+    "marked": "ni'bie",
+    "cursor": 6,
+    "window": {
+      "preedit": [
+        [
+          "ni'bie",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 6,
+      "rows": [
+        {
+          "index": "1",
+          "text": "你别",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "你别看",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "你别想",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "你别这样",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "你比",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/32",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "05-nibiew.png",
+    "input": "nibiew",
+    "context": null,
+    "committed": null,
+    "marked": "ni'bie'w",
+    "cursor": 8,
+    "window": {
+      "preedit": [
+        [
+          "ni'bie'w",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 8,
+      "rows": [
+        {
+          "index": "1",
+          "text": "你别误会",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "你别",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "你别问",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "你别往",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "你比",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/22",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "06-nibiewa.png",
+    "input": "nibiewa",
+    "context": null,
+    "committed": null,
+    "marked": "ni'bie'wa",
+    "cursor": 9,
+    "window": {
+      "preedit": [
+        [
+          "ni'bie'wa",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 9,
+      "rows": [
+        {
+          "index": "1",
+          "text": "你别哇",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "你别往",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "你别",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "你比",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "溺毙",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/22",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "07-nibiewan.png",
+    "input": "nibiewan",
+    "context": null,
+    "committed": null,
+    "marked": "ni'bie'wan",
+    "cursor": 10,
+    "window": {
+      "preedit": [
+        [
+          "ni'bie'wan",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 10,
+      "rows": [
+        {
+          "index": "1",
+          "text": "你别玩",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "你别往",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "你别",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "你比",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "溺毙",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/22",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "08-nibiewang.png",
+    "input": "nibiewang",
+    "context": null,
+    "committed": null,
+    "marked": "ni'bie'wang",
+    "cursor": 11,
+    "window": {
+      "preedit": [
+        [
+          "ni'bie'wang",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 11,
+      "rows": [
+        {
+          "index": "1",
+          "text": "你别往",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "你别",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "你比",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "溺毙",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "你",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/21",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "09-nibiewangl.png",
+    "input": "nibiewangl",
+    "context": null,
+    "committed": null,
+    "marked": "ni'bie'wang'l",
+    "cursor": 13,
+    "window": {
+      "preedit": [
+        [
+          "ni'bie'wang'l",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 13,
+      "rows": [
+        {
+          "index": "1",
+          "text": "你别忘了",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "你别忘啦",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "你别网恋",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "你别往",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "你别",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/7",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "10-nibiewangle.png",
+    "input": "nibiewangle",
+    "context": null,
+    "committed": null,
+    "marked": "ni'bie'wang'le",
+    "cursor": 14,
+    "window": {
+      "preedit": [
+        [
+          "ni'bie'wang'le",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 14,
+      "rows": [
+        {
+          "index": "1",
+          "text": "你别忘了",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "你憋忘了",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "你别往了",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "你别",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "你比",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/22",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "11-nibiewangled.png",
+    "input": "nibiewangled",
+    "context": null,
+    "committed": null,
+    "marked": "ni'bie'wang'le'd",
+    "cursor": 16,
+    "window": {
+      "preedit": [
+        [
+          "ni'bie'wang'le'd",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 16,
+      "rows": [
+        {
+          "index": "1",
+          "text": "你别忘了带",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "你别忘了的",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "你别忘了多",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "你别",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "你比",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/7",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "12-nibiewangleda.png",
+    "input": "nibiewangleda",
+    "context": null,
+    "committed": null,
+    "marked": "ni'bie'wang'le'da",
+    "cursor": 17,
+    "window": {
+      "preedit": [
+        [
+          "ni'bie'wang'le'da",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 17,
+      "rows": [
+        {
+          "index": "1",
+          "text": "你别忘了大",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "你别忘了打",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "你别忘了达",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "你别",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "你比",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/22",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "13-nibiewangledai.png",
+    "input": "nibiewangledai",
+    "context": null,
+    "committed": null,
+    "marked": "ni'bie'wang'le'dai",
+    "cursor": 18,
+    "window": {
+      "preedit": [
+        [
+          "ni'bie'wang'le'dai",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 18,
+      "rows": [
+        {
+          "index": "1",
+          "text": "你别忘了带",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "你别忘了大",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "你别忘了代",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "你别",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "你比",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/22",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "14-nibiewangledais.png",
+    "input": "nibiewangledais",
+    "context": null,
+    "committed": null,
+    "marked": "ni'bie'wang'le'dai's",
+    "cursor": 20,
+    "window": {
+      "preedit": [
+        [
+          "ni'bie'wang'le'dai's",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 20,
+      "rows": [
+        {
+          "index": "1",
+          "text": "你别忘了带上",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "你别忘了带是",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "你别忘了带啥",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "你别",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "你比",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/7",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "15-nibiewangledaisa.png",
+    "input": "nibiewangledaisa",
+    "context": null,
+    "committed": null,
+    "marked": "ni'bie'wang'le'dai'sa",
+    "cursor": 21,
+    "window": {
+      "preedit": [
+        [
+          "ni'bie'wang'le'dai'sa",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 21,
+      "rows": [
+        {
+          "index": "1",
+          "text": "你别忘了带撒",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "你别忘了带仨",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "你别忘了带萨",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "你别",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "你比",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/22",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "16-nibiewangledaisan.png",
+    "input": "nibiewangledaisan",
+    "context": null,
+    "committed": null,
+    "marked": "ni'bie'wang'le'dai'san",
+    "cursor": 22,
+    "window": {
+      "preedit": [
+        [
+          "ni'bie'wang'le'dai'san",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 22,
+      "rows": [
+        {
+          "index": "1",
+          "text": "你别忘了带三",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "你别忘了带伞",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "你别忘了带散",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "你别",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "你比",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/22",
+      "previous_page": false,
+      "next_page": true
+    }
+  }
+]

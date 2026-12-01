@@ -11,11 +11,10 @@
 	let { children, variant = 'solid', class: className = '', href, ...rest }: Props = $props();
 
 	const base =
-		'inline-flex min-h-[39px] items-center justify-center gap-2.5 rounded-xl border text-sm font-semibold transition hover:-translate-y-px';
+		'inline-flex min-h-[44px] items-center justify-center gap-2 rounded-full border text-[15px] font-medium transition-colors';
 	const variants = {
-		solid:
-			'border-teal bg-teal px-[25px] text-white shadow-[inset_0_0_10px_#ffffff13] hover:bg-teal-dark',
-		outline: 'border-teal bg-white/72 px-[22px] text-teal hover:bg-[#eef5e8]'
+		solid: 'border-teal bg-teal px-6 text-white hover:bg-teal-dark',
+		outline: 'border-transparent bg-transparent px-4 text-teal hover:underline'
 	};
 </script>
 

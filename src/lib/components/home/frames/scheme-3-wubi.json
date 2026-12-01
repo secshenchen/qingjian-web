@@ -1,0 +1,214 @@
+[
+  {
+    "file": "00-e.png",
+    "input": "e",
+    "context": null,
+    "committed": null,
+    "marked": "e",
+    "cursor": 1,
+    "window": {
+      "preedit": [
+        [
+          "e",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 1,
+      "rows": [
+        {
+          "index": "1",
+          "text": "有",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "月",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "哦",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "e",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "饿",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/100",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "01-ee.png",
+    "input": "ee",
+    "context": null,
+    "committed": null,
+    "marked": "e'e",
+    "cursor": 3,
+    "window": {
+      "preedit": [
+        [
+          "e'e",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 3,
+      "rows": [
+        {
+          "index": "1",
+          "text": "朋",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "貌",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "呃呃",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "厄尔",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "额尔",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/52",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "02-eed.png",
+    "input": "eed",
+    "context": null,
+    "committed": null,
+    "marked": "e'e'd",
+    "cursor": 5,
+    "window": {
+      "preedit": [
+        [
+          "e'e'd",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 5,
+      "rows": [
+        {
+          "index": "1",
+          "text": "貊",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "呃呃的",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "哦",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "饿",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "额",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/21",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "03-eedc.png",
+    "input": "eedc",
+    "context": null,
+    "committed": null,
+    "marked": "e'e'd'c",
+    "cursor": 7,
+    "window": {
+      "preedit": [
+        [
+          "e'e'd'c",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 7,
+      "rows": [
+        {
+          "index": "1",
+          "text": "朋友",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "哦哦到处",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "饿饿得出",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "呃呃调查",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "哦",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/21",
+      "previous_page": false,
+      "next_page": true
+    }
+  }
+]

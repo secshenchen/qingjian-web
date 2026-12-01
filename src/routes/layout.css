@@ -4,26 +4,23 @@
 @theme {
 	--font-sans:
 		Inter, -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif;
-	/* 中文衬线（标题、品牌字） */
-	--font-song: 'Songti SC', 'STSong', 'Noto Serif CJK SC', serif;
-	/* 品牌字「青简」：任何语言的页面都用宋体 */
-	--font-brand: 'Songti SC', 'STSong', 'Noto Serif CJK SC', serif;
-	/* 楷体（手写体点缀） */
-	--font-kai: 'STKaiti', 'Kaiti SC', serif;
-	--font-georgia: Georgia, serif;
+	/* 标题与品牌字同正文一族，只靠字重与字号分层 */
+	--font-song: var(--font-sans);
+	--font-brand: var(--font-sans);
 
 	--color-teal: #336f33;
 	--color-teal-dark: #285a28;
-	--color-muted: #788395;
-	--color-line: #e6efe4;
-	--color-ink: #112238;
+	--color-muted: #6e6e73;
+	--color-line: #e5e5e7;
+	--color-ink: #1d1d1f;
+	/* 隔开各节的浅灰底带 */
+	--color-band: #f5f5f7;
 
 	/* 断点按原设计的 760/980/1280 三档来，样式写成移动优先 */
 	--breakpoint-desk: 761px;
 	--breakpoint-wide: 981px;
 	--breakpoint-max: 1281px;
 
-	--animate-bamboo: bamboo-breathe 13s ease-in-out infinite alternate;
 	--animate-caret: caret-blink 1s steps(1) infinite;
 }
 
@@ -37,45 +34,28 @@
 	--font-sans:
 		Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial,
 		'PingFang SC', 'Microsoft YaHei', sans-serif;
-	--font-song: Georgia, 'Times New Roman', serif;
-	--font-kai: Georgia, 'Times New Roman', serif;
+	--font-song: var(--font-sans);
 }
 
 :root:lang(ja) {
 	--font-sans:
 		Inter, -apple-system, BlinkMacSystemFont, 'Hiragino Sans', 'Hiragino Kaku Gothic ProN',
 		'Yu Gothic UI', 'Yu Gothic', Meiryo, sans-serif;
-	--font-song: 'Hiragino Mincho ProN', 'Yu Mincho', 'Noto Serif CJK JP', serif;
-	--font-kai: 'Hiragino Mincho ProN', 'Yu Mincho', serif;
+	--font-song: var(--font-sans);
 }
 
 /* 别的语言页面里嵌着的中文原文（还没翻译的文档正文、更新日志）换回中文字体 */
 :not(:root)[lang='zh-Hans'] {
 	--font-sans:
 		Inter, -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif;
-	--font-song: 'Songti SC', 'STSong', 'Noto Serif CJK SC', serif;
-	--font-kai: 'STKaiti', 'Kaiti SC', serif;
+	--font-song: var(--font-sans);
 	font-family: var(--font-sans);
 }
 
 :root:lang(zh-Hant) {
 	--font-sans:
 		Inter, -apple-system, BlinkMacSystemFont, 'PingFang TC', 'Microsoft JhengHei', sans-serif;
-	--font-song: 'Songti TC', 'Noto Serif CJK TC', 'PMingLiU', serif;
-	--font-kai: 'Kaiti TC', 'DFKai-SB', serif;
-}
-
-/* 竹影随风摆动 */
-@keyframes bamboo-breathe {
-	0% {
-		transform: rotate(-1.3deg) translateX(-3px);
-	}
-	50% {
-		transform: rotate(0.2deg) translateX(2px);
-	}
-	100% {
-		transform: rotate(1.5deg) translateX(5px);
-	}
+	--font-song: var(--font-sans);
 }
 
 /* 编辑区光标闪烁 */
@@ -86,10 +66,23 @@
 }
 
 @layer base {
+	:root {
+		/* 演示里的桌面壁纸：macOS 与 Windows 各一张 */
+		--wall-mac:
+			radial-gradient(60% 70% at 15% 20%, #b9d98a 0, transparent 62%),
+			radial-gradient(50% 60% at 90% 10%, #ffd9b8 0, transparent 60%),
+			radial-gradient(70% 70% at 70% 100%, #9fd3c7 0, transparent 60%),
+			linear-gradient(160deg, #e4eedc, #ede7f3);
+		--wall-win:
+			radial-gradient(90% 80% at 30% 120%, #1a6fd8 0, transparent 60%),
+			radial-gradient(60% 70% at 85% 0%, #9cc8ff 0, transparent 60%),
+			linear-gradient(170deg, #dce9fa, #b7d0f2);
+	}
+
 	html {
 		scroll-behavior: smooth;
-		/* 悬浮导航栏高度 + 余量 */
-		scroll-padding-top: 100px;
+		/* 吸顶导航栏高度 + 余量 */
+		scroll-padding-top: 72px;
 		/* 滚动条：细条、青灰滑块、透明轨道，两个属性都会继承，侧栏 / 代码块 / 表格的内部滚动区一并生效 */
 		scrollbar-width: thin;
 		scrollbar-color: #bfd3ce transparent;
@@ -97,7 +90,7 @@
 
 	body {
 		min-width: 360px;
-		background: #f7faf7;
+		background: #fff;
 		color: var(--color-ink);
 		font-synthesis: none;
 		-webkit-font-smoothing: antialiased;
@@ -162,16 +155,7 @@ kbd .glyph {
 	color: #9aa5b1;
 }
 
-/* 当前页标记：一段中间断开的青色线，取「竹节」的形。横向用在导航条下方，纵向用在列表左侧。 */
-@utility bamboo-joint-x {
-	background-image: linear-gradient(
-		to right,
-		var(--color-teal) 0 42%,
-		transparent 42% 58%,
-		var(--color-teal) 58% 100%
-	);
-}
-
+/* 当前页标记：一段中间断开的青色线，取「竹节」的形，用在文档目录左侧。 */
 @utility bamboo-joint-y {
 	background-image: linear-gradient(
 		to bottom,

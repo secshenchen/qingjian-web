@@ -1,0 +1,171 @@
+[
+  {
+    "file": "00-y.png",
+    "input": "y",
+    "context": "这道菜太咸了，下次少放点",
+    "committed": null,
+    "marked": "y",
+    "cursor": 1,
+    "window": {
+      "preedit": [
+        [
+          "y",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 1,
+      "rows": [
+        {
+          "index": "1",
+          "text": "有",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "y",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "一",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "也",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "要",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/101",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "01-ya.png",
+    "input": "ya",
+    "context": "这道菜太咸了，下次少放点",
+    "committed": null,
+    "marked": "ya",
+    "cursor": 2,
+    "window": {
+      "preedit": [
+        [
+          "ya",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 2,
+      "rows": [
+        {
+          "index": "1",
+          "text": "呀",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "ya",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "亚",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "雅",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "牙",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/101",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "02-yan.png",
+    "input": "yan",
+    "context": "这道菜太咸了，下次少放点",
+    "committed": null,
+    "marked": "yan",
+    "cursor": 3,
+    "window": {
+      "preedit": [
+        [
+          "yan",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 3,
+      "rows": [
+        {
+          "index": "1",
+          "text": "盐",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "眼",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "👁",
+          "annotation": [
+            [
+              "眼",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "🫩",
+          "annotation": [
+            [
+              "眼",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "演",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/101",
+      "previous_page": false,
+      "next_page": true
+    }
+  }
+]

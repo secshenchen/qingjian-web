@@ -1,0 +1,1171 @@
+[
+  {
+    "file": "00-j.png",
+    "input": "j",
+    "context": null,
+    "committed": null,
+    "marked": "j",
+    "cursor": 1,
+    "window": {
+      "preedit": [
+        [
+          "j",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 1,
+      "rows": [
+        {
+          "index": "1",
+          "text": "就",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "j",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "将",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "加",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "➕",
+          "annotation": [
+            [
+              "加",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/101",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "01-ji.png",
+    "input": "ji",
+    "context": null,
+    "committed": null,
+    "marked": "ji",
+    "cursor": 2,
+    "window": {
+      "preedit": [
+        [
+          "ji",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 2,
+      "rows": [
+        {
+          "index": "1",
+          "text": "及",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "即",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "几",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "集",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "级",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/100",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "02-jin.png",
+    "input": "jin",
+    "context": null,
+    "committed": null,
+    "marked": "jin",
+    "cursor": 3,
+    "window": {
+      "preedit": [
+        [
+          "jin",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 3,
+      "rows": [
+        {
+          "index": "1",
+          "text": "今",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "金",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "斤",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "仅",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "进",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/100",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "03-jint.png",
+    "input": "jint",
+    "context": null,
+    "committed": null,
+    "marked": "jin't",
+    "cursor": 5,
+    "window": {
+      "preedit": [
+        [
+          "jin't",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 5,
+      "rows": [
+        {
+          "index": "1",
+          "text": "今天",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "近铁",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "近藤",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "金田",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "津田",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/120",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "04-jinta.png",
+    "input": "jinta",
+    "context": null,
+    "committed": null,
+    "marked": "jin'ta",
+    "cursor": 6,
+    "window": {
+      "preedit": [
+        [
+          "jin'ta",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 6,
+      "rows": [
+        {
+          "index": "1",
+          "text": "金塔",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "进他",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "金泰",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "金堂",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "金汤",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/120",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "05-jintai.png",
+    "input": "jintai",
+    "context": null,
+    "committed": null,
+    "marked": "jin'tai",
+    "cursor": 7,
+    "window": {
+      "preedit": [
+        [
+          "jin'tai",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 7,
+      "rows": [
+        {
+          "index": "1",
+          "text": "金泰",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "金台",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "锦泰",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "金台夕照",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "尽态极妍",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/120",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "06-jintain.png",
+    "input": "jintain",
+    "context": null,
+    "committed": null,
+    "marked": "jin'taiian",
+    "cursor": 10,
+    "window": {
+      "preedit": [
+        [
+          "jin't",
+          "typed"
+        ],
+        [
+          "ai",
+          "struck"
+        ],
+        [
+          "ian",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 10,
+      "rows": [
+        {
+          "index": "1",
+          "text": "今天",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "金田",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "津田",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "锦田",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "金天",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/55",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "07-jintaint.png",
+    "input": "jintaint",
+    "context": null,
+    "committed": null,
+    "marked": "jin'taiian't",
+    "cursor": 12,
+    "window": {
+      "preedit": [
+        [
+          "jin't",
+          "typed"
+        ],
+        [
+          "ai",
+          "struck"
+        ],
+        [
+          "ian't",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 12,
+      "rows": [
+        {
+          "index": "1",
+          "text": "今天天气",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "今天天气不错",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "今天天气很好",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "今天天气好好",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "今天天气真好",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/24",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "08-jintainti.png",
+    "input": "jintainti",
+    "context": null,
+    "committed": null,
+    "marked": "jin'taiian'ti",
+    "cursor": 13,
+    "window": {
+      "preedit": [
+        [
+          "jin't",
+          "typed"
+        ],
+        [
+          "ai",
+          "struck"
+        ],
+        [
+          "ian'ti",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 13,
+      "rows": [
+        {
+          "index": "1",
+          "text": "今天提",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "今天天气",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "今天天气不错",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "今天天气很好",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "今天",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/23",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "09-jintaintia.png",
+    "input": "jintaintia",
+    "context": null,
+    "committed": null,
+    "marked": "jin'tai'n'tia",
+    "cursor": 13,
+    "window": {
+      "preedit": [
+        [
+          "jin'tai'n'tia",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 13,
+      "rows": [
+        {
+          "index": "1",
+          "text": "今台南天",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "金太逆天",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "金泰那天",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "今台南",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "金泰",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/94",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "10-jintaintian.png",
+    "input": "jintaintian",
+    "context": null,
+    "committed": null,
+    "marked": "jin'taiian'tian",
+    "cursor": 15,
+    "window": {
+      "preedit": [
+        [
+          "jin't",
+          "typed"
+        ],
+        [
+          "ai",
+          "struck"
+        ],
+        [
+          "ian'tian",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 15,
+      "rows": [
+        {
+          "index": "1",
+          "text": "今天天",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "今天天气",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "今天天气不错",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "今天天气很好",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "今天",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/23",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "11-jintaintianq.png",
+    "input": "jintaintianq",
+    "context": null,
+    "committed": null,
+    "marked": "jin'taiian'tian'q",
+    "cursor": 17,
+    "window": {
+      "preedit": [
+        [
+          "jin't",
+          "typed"
+        ],
+        [
+          "ai",
+          "struck"
+        ],
+        [
+          "ian'tian'q",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 17,
+      "rows": [
+        {
+          "index": "1",
+          "text": "今天天气",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "今天天气不错",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "今天天气很好",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "今天天气好好",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "今天天气真好",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/23",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "12-jintaintianqi.png",
+    "input": "jintaintianqi",
+    "context": null,
+    "committed": null,
+    "marked": "jin'taiian'tian'qi",
+    "cursor": 18,
+    "window": {
+      "preedit": [
+        [
+          "jin't",
+          "typed"
+        ],
+        [
+          "ai",
+          "struck"
+        ],
+        [
+          "ian'tian'qi",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 18,
+      "rows": [
+        {
+          "index": "1",
+          "text": "今天天气",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "今天天气不错",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "今天天气很好",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "今天天气好好",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "今天",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/23",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "13-jintaintianqiz.png",
+    "input": "jintaintianqiz",
+    "context": null,
+    "committed": null,
+    "marked": "jin'taiian'tian'qi'z",
+    "cursor": 20,
+    "window": {
+      "preedit": [
+        [
+          "jin't",
+          "typed"
+        ],
+        [
+          "ai",
+          "struck"
+        ],
+        [
+          "ian'tian'qi'z",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 20,
+      "rows": [
+        {
+          "index": "1",
+          "text": "今天天气真",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "今天天气在",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "今天天气最",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "今天天气真好",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "今天天气",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/23",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "14-jintaintianqizh.png",
+    "input": "jintaintianqizh",
+    "context": null,
+    "committed": null,
+    "marked": "jin'taiian'tian'qi'zh",
+    "cursor": 21,
+    "window": {
+      "preedit": [
+        [
+          "jin't",
+          "typed"
+        ],
+        [
+          "ai",
+          "struck"
+        ],
+        [
+          "ian'tian'qi'zh",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 21,
+      "rows": [
+        {
+          "index": "1",
+          "text": "今天天气真",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "今天天气转",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "今天天气这",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "今天天气真好",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "今天天气",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/23",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "15-jintaintianqizhe.png",
+    "input": "jintaintianqizhe",
+    "context": null,
+    "committed": null,
+    "marked": "jin'taiian'tian'qi'zhe",
+    "cursor": 22,
+    "window": {
+      "preedit": [
+        [
+          "jin't",
+          "typed"
+        ],
+        [
+          "ai",
+          "struck"
+        ],
+        [
+          "ian'tian'qi'zhe",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 22,
+      "rows": [
+        {
+          "index": "1",
+          "text": "今天天气这",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "今天天气着",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "今天天气者",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "今天天气真好",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "今天天气",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/23",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "16-jintaintianqizhen.png",
+    "input": "jintaintianqizhen",
+    "context": null,
+    "committed": null,
+    "marked": "jin'taiian'tian'qi'zhen",
+    "cursor": 23,
+    "window": {
+      "preedit": [
+        [
+          "jin't",
+          "typed"
+        ],
+        [
+          "ai",
+          "struck"
+        ],
+        [
+          "ian'tian'qi'zhen",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 23,
+      "rows": [
+        {
+          "index": "1",
+          "text": "今天天气真",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "今天天气镇",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "今天天气针",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "今天天气真好",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "今天天气",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/23",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "17-jintaintianqizhenh.png",
+    "input": "jintaintianqizhenh",
+    "context": null,
+    "committed": null,
+    "marked": "jin'taiian'tian'qi'zhen'h",
+    "cursor": 25,
+    "window": {
+      "preedit": [
+        [
+          "jin't",
+          "typed"
+        ],
+        [
+          "ai",
+          "struck"
+        ],
+        [
+          "ian'tian'qi'zhen'h",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 25,
+      "rows": [
+        {
+          "index": "1",
+          "text": "今天天气真好",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "今天天气",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "今天",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "金田",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "津田",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/22",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "18-jintaintianqizhenha.png",
+    "input": "jintaintianqizhenha",
+    "context": null,
+    "committed": null,
+    "marked": "jin'taiian'tian'qi'zhen'ha",
+    "cursor": 26,
+    "window": {
+      "preedit": [
+        [
+          "jin't",
+          "typed"
+        ],
+        [
+          "ai",
+          "struck"
+        ],
+        [
+          "ian'tian'qi'zhen'ha",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 26,
+      "rows": [
+        {
+          "index": "1",
+          "text": "今天天气真哈",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "今天天气真虾",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "今天天气真蛤",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "今天天气真好",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "今天天气",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/23",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "19-jintaintianqizhenhao.png",
+    "input": "jintaintianqizhenhao",
+    "context": null,
+    "committed": null,
+    "marked": "jin'taiian'tian'qi'zhen'hao",
+    "cursor": 27,
+    "window": {
+      "preedit": [
+        [
+          "jin't",
+          "typed"
+        ],
+        [
+          "ai",
+          "struck"
+        ],
+        [
+          "ian'tian'qi'zhen'hao",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 27,
+      "rows": [
+        {
+          "index": "1",
+          "text": "今天天气真好",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "今天天气",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "今天",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "金田",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "津田",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/22",
+      "previous_page": false,
+      "next_page": true
+    }
+  }
+]

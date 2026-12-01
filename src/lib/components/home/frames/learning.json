@@ -1,0 +1,3993 @@
+[
+  {
+    "file": "00-m.png",
+    "input": "m",
+    "context": null,
+    "committed": null,
+    "marked": "m",
+    "cursor": 1,
+    "window": {
+      "preedit": [
+        [
+          "m",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 1,
+      "rows": [
+        {
+          "index": "1",
+          "text": "没",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "m",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "Ⓜ",
+          "annotation": [
+            [
+              "m",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "每",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "买",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "6",
+          "text": "名",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "7",
+          "text": "吗",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "8",
+          "text": "美",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "9",
+          "text": "马",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/56",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "01-mi.png",
+    "input": "mi",
+    "context": null,
+    "committed": null,
+    "marked": "mi",
+    "cursor": 2,
+    "window": {
+      "preedit": [
+        [
+          "mi",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 2,
+      "rows": [
+        {
+          "index": "1",
+          "text": "米",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "MI",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "🍘",
+          "annotation": [
+            [
+              "米",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "🍚",
+          "annotation": [
+            [
+              "米",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "密",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "6",
+          "text": "迷",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "7",
+          "text": "蜜",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "8",
+          "text": "咪",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "9",
+          "text": "弥",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/56",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "02-min.png",
+    "input": "min",
+    "context": null,
+    "committed": null,
+    "marked": "min",
+    "cursor": 3,
+    "window": {
+      "preedit": [
+        [
+          "min",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 3,
+      "rows": [
+        {
+          "index": "1",
+          "text": "民",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "Min",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "敏",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "闽",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "闵",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "6",
+          "text": "珉",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "7",
+          "text": "岷",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "8",
+          "text": "旻",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "9",
+          "text": "抿",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/56",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "03-ming.png",
+    "input": "ming",
+    "context": null,
+    "committed": null,
+    "marked": "ming",
+    "cursor": 4,
+    "window": {
+      "preedit": [
+        [
+          "ming",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 4,
+      "rows": [
+        {
+          "index": "1",
+          "text": "名",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "Ming",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "明",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "命",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "鸣",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "6",
+          "text": "铭",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "7",
+          "text": "冥",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "8",
+          "text": "茗",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "9",
+          "text": "洺",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/56",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "04-mingt.png",
+    "input": "mingt",
+    "context": null,
+    "committed": null,
+    "marked": "ming't",
+    "cursor": 6,
+    "window": {
+      "preedit": [
+        [
+          "ming't",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 6,
+      "rows": [
+        {
+          "index": "1",
+          "text": "明天",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "命题",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "名堂",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "名帖",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "明天就",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "6",
+          "text": "明天去",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "7",
+          "text": "名",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "8",
+          "text": "明",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "9",
+          "text": "命",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/63",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "05-mingti.png",
+    "input": "mingti",
+    "context": null,
+    "committed": null,
+    "marked": "ming'ti",
+    "cursor": 7,
+    "window": {
+      "preedit": [
+        [
+          "ming'ti",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 7,
+      "rows": [
+        {
+          "index": "1",
+          "text": "命题",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "明体",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "明天",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "名帖",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "命题作文",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "6",
+          "text": "名",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "7",
+          "text": "明",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "8",
+          "text": "命",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "9",
+          "text": "鸣",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/61",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "06-mingtia.png",
+    "input": "mingtia",
+    "context": null,
+    "committed": null,
+    "marked": "ming'tia",
+    "cursor": 8,
+    "window": {
+      "preedit": [
+        [
+          "ming'tia",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 8,
+      "rows": [
+        {
+          "index": "1",
+          "text": "明天",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "明天就",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "明天去",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "命题",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "民国",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "6",
+          "text": "民革",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "7",
+          "text": "名",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "8",
+          "text": "明",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "9",
+          "text": "命",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/60",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "07-mingtian.png",
+    "input": "mingtian",
+    "context": null,
+    "committed": null,
+    "marked": "ming'tian",
+    "cursor": 9,
+    "window": {
+      "preedit": [
+        [
+          "ming'tian",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 9,
+      "rows": [
+        {
+          "index": "1",
+          "text": "明天",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "明天就",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "明天去",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "明天我",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "命题",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "6",
+          "text": "名",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "7",
+          "text": "明",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "8",
+          "text": "命",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "9",
+          "text": "鸣",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/60",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "08-mingtianh.png",
+    "input": "mingtianh",
+    "context": null,
+    "committed": null,
+    "marked": "ming'tian'h",
+    "cursor": 11,
+    "window": {
+      "preedit": [
+        [
+          "ming'tian'h",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 11,
+      "rows": [
+        {
+          "index": "1",
+          "text": "明天还要",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "明天回去",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "明天回家",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "明天回来",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "明天后天",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "6",
+          "text": "明天会更好",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "7",
+          "text": "名",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "8",
+          "text": "明",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "9",
+          "text": "命",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/47",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "09-mingtianhe.png",
+    "input": "mingtianhe",
+    "context": null,
+    "committed": null,
+    "marked": "ming'tian'he",
+    "cursor": 12,
+    "window": {
+      "preedit": [
+        [
+          "ming'tian'he",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 12,
+      "rows": [
+        {
+          "index": "1",
+          "text": "明天和",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "明天",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "命题",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "民国",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "民革",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "6",
+          "text": "敏感",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "7",
+          "text": "民工",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "8",
+          "text": "名",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "9",
+          "text": "明",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/21",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "10-mingtianhez.png",
+    "input": "mingtianhez",
+    "context": null,
+    "committed": null,
+    "marked": "ming'tian'he'z",
+    "cursor": 14,
+    "window": {
+      "preedit": [
+        [
+          "ming'tian'he'z",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 14,
+      "rows": [
+        {
+          "index": "1",
+          "text": "明天喝粥",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "明天合作",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "明天和在",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "明天",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "命题",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "6",
+          "text": "民国",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "7",
+          "text": "民革",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "8",
+          "text": "敏感",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "9",
+          "text": "名",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/21",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "11-mingtianhezh.png",
+    "input": "mingtianhezh",
+    "context": null,
+    "committed": null,
+    "marked": "ming'tian'he'zh",
+    "cursor": 15,
+    "window": {
+      "preedit": [
+        [
+          "ming'tian'he'zh",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 15,
+      "rows": [
+        {
+          "index": "1",
+          "text": "明天喝粥",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "明天合照",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "明天和中",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "明天",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "命题",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "6",
+          "text": "民国",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "7",
+          "text": "民革",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "8",
+          "text": "敏感",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "9",
+          "text": "名",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/21",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "12-mingtianhezha.png",
+    "input": "mingtianhezha",
+    "context": null,
+    "committed": null,
+    "marked": "ming'tian'he'zha",
+    "cursor": 16,
+    "window": {
+      "preedit": [
+        [
+          "ming'tian'he'zha",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 16,
+      "rows": [
+        {
+          "index": "1",
+          "text": "明天和扎",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "明天和渣",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "明天和炸",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "明天",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "命题",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "6",
+          "text": "民国",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "7",
+          "text": "民革",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "8",
+          "text": "敏感",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "9",
+          "text": "名",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/21",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "13-mingtianhezhan.png",
+    "input": "mingtianhezhan",
+    "context": null,
+    "committed": null,
+    "marked": "ming'tian'he'zhan",
+    "cursor": 17,
+    "window": {
+      "preedit": [
+        [
+          "ming'tian'he'zhan",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 17,
+      "rows": [
+        {
+          "index": "1",
+          "text": "明天和站",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "明天和战",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "明天河站",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "明天",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "命题",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "6",
+          "text": "民国",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "7",
+          "text": "民革",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "8",
+          "text": "敏感",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "9",
+          "text": "名",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/21",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "14-mingtianhezhang.png",
+    "input": "mingtianhezhang",
+    "context": null,
+    "committed": null,
+    "marked": "ming'tian'he'zhang",
+    "cursor": 18,
+    "window": {
+      "preedit": [
+        [
+          "ming'tian'he'zhang",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 18,
+      "rows": [
+        {
+          "index": "1",
+          "text": "明天和张",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "明天和长",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "明天和章",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "明天",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "命题",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "6",
+          "text": "民国",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "7",
+          "text": "民革",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "8",
+          "text": "敏感",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "9",
+          "text": "名",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/21",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "15-mingtianhezhangw.png",
+    "input": "mingtianhezhangw",
+    "context": null,
+    "committed": null,
+    "marked": "ming'tian'he'zhang'w",
+    "cursor": 20,
+    "window": {
+      "preedit": [
+        [
+          "ming'tian'he'zhang'w",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 20,
+      "rows": [
+        {
+          "index": "1",
+          "text": "明天和掌握",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "明天和张我",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "明天和张伟",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "明天",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "命题",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "6",
+          "text": "民国",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "7",
+          "text": "民革",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "8",
+          "text": "敏感",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "9",
+          "text": "名",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/21",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "16-mingtianhezhangwe.png",
+    "input": "mingtianhezhangwe",
+    "context": null,
+    "committed": null,
+    "marked": "ming'tian'he'zhang'we",
+    "cursor": 21,
+    "window": {
+      "preedit": [
+        [
+          "ming'tian'he'zhang'we",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 21,
+      "rows": [
+        {
+          "index": "1",
+          "text": "明天和张伟",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "明天和张文",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "明天和长为",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "明天",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "命题",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "6",
+          "text": "民国",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "7",
+          "text": "民革",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "8",
+          "text": "敏感",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "9",
+          "text": "名",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/21",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "17-mingtianhezhangwei.png",
+    "input": "mingtianhezhangwei",
+    "context": null,
+    "committed": null,
+    "marked": "ming'tian'he'zhang'wei",
+    "cursor": 22,
+    "window": {
+      "preedit": [
+        [
+          "ming'tian'he'zhang'wei",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 22,
+      "rows": [
+        {
+          "index": "1",
+          "text": "明天和张伟",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "明天和长为",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "明天和张维",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "明天",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "命题",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "6",
+          "text": "民国",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "7",
+          "text": "民革",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "8",
+          "text": "敏感",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "9",
+          "text": "名",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/21",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "18-mingtianhezhangweik.png",
+    "input": "mingtianhezhangweik",
+    "context": null,
+    "committed": null,
+    "marked": "ming'tian'he'zhang'wei'k",
+    "cursor": 24,
+    "window": {
+      "preedit": [
+        [
+          "ming'tian'he'zhang'wei'k",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 24,
+      "rows": [
+        {
+          "index": "1",
+          "text": "明天和张伟看",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "明天和张维科",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "明天和张维卡",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "明天",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "命题",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "6",
+          "text": "民国",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "7",
+          "text": "民革",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "8",
+          "text": "敏感",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "9",
+          "text": "名",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/21",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "19-mingtianhezhangweika.png",
+    "input": "mingtianhezhangweika",
+    "context": null,
+    "committed": null,
+    "marked": "ming'tian'he'zhang'wei'ka",
+    "cursor": 25,
+    "window": {
+      "preedit": [
+        [
+          "ming'tian'he'zhang'wei'ka",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 25,
+      "rows": [
+        {
+          "index": "1",
+          "text": "明天和张维卡",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "明天和张伟咯",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "明天和张伟咔",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "明天",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "命题",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "6",
+          "text": "名",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "7",
+          "text": "明",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "8",
+          "text": "命",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "9",
+          "text": "鸣",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/8",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "20-mingtianhezhangweikai.png",
+    "input": "mingtianhezhangweikai",
+    "context": null,
+    "committed": null,
+    "marked": "ming'tian'he'zhang'wei'kai",
+    "cursor": 26,
+    "window": {
+      "preedit": [
+        [
+          "ming'tian'he'zhang'wei'kai",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 26,
+      "rows": [
+        {
+          "index": "1",
+          "text": "明天和张伟开",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "明天和张维凯",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "明天和张伟恺",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "明天",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "命题",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "6",
+          "text": "名",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "7",
+          "text": "明",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "8",
+          "text": "命",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "9",
+          "text": "鸣",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/8",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "21-mingtianhezhangweikaih.png",
+    "input": "mingtianhezhangweikaih",
+    "context": null,
+    "committed": null,
+    "marked": "ming'tian'he'zhang'wei'kai'h",
+    "cursor": 28,
+    "window": {
+      "preedit": [
+        [
+          "ming'tian'he'zhang'wei'kai'h",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 28,
+      "rows": [
+        {
+          "index": "1",
+          "text": "明天和张未开化",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "明天和张伟开会",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "明天和张伟开花",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "明天",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "命题",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "6",
+          "text": "名",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "7",
+          "text": "明",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "8",
+          "text": "命",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "9",
+          "text": "鸣",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/8",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "22-mingtianhezhangweikaihu.png",
+    "input": "mingtianhezhangweikaihu",
+    "context": null,
+    "committed": null,
+    "marked": "ming'tian'he'zhang'wei'kai'hu",
+    "cursor": 29,
+    "window": {
+      "preedit": [
+        [
+          "ming'tian'he'zhang'wei'kai'hu",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 29,
+      "rows": [
+        {
+          "index": "1",
+          "text": "明天和张维凯湖",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "明天和张伟开户",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "明天和张伟开胡",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "明天",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "命题",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "6",
+          "text": "名",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "7",
+          "text": "明",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "8",
+          "text": "命",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "9",
+          "text": "鸣",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/8",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "23-mingtianhezhangweikaihui.png",
+    "input": "mingtianhezhangweikaihui",
+    "context": null,
+    "committed": null,
+    "marked": "ming'tian'he'zhang'wei'kai'hui",
+    "cursor": 30,
+    "window": {
+      "preedit": [
+        [
+          "ming'tian'he'zhang'wei'kai'hui",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 30,
+      "rows": [
+        {
+          "index": "1",
+          "text": "明天和张伟开会",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "明天和张伟开回",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "明天和张伟开慧",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "明天",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "命题",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "6",
+          "text": "名",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "7",
+          "text": "明",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "8",
+          "text": "命",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "9",
+          "text": "鸣",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/8",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "24-_4.png",
+    "input": "!4",
+    "context": null,
+    "committed": "",
+    "marked": "明天he'zhang'wei'kai'hui",
+    "cursor": 22,
+    "window": {
+      "preedit": [
+        [
+          "明天",
+          "typed"
+        ],
+        [
+          "he'zhang'wei'kai'hui",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 22,
+      "rows": [
+        {
+          "index": "1",
+          "text": "和张伟开会",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "和张伟开回",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "和张伟开慧",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "合掌",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "🙏",
+          "annotation": [
+            [
+              "合掌",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "6",
+          "text": "河长",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "7",
+          "text": "核账",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "8",
+          "text": "河站",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "9",
+          "text": "和",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/63",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "25-_9.png",
+    "input": "!9",
+    "context": null,
+    "committed": "",
+    "marked": "明天和zhang'wei'kai'hui",
+    "cursor": 20,
+    "window": {
+      "preedit": [
+        [
+          "明天和",
+          "typed"
+        ],
+        [
+          "zhang'wei'kai'hui",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 20,
+      "rows": [
+        {
+          "index": "1",
+          "text": "张伟开会",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "张伟开回",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "张维凯辉",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "张伟",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "张炜",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "6",
+          "text": "张玮",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "7",
+          "text": "张维",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "8",
+          "text": "张薇",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "9",
+          "text": "张",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/64",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "26-_8.png",
+    "input": "!8",
+    "context": null,
+    "committed": "",
+    "marked": "明天和张薇kai'hui",
+    "cursor": 12,
+    "window": {
+      "preedit": [
+        [
+          "明天和张薇",
+          "typed"
+        ],
+        [
+          "kai'hui",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 12,
+      "rows": [
+        {
+          "index": "1",
+          "text": "开会",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "开慧",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "开回",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "凯辉",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "开会讨论",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "6",
+          "text": "开会时",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "7",
+          "text": "开",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "8",
+          "text": "凯",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "9",
+          "text": "恺",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/61",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "",
+    "input": "!1",
+    "context": null,
+    "committed": "明天和张薇开会",
+    "marked": "",
+    "cursor": 0,
+    "window": {
+      "preedit": [],
+      "preedit_cursor": 0,
+      "rows": [],
+      "highlighted": null,
+      "footer": null,
+      "previous_page": false,
+      "next_page": false
+    }
+  },
+  {
+    "file": "28-m.png",
+    "input": "m",
+    "context": null,
+    "committed": null,
+    "marked": "m",
+    "cursor": 1,
+    "window": {
+      "preedit": [
+        [
+          "m",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 1,
+      "rows": [
+        {
+          "index": "1",
+          "text": "吗",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "m",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "Ⓜ",
+          "annotation": [
+            [
+              "m",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "嘛",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "没",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "6",
+          "text": "么",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "7",
+          "text": "买",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "8",
+          "text": "美",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "9",
+          "text": "名",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/56",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "29-mi.png",
+    "input": "mi",
+    "context": null,
+    "committed": null,
+    "marked": "mi",
+    "cursor": 2,
+    "window": {
+      "preedit": [
+        [
+          "mi",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 2,
+      "rows": [
+        {
+          "index": "1",
+          "text": "米",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "MI",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "🍘",
+          "annotation": [
+            [
+              "米",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "🍚",
+          "annotation": [
+            [
+              "米",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "迷",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "6",
+          "text": "密",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "7",
+          "text": "蜜",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "8",
+          "text": "弥",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "9",
+          "text": "咪",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/56",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "30-min.png",
+    "input": "min",
+    "context": null,
+    "committed": null,
+    "marked": "min",
+    "cursor": 3,
+    "window": {
+      "preedit": [
+        [
+          "min",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 3,
+      "rows": [
+        {
+          "index": "1",
+          "text": "民",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "Min",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "敏",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "闽",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "闵",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "6",
+          "text": "旻",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "7",
+          "text": "珉",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "8",
+          "text": "岷",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "9",
+          "text": "泯",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/56",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "31-ming.png",
+    "input": "ming",
+    "context": null,
+    "committed": null,
+    "marked": "ming",
+    "cursor": 4,
+    "window": {
+      "preedit": [
+        [
+          "ming",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 4,
+      "rows": [
+        {
+          "index": "1",
+          "text": "名",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "Ming",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "明",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "命",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "铭",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "6",
+          "text": "鸣",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "7",
+          "text": "冥",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "8",
+          "text": "茗",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "9",
+          "text": "洺",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/56",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "32-mingt.png",
+    "input": "mingt",
+    "context": null,
+    "committed": null,
+    "marked": "ming't",
+    "cursor": 6,
+    "window": {
+      "preedit": [
+        [
+          "ming't",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 6,
+      "rows": [
+        {
+          "index": "1",
+          "text": "明天",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "命题",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "名堂",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "名帖",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "明天就",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "6",
+          "text": "明天去",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "7",
+          "text": "名",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "8",
+          "text": "明",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "9",
+          "text": "命",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/63",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "33-mingti.png",
+    "input": "mingti",
+    "context": null,
+    "committed": null,
+    "marked": "ming'ti",
+    "cursor": 7,
+    "window": {
+      "preedit": [
+        [
+          "ming'ti",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 7,
+      "rows": [
+        {
+          "index": "1",
+          "text": "命题",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "明体",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "明天",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "名帖",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "命题作文",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "6",
+          "text": "名",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "7",
+          "text": "明",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "8",
+          "text": "命",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "9",
+          "text": "铭",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/61",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "34-mingtia.png",
+    "input": "mingtia",
+    "context": null,
+    "committed": null,
+    "marked": "ming'tia",
+    "cursor": 8,
+    "window": {
+      "preedit": [
+        [
+          "ming'tia",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 8,
+      "rows": [
+        {
+          "index": "1",
+          "text": "明天",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "明天就",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "明天去",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "命题",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "民国",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "6",
+          "text": "敏感",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "7",
+          "text": "名",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "8",
+          "text": "明",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "9",
+          "text": "命",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/60",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "35-mingtian.png",
+    "input": "mingtian",
+    "context": null,
+    "committed": null,
+    "marked": "ming'tian",
+    "cursor": 9,
+    "window": {
+      "preedit": [
+        [
+          "ming'tian",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 9,
+      "rows": [
+        {
+          "index": "1",
+          "text": "明天",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "明天就",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "明天去",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "明天我",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "命题",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "6",
+          "text": "名",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "7",
+          "text": "明",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "8",
+          "text": "命",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "9",
+          "text": "铭",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/60",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "36-mingtianh.png",
+    "input": "mingtianh",
+    "context": null,
+    "committed": null,
+    "marked": "ming'tian'h",
+    "cursor": 11,
+    "window": {
+      "preedit": [
+        [
+          "ming'tian'h",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 11,
+      "rows": [
+        {
+          "index": "1",
+          "text": "明天和",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "明天还要",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "明天回去",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "明天回家",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "明天回来",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "6",
+          "text": "明天后天",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "7",
+          "text": "明天会更好",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "8",
+          "text": "明天",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "9",
+          "text": "名",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/48",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "37-mingtianhe.png",
+    "input": "mingtianhe",
+    "context": null,
+    "committed": null,
+    "marked": "ming'tian'he",
+    "cursor": 12,
+    "window": {
+      "preedit": [
+        [
+          "ming'tian'he",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 12,
+      "rows": [
+        {
+          "index": "1",
+          "text": "明天和",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "明天",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "明天和张薇开会",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "命题",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "名",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "6",
+          "text": "明",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "7",
+          "text": "命",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "8",
+          "text": "铭",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "9",
+          "text": "鸣",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/21",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "38-mingtianhez.png",
+    "input": "mingtianhez",
+    "context": null,
+    "committed": null,
+    "marked": "ming'tian'he'z",
+    "cursor": 14,
+    "window": {
+      "preedit": [
+        [
+          "ming'tian'he'z",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 14,
+      "rows": [
+        {
+          "index": "1",
+          "text": "明天和在",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "明天和中",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "明天和这",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "明天和张薇开会",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "明天和",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "6",
+          "text": "明天",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "7",
+          "text": "命题",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "8",
+          "text": "民国",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "9",
+          "text": "名",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/21",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "39-mingtianhezh.png",
+    "input": "mingtianhezh",
+    "context": null,
+    "committed": null,
+    "marked": "ming'tian'he'zh",
+    "cursor": 15,
+    "window": {
+      "preedit": [
+        [
+          "ming'tian'he'zh",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 15,
+      "rows": [
+        {
+          "index": "1",
+          "text": "明天和中",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "明天和这",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "明天和真",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "明天和张薇开会",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "明天和",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "6",
+          "text": "明天",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "7",
+          "text": "命题",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "8",
+          "text": "民国",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "9",
+          "text": "名",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/21",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "40-mingtianhezha.png",
+    "input": "mingtianhezha",
+    "context": null,
+    "committed": null,
+    "marked": "ming'tian'he'zha",
+    "cursor": 16,
+    "window": {
+      "preedit": [
+        [
+          "ming'tian'he'zha",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 16,
+      "rows": [
+        {
+          "index": "1",
+          "text": "明天和扎",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "明天和渣",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "明天和炸",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "明天",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "明天和张薇开会",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "6",
+          "text": "明天和",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "7",
+          "text": "命题",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "8",
+          "text": "名",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "9",
+          "text": "明",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/21",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "41-mingtianhezhan.png",
+    "input": "mingtianhezhan",
+    "context": null,
+    "committed": null,
+    "marked": "ming'tian'he'zhan",
+    "cursor": 17,
+    "window": {
+      "preedit": [
+        [
+          "ming'tian'he'zhan",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 17,
+      "rows": [
+        {
+          "index": "1",
+          "text": "明天和站",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "明天和战",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "明天和占",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "明天",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "明天和张薇开会",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "6",
+          "text": "明天和",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "7",
+          "text": "命题",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "8",
+          "text": "名",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "9",
+          "text": "明",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/21",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "42-mingtianhezhang.png",
+    "input": "mingtianhezhang",
+    "context": null,
+    "committed": null,
+    "marked": "ming'tian'he'zhang",
+    "cursor": 18,
+    "window": {
+      "preedit": [
+        [
+          "ming'tian'he'zhang",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 18,
+      "rows": [
+        {
+          "index": "1",
+          "text": "明天和张",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "明天和长",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "明天和章",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "明天",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "明天和张薇开会",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "6",
+          "text": "明天和",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "7",
+          "text": "命题",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "8",
+          "text": "名",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "9",
+          "text": "明",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/21",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "43-mingtianhezhangw.png",
+    "input": "mingtianhezhangw",
+    "context": null,
+    "committed": null,
+    "marked": "ming'tian'he'zhang'w",
+    "cursor": 20,
+    "window": {
+      "preedit": [
+        [
+          "ming'tian'he'zhang'w",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 20,
+      "rows": [
+        {
+          "index": "1",
+          "text": "明天和张薇",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "明天和掌握",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "明天和张我",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "明天和张薇开会",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "明天",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "6",
+          "text": "明天和",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "7",
+          "text": "命题",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "8",
+          "text": "民国",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "9",
+          "text": "名",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/21",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "44-mingtianhezhangwe.png",
+    "input": "mingtianhezhangwe",
+    "context": null,
+    "committed": null,
+    "marked": "ming'tian'he'zhang'we",
+    "cursor": 21,
+    "window": {
+      "preedit": [
+        [
+          "ming'tian'he'zhang'we",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 21,
+      "rows": [
+        {
+          "index": "1",
+          "text": "明天和张薇",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "明天和张伟",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "明天和张文",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "明天和张薇开会",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "明天",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "6",
+          "text": "明天和",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "7",
+          "text": "命题",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "8",
+          "text": "民国",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "9",
+          "text": "名",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/21",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "45-mingtianhezhangwei.png",
+    "input": "mingtianhezhangwei",
+    "context": null,
+    "committed": null,
+    "marked": "ming'tian'he'zhang'wei",
+    "cursor": 22,
+    "window": {
+      "preedit": [
+        [
+          "ming'tian'he'zhang'wei",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 22,
+      "rows": [
+        {
+          "index": "1",
+          "text": "明天和张薇",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "明天和张伟",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "明天和长为",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "明天",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "明天和张薇开会",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "6",
+          "text": "明天和",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "7",
+          "text": "命题",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "8",
+          "text": "名",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "9",
+          "text": "明",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/21",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "46-mingtianhezhangweik.png",
+    "input": "mingtianhezhangweik",
+    "context": null,
+    "committed": null,
+    "marked": "ming'tian'he'zhang'wei'k",
+    "cursor": 24,
+    "window": {
+      "preedit": [
+        [
+          "ming'tian'he'zhang'wei'k",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 24,
+      "rows": [
+        {
+          "index": "1",
+          "text": "明天和张薇看",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "明天和张薇快",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "明天和张薇可",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "明天和张薇开会",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "明天",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "6",
+          "text": "明天和",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "7",
+          "text": "命题",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "8",
+          "text": "民国",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "9",
+          "text": "名",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/21",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "47-mingtianhezhangweika.png",
+    "input": "mingtianhezhangweika",
+    "context": null,
+    "committed": null,
+    "marked": "ming'tian'he'zhang'wei'ka",
+    "cursor": 25,
+    "window": {
+      "preedit": [
+        [
+          "ming'tian'he'zhang'wei'ka",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 25,
+      "rows": [
+        {
+          "index": "1",
+          "text": "明天和张薇卡",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "明天和张薇啊",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "明天和张薇吗",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "明天",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "明天和张薇开会",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "6",
+          "text": "明天和",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "7",
+          "text": "命题",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "8",
+          "text": "名",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "9",
+          "text": "明",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/8",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "48-mingtianhezhangweikai.png",
+    "input": "mingtianhezhangweikai",
+    "context": null,
+    "committed": null,
+    "marked": "ming'tian'he'zhang'wei'kai",
+    "cursor": 26,
+    "window": {
+      "preedit": [
+        [
+          "ming'tian'he'zhang'wei'kai",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 26,
+      "rows": [
+        {
+          "index": "1",
+          "text": "明天和张薇开",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "明天和张薇凯",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "明天和张薇来",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "明天",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "明天和张薇开会",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "6",
+          "text": "明天和",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "7",
+          "text": "命题",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "8",
+          "text": "名",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "9",
+          "text": "明",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/8",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "49-mingtianhezhangweikaih.png",
+    "input": "mingtianhezhangweikaih",
+    "context": null,
+    "committed": null,
+    "marked": "ming'tian'he'zhang'wei'kai'h",
+    "cursor": 28,
+    "window": {
+      "preedit": [
+        [
+          "ming'tian'he'zhang'wei'kai'h",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 28,
+      "rows": [
+        {
+          "index": "1",
+          "text": "明天和张薇开会",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "明天",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "明天和",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "命题",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "名",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "6",
+          "text": "明",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "7",
+          "text": "命",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "8",
+          "text": "铭",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "9",
+          "text": "鸣",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/8",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "50-mingtianhezhangweikaihu.png",
+    "input": "mingtianhezhangweikaihu",
+    "context": null,
+    "committed": null,
+    "marked": "ming'tian'he'zhang'wei'kai'hu",
+    "cursor": 29,
+    "window": {
+      "preedit": [
+        [
+          "ming'tian'he'zhang'wei'kai'hu",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 29,
+      "rows": [
+        {
+          "index": "1",
+          "text": "明天和张薇开会",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "明天和张薇凯湖",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "明天和张薇开户",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "明天和张薇开胡",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "明天",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "6",
+          "text": "明天和",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "7",
+          "text": "命题",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "8",
+          "text": "名",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "9",
+          "text": "明",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/8",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "51-mingtianhezhangweikaihui.png",
+    "input": "mingtianhezhangweikaihui",
+    "context": null,
+    "committed": null,
+    "marked": "ming'tian'he'zhang'wei'kai'hui",
+    "cursor": 30,
+    "window": {
+      "preedit": [
+        [
+          "ming'tian'he'zhang'wei'kai'hui",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 30,
+      "rows": [
+        {
+          "index": "1",
+          "text": "明天和张薇开会",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "明天",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "明天和",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "命题",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "名",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "6",
+          "text": "明",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "7",
+          "text": "命",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "8",
+          "text": "铭",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "9",
+          "text": "鸣",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/8",
+      "previous_page": false,
+      "next_page": true
+    }
+  }
+]

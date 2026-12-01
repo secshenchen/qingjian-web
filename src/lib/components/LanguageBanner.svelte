@@ -39,7 +39,7 @@
 
 {#if target}
 	<div
-		class="relative z-2 mx-auto mt-1 flex w-[calc(100%-24px)] flex-wrap items-center gap-x-4 gap-y-2 rounded-[14px] border border-[#cfe3d6] bg-[#f0f7f2] px-4 py-2.5 text-[13px] desk:w-[min(1152px,calc(100%-40px))]"
+		class="relative z-2 flex flex-wrap items-center justify-center gap-x-4 gap-y-1 bg-band px-5 py-2 text-[13px]"
 		lang={target}
 		role="region"
 		aria-label={m.lang_menu_label({}, { locale: target })}
@@ -52,7 +52,7 @@
 			data-sveltekit-reload>{m.banner_switch({}, { locale: target })}</a
 		>
 		<button
-			class="ml-auto inline-flex items-center gap-1 text-muted transition-colors hover:text-teal"
+			class="inline-flex items-center gap-1 text-muted transition-colors hover:text-ink"
 			onclick={dismiss}
 		>
 			<XIcon size={14} />

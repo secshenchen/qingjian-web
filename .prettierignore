@@ -17,3 +17,5 @@ src/content/upstream.json
 # Paraglide / inlang 自己生成的缓存，只有 settings.json 是手写的
 /project.inlang/*
 !/project.inlang/settings.json
+# 首页演示的逐帧数据，由 scripts/render-home-demos.sh 生成
+src/lib/components/home/frames/

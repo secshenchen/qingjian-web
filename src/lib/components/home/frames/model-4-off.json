@@ -1,0 +1,1536 @@
+[
+  {
+    "file": "00-t.png",
+    "input": "t",
+    "context": null,
+    "committed": null,
+    "marked": "t",
+    "cursor": 1,
+    "window": {
+      "preedit": [
+        [
+          "t",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 1,
+      "rows": [
+        {
+          "index": "1",
+          "text": "他",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "t",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "🦖",
+          "annotation": [
+            [
+              "t",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "太",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "她",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/101",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "01-ti.png",
+    "input": "ti",
+    "context": null,
+    "committed": null,
+    "marked": "ti",
+    "cursor": 2,
+    "window": {
+      "preedit": [
+        [
+          "ti",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 2,
+      "rows": [
+        {
+          "index": "1",
+          "text": "提",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "ti",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "替",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "体",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "题",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/101",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "02-tia.png",
+    "input": "tia",
+    "context": null,
+    "committed": null,
+    "marked": "tia",
+    "cursor": 3,
+    "window": {
+      "preedit": [
+        [
+          "tia",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 3,
+      "rows": [
+        {
+          "index": "1",
+          "text": "Tia",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "提案",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "提按",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "天",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "条",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/101",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "03-tian.png",
+    "input": "tian",
+    "context": null,
+    "committed": null,
+    "marked": "tian",
+    "cursor": 4,
+    "window": {
+      "preedit": [
+        [
+          "tian",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 4,
+      "rows": [
+        {
+          "index": "1",
+          "text": "天",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "甜",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "🍩",
+          "annotation": [
+            [
+              "甜",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "田",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "舔",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/101",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "04-tianq.png",
+    "input": "tianq",
+    "context": null,
+    "committed": null,
+    "marked": "tian'q",
+    "cursor": 6,
+    "window": {
+      "preedit": [
+        [
+          "tian'q",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 6,
+      "rows": [
+        {
+          "index": "1",
+          "text": "天气",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "🌡",
+          "annotation": [
+            [
+              "天气",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "🌀",
+          "annotation": [
+            [
+              "天气",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "天启",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "天桥",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/92",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "05-tianqi.png",
+    "input": "tianqi",
+    "context": null,
+    "committed": null,
+    "marked": "tian'qi",
+    "cursor": 7,
+    "window": {
+      "preedit": [
+        [
+          "tian'qi",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 7,
+      "rows": [
+        {
+          "index": "1",
+          "text": "天气",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "🌡",
+          "annotation": [
+            [
+              "天气",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "🌀",
+          "annotation": [
+            [
+              "天气",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "天启",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "天齐",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/89",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "06-tianqiy.png",
+    "input": "tianqiy",
+    "context": null,
+    "committed": null,
+    "marked": "tian'qi'y",
+    "cursor": 9,
+    "window": {
+      "preedit": [
+        [
+          "tian'qi'y",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 9,
+      "rows": [
+        {
+          "index": "1",
+          "text": "天气预报",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "天气影响",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "天气原因",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "天气炎热",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "天气越来越冷",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/68",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "07-tianqiyu.png",
+    "input": "tianqiyu",
+    "context": null,
+    "committed": null,
+    "marked": "tian'qi'yu",
+    "cursor": 10,
+    "window": {
+      "preedit": [
+        [
+          "tian'qi'yu",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 10,
+      "rows": [
+        {
+          "index": "1",
+          "text": "天气与",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "天气预报",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "天气预测",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "天气预报员",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "天气",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/66",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "08-tianqiyub.png",
+    "input": "tianqiyub",
+    "context": null,
+    "committed": null,
+    "marked": "tian'qi'yu'b",
+    "cursor": 12,
+    "window": {
+      "preedit": [
+        [
+          "tian'qi'yu'b",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 12,
+      "rows": [
+        {
+          "index": "1",
+          "text": "天气预报",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "天气预报员",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "天气",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "🌡",
+          "annotation": [
+            [
+              "天气",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "🌀",
+          "annotation": [
+            [
+              "天气",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/65",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "09-tianqiyuba.png",
+    "input": "tianqiyuba",
+    "context": null,
+    "committed": null,
+    "marked": "tian'qi'yu'ba",
+    "cursor": 13,
+    "window": {
+      "preedit": [
+        [
+          "tian'qi'yu'ba",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 13,
+      "rows": [
+        {
+          "index": "1",
+          "text": "天气与巴",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "天气与吧",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "天气与八",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "天气预报",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "天气预报员",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/65",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "10-tianqiyubao.png",
+    "input": "tianqiyubao",
+    "context": null,
+    "committed": null,
+    "marked": "tian'qi'yu'bao",
+    "cursor": 14,
+    "window": {
+      "preedit": [
+        [
+          "tian'qi'yu'bao",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 14,
+      "rows": [
+        {
+          "index": "1",
+          "text": "天气预报",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "天气预报员",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "天气",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "🌡",
+          "annotation": [
+            [
+              "天气",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "🌀",
+          "annotation": [
+            [
+              "天气",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/65",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "11-tianqiyubaos.png",
+    "input": "tianqiyubaos",
+    "context": null,
+    "committed": null,
+    "marked": "tian'qi'yu'bao's",
+    "cursor": 16,
+    "window": {
+      "preedit": [
+        [
+          "tian'qi'yu'bao's",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 16,
+      "rows": [
+        {
+          "index": "1",
+          "text": "天气预报说",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "天气预报是",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "天气预报上",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "天气预报",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "天气",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/65",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "12-tianqiyubaosh.png",
+    "input": "tianqiyubaosh",
+    "context": null,
+    "committed": null,
+    "marked": "tian'qi'yu'bao'sh",
+    "cursor": 17,
+    "window": {
+      "preedit": [
+        [
+          "tian'qi'yu'bao'sh",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 17,
+      "rows": [
+        {
+          "index": "1",
+          "text": "天气预报说",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "天气预报是",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "天气预报上",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "天气预报",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "天气",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/63",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "13-tianqiyubaoshu.png",
+    "input": "tianqiyubaoshu",
+    "context": null,
+    "committed": null,
+    "marked": "tian'qi'yu'bao'shu",
+    "cursor": 18,
+    "window": {
+      "preedit": [
+        [
+          "tian'qi'yu'bao'shu",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 18,
+      "rows": [
+        {
+          "index": "1",
+          "text": "天气预报书",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "天气预报是",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "天气预报数",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "天气预报",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "天气",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/65",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "14-tianqiyubaoshuo.png",
+    "input": "tianqiyubaoshuo",
+    "context": null,
+    "committed": null,
+    "marked": "tian'qi'yu'bao'shuo",
+    "cursor": 19,
+    "window": {
+      "preedit": [
+        [
+          "tian'qi'yu'bao'shuo",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 19,
+      "rows": [
+        {
+          "index": "1",
+          "text": "天气预报说",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "天气预报硕",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "天气预报数",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "天气预报",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "天气",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/65",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "15-tianqiyubaoshuom.png",
+    "input": "tianqiyubaoshuom",
+    "context": null,
+    "committed": null,
+    "marked": "tian'qi'yu'bao'shuo'm",
+    "cursor": 21,
+    "window": {
+      "preedit": [
+        [
+          "tian'qi'yu'bao'shuo'm",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 21,
+      "rows": [
+        {
+          "index": "1",
+          "text": "天气预报说没",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "天气预报说嘛",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "天气预报说吗",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "天气预报",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "天气",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/63",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "16-tianqiyubaoshuomi.png",
+    "input": "tianqiyubaoshuomi",
+    "context": null,
+    "committed": null,
+    "marked": "tian'qi'yu'bao'shuo'mi",
+    "cursor": 22,
+    "window": {
+      "preedit": [
+        [
+          "tian'qi'yu'bao'shuo'mi",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 22,
+      "rows": [
+        {
+          "index": "1",
+          "text": "天气预报说米",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "天气预报说你",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "天气预报说密",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "天气预报",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "天气",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/65",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "17-tianqiyubaoshuomin.png",
+    "input": "tianqiyubaoshuomin",
+    "context": null,
+    "committed": null,
+    "marked": "tian'qi'yu'bao'shuo'min",
+    "cursor": 23,
+    "window": {
+      "preedit": [
+        [
+          "tian'qi'yu'bao'shuo'min",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 23,
+      "rows": [
+        {
+          "index": "1",
+          "text": "天气预报说民",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "天气预报说敏",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "天气预报说闽",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "天气预报",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "天气",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/65",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "18-tianqiyubaoshuoming.png",
+    "input": "tianqiyubaoshuoming",
+    "context": null,
+    "committed": null,
+    "marked": "tian'qi'yu'bao'shuo'ming",
+    "cursor": 24,
+    "window": {
+      "preedit": [
+        [
+          "tian'qi'yu'bao'shuo'ming",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 24,
+      "rows": [
+        {
+          "index": "1",
+          "text": "天气预报说明",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "天气预报说名",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "天气预报说命",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "天气预报",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "天气",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/65",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "19-tianqiyubaoshuomingt.png",
+    "input": "tianqiyubaoshuomingt",
+    "context": null,
+    "committed": null,
+    "marked": "tian'qi'yu'bao'shuo'ming't",
+    "cursor": 26,
+    "window": {
+      "preedit": [
+        [
+          "tian'qi'yu'bao'shuo'ming't",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 26,
+      "rows": [
+        {
+          "index": "1",
+          "text": "天气预报说明天",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "天气预报说明他",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "天气预报说明她",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "天气预报",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "天气",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/59",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "20-tianqiyubaoshuomingti.png",
+    "input": "tianqiyubaoshuomingti",
+    "context": null,
+    "committed": null,
+    "marked": "tian'qi'yu'bao'shuo'ming'ti",
+    "cursor": 27,
+    "window": {
+      "preedit": [
+        [
+          "tian'qi'yu'bao'shuo'ming'ti",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 27,
+      "rows": [
+        {
+          "index": "1",
+          "text": "天气预报说命题",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "天气预报说明体",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "天气预报说名替",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "天气预报",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "天气",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/65",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "21-tianqiyubaoshuomingtia.png",
+    "input": "tianqiyubaoshuomingtia",
+    "context": null,
+    "committed": null,
+    "marked": "tian'qi'yu'bao'shuo'ming'tia",
+    "cursor": 28,
+    "window": {
+      "preedit": [
+        [
+          "tian'qi'yu'bao'shuo'ming'tia",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 28,
+      "rows": [
+        {
+          "index": "1",
+          "text": "天气预报说明天",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "天气预报说名天",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "天气预报说名田",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "天气预报",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "天气",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/65",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "22-tianqiyubaoshuomingtian.png",
+    "input": "tianqiyubaoshuomingtian",
+    "context": null,
+    "committed": null,
+    "marked": "tian'qi'yu'bao'shuo'ming'tian",
+    "cursor": 29,
+    "window": {
+      "preedit": [
+        [
+          "tian'qi'yu'bao'shuo'ming'tian",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 29,
+      "rows": [
+        {
+          "index": "1",
+          "text": "天气预报说明天",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "天气预报说名天",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "天气预报说名田",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "天气预报",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "天气",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/65",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "23-tianqiyubaoshuomingtiany.png",
+    "input": "tianqiyubaoshuomingtiany",
+    "context": null,
+    "committed": null,
+    "marked": "tian'qi'yu'bao'shuo'ming'tian'y",
+    "cursor": 31,
+    "window": {
+      "preedit": [
+        [
+          "tian'qi'yu'bao'shuo'ming'tian'y",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 31,
+      "rows": [
+        {
+          "index": "1",
+          "text": "天气预报说明天要",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "天气预报说明天也",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "天气预报说明天又",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "天气预报",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "天气",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/59",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "24-tianqiyubaoshuomingtianyo.png",
+    "input": "tianqiyubaoshuomingtianyo",
+    "context": null,
+    "committed": null,
+    "marked": "tian'qi'yu'bao'shuo'ming'tian'yo",
+    "cursor": 32,
+    "window": {
+      "preedit": [
+        [
+          "tian'qi'yu'bao'shuo'ming'tian'yo",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 32,
+      "rows": [
+        {
+          "index": "1",
+          "text": "天气预报说明天哟",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "天气预报说明天要",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "天气预报说明天唷",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "天气预报",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "天气",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/65",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "25-tianqiyubaoshuomingtianyou.png",
+    "input": "tianqiyubaoshuomingtianyou",
+    "context": null,
+    "committed": null,
+    "marked": "tian'qi'yu'bao'shuo'ming'tian'you",
+    "cursor": 33,
+    "window": {
+      "preedit": [
+        [
+          "tian'qi'yu'bao'shuo'ming'tian'you",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 33,
+      "rows": [
+        {
+          "index": "1",
+          "text": "天气预报说明天又",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "天气预报说明天有",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "天气预报说明天由",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "天气预报",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "天气",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/65",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "26-tianqiyubaoshuomingtianyouy.png",
+    "input": "tianqiyubaoshuomingtianyouy",
+    "context": null,
+    "committed": null,
+    "marked": "tian'qi'yu'bao'shuo'ming'tian'you'y",
+    "cursor": 35,
+    "window": {
+      "preedit": [
+        [
+          "tian'qi'yu'bao'shuo'ming'tian'you'y",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 35,
+      "rows": [
+        {
+          "index": "1",
+          "text": "天气预报说明天又要",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "天气预报说明天又有",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "天气预报说明天有一",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "天气预报",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "天气",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/59",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "27-tianqiyubaoshuomingtianyouyu.png",
+    "input": "tianqiyubaoshuomingtianyouyu",
+    "context": null,
+    "committed": null,
+    "marked": "tian'qi'yu'bao'shuo'ming'tian'you'yu",
+    "cursor": 36,
+    "window": {
+      "preedit": [
+        [
+          "tian'qi'yu'bao'shuo'ming'tian'you'yu",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 36,
+      "rows": [
+        {
+          "index": "1",
+          "text": "天气预报说明天由于",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "天气预报说明天又于",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "天气预报说明天又与",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "天气预报",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "天气",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/65",
+      "previous_page": false,
+      "next_page": true
+    }
+  }
+]

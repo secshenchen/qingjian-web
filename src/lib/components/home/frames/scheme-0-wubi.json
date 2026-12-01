@@ -1,0 +1,214 @@
+[
+  {
+    "file": "00-l.png",
+    "input": "l",
+    "context": null,
+    "committed": null,
+    "marked": "l",
+    "cursor": 1,
+    "window": {
+      "preedit": [
+        [
+          "l",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 1,
+      "rows": [
+        {
+          "index": "1",
+          "text": "国",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "田",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "了",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "l",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "来",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/100",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "01-lt.png",
+    "input": "lt",
+    "context": null,
+    "committed": null,
+    "marked": "l't",
+    "cursor": 3,
+    "window": {
+      "preedit": [
+        [
+          "l't",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 3,
+      "rows": [
+        {
+          "index": "1",
+          "text": "图",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "力",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "老铁",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "Lt",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "两天",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/100",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "02-lti.png",
+    "input": "lti",
+    "context": null,
+    "committed": null,
+    "marked": "l'ti",
+    "cursor": 4,
+    "window": {
+      "preedit": [
+        [
+          "l'ti",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 4,
+      "rows": [
+        {
+          "index": "1",
+          "text": "囷",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "楼梯",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "立体",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "流体",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "连体",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/70",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "03-ltif.png",
+    "input": "ltif",
+    "context": null,
+    "committed": null,
+    "marked": "l'ti'f",
+    "cursor": 6,
+    "window": {
+      "preedit": [
+        [
+          "l'ti'f",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 6,
+      "rows": [
+        {
+          "index": "1",
+          "text": "输入法",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "楼梯扶手",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "立体浮雕",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "楼梯",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "立体",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/28",
+      "previous_page": false,
+      "next_page": true
+    }
+  }
+]

@@ -1,187 +1,211 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
 	import ArrowDownIcon from 'phosphor-svelte/lib/ArrowDownIcon';
-	import ArrowRightIcon from 'phosphor-svelte/lib/ArrowRightIcon';
-	import XIcon from 'phosphor-svelte/lib/XIcon';
+	import CaretRightIcon from 'phosphor-svelte/lib/CaretRightIcon';
 	import Button from '$lib/components/Button.svelte';
 	import Seo from '$lib/components/Seo.svelte';
-	import IconCircle from '$lib/components/IconCircle.svelte';
-	import SectionHeading from '$lib/components/SectionHeading.svelte';
-	import TypingDemo from '$lib/components/TypingDemo.svelte';
-	import { benefits, exampleCandidates, features, nonGoals } from '$lib/data';
+	import CorrectionDemo from '$lib/components/home/CorrectionDemo.svelte';
+	import LearningDemo from '$lib/components/home/LearningDemo.svelte';
+	import ModelDemo from '$lib/components/home/ModelDemo.svelte';
+	import NativeDemo from '$lib/components/home/NativeDemo.svelte';
+	import SchemeDemo from '$lib/components/home/SchemeDemo.svelte';
+	import TranslationDemo from '$lib/components/home/TranslationDemo.svelte';
 	import { localized } from '$lib/i18n';
 	import { m } from '$lib/paraglide/messages';
-	import { getLocale } from '$lib/paraglide/runtime';
 	import { downloadsOpen } from '$lib/releases';
 
-	/** 候选示例当前展示的学习语言 */
-	let exampleLanguage = $state<'en' | 'ja'>('en');
+	const strip = [
+		m.home_strip_model,
+		m.home_strip_correct,
+		m.home_strip_schemes,
+		m.home_strip_learn,
+		m.home_strip_native,
+		m.home_strip_private
+	];
 
-	/** 版式按中文的字数排的：中文标题与卖点说明不断行最好看，别的语言更长，得允许换行 */
-	const cjk = ['zh-Hans', 'zh-Hant'].includes(getLocale());
+	/** 隐私一节的四个要点，出自隐私页 */
+	const privacy = [
+		m.home_privacy_account,
+		m.home_privacy_telemetry,
+		m.home_privacy_server,
+		m.home_privacy_cloud
+	];
+
+	/** 生态一节右侧的三块 */
+	const ecosystem = [
+		{ title: m.home_more_dicts, desc: m.home_more_dicts_desc },
+		{ title: m.home_more_themes, desc: m.home_more_themes_desc },
+		{ title: m.home_more_tools, desc: m.home_more_tools_desc }
+	];
 </script>
 
 <Seo description={m.home_seo_desc()} />
 
-<section class="relative">
-	<div
-		class="mx-auto flex w-full max-w-[1280px] flex-col px-5 pt-[25px] pb-[15px] desk:grid desk:min-h-[440px] desk:grid-cols-[44%_56%] desk:items-center desk:pt-[22px] desk:pb-9 min-[1101px]:min-h-[470px] min-[1101px]:grid-cols-[43%_57%] min-[1101px]:px-[38px]"
+<section class="px-5 pt-16 pb-10 text-center desk:pt-24">
+	<h1
+		class="mx-auto text-[44px] leading-[1.08] font-bold tracking-[-.02em] desk:text-[80px] desk:leading-[1.05]"
 	>
-		<div class="relative z-2 w-full pl-0 desk:w-auto desk:pl-3 min-[1101px]:pl-[30px]">
-			<h1
-				class="font-song text-[32px] leading-[1.35] font-bold desk:tracking-[1px] min-[1101px]:text-[clamp(32px,3.3vw,45px)] {cjk
-					? 'whitespace-nowrap'
-					: 'text-balance'}"
-			>
-				{m.home_title()}
-			</h1>
-			<p class="mt-4 max-w-[460px] text-[13px] leading-[1.8] text-[#60717f] min-[1101px]:text-sm">
-				{m.home_intro_1()}<br class="hidden desk:inline" />{m.home_intro_2()}
-			</p>
-			<div
-				class="mt-5 text-[13px] tracking-[.5px] text-[#336f33] desk:text-xs min-[1101px]:text-sm"
-			>
-				{m.home_tag_local()}
-				<b class="px-[6px] font-normal text-[#99b799] desk:px-[5px] min-[1101px]:px-[9px]">·</b>
-				{m.home_tag_one()}
-				<b class="px-[6px] font-normal text-[#99b799] desk:px-[5px] min-[1101px]:px-[9px]">·</b>
-				{m.home_tag_better()}
-				<b class="px-[6px] font-normal text-[#99b799] desk:px-[5px] min-[1101px]:px-[9px]">·</b>
-				{m.home_tag_platforms()}
-			</div>
-			<div class="mt-[25px] flex flex-wrap gap-[13px] desk:gap-2 min-[1101px]:gap-[13px]">
-				<Button class="desk:px-4 min-[1101px]:px-[25px]" href={localized(resolve('/download'))}>
-					{downloadsOpen ? m.home_download() : m.home_download_soon()}
-					<ArrowDownIcon size={18} />
-				</Button>
-				<Button
-					class="desk:px-4 min-[1101px]:px-[22px]"
-					variant="outline"
-					href={localized(resolve('/docs'))}
-				>
-					{m.home_docs()}
-					<ArrowRightIcon size={18} />
-				</Button>
-			</div>
-			<!-- 楷体手写点缀：窄屏和宽屏显示，中间档位置不够则藏起来 -->
-			<div
-				class="mt-[25px] ml-[3px] block rotate-[-6deg] font-kai text-[16px] leading-[1.4] tracking-[2px] text-[#7a9b7a] desk:hidden wide:mt-[30px] wide:block wide:text-lg"
-			>
-				{m.home_handwritten_1()}<br /><span class="pl-[35px]">{m.home_handwritten_2()}</span>
-			</div>
-		</div>
-
-		<TypingDemo />
+		{m.home_hero_title_1()}<br />{m.home_hero_title_2()}
+	</h1>
+	<p
+		class="mx-auto mt-6 max-w-[34em] text-[17px] leading-[1.7] text-balance text-muted desk:text-[19px]"
+	>
+		{m.home_hero_intro()}
+	</p>
+	<div class="mt-8 flex flex-wrap items-center justify-center gap-x-4 gap-y-3">
+		<Button href={localized(resolve('/download'))}>
+			{downloadsOpen ? m.home_download() : m.home_download_soon()}
+			<ArrowDownIcon size={17} />
+		</Button>
+		<Button variant="outline" href={localized(resolve('/docs'))}>
+			{m.home_docs()}
+			<CaretRightIcon size={15} />
+		</Button>
 	</div>
 </section>
 
-<div class="wrap">
-	<!-- 四个卖点条 -->
-	<section
-		class="mt-[18px] grid grid-cols-2 gap-x-1 gap-y-[18px] rounded-[14px] bg-[#f0f7f2d9] py-[15px] desk:mt-3 desk:gap-[18px] desk:p-[18px] wide:min-h-[72px] wide:grid-cols-4 wide:items-center wide:gap-0 wide:p-0"
-	>
-		{#each benefits as benefit, i (benefit.title)}
-			<div class="relative flex items-center gap-2 px-3 desk:gap-2.5 desk:px-[14px] wide:gap-4">
-				<!-- 桌面版用竖线分隔，第一格和平板第三格不画 -->
-				{#if i > 0}
-					<span
-						class="absolute left-0 hidden h-[35px] w-px bg-line wide:block {i === 2
-							? 'hidden wide:block'
-							: ''}"
-					></span>
-				{/if}
-				<IconCircle
-					icon={benefit.icon}
-					class="size-[35px] rounded-[16px] desk:size-[45px] desk:rounded-[20px]"
-				/>
-				<div>
-					<strong class="text-xs desk:text-sm">{benefit.title()}</strong>
-					<p
-						class="mt-[2px] max-w-[110px] text-[9px] leading-[1.55] text-muted desk:max-w-none desk:text-[11px] min-[1061px]:text-[11px] {cjk
-							? 'desk:whitespace-nowrap'
-							: ''}"
-					>
-						{benefit.desc()}
-					</p>
-				</div>
-			</div>
+<section class="mx-auto max-w-[1120px] px-5">
+	<CorrectionDemo />
+	<p class="mx-auto mt-5 max-w-[46em] text-center text-[13px] leading-[1.7] text-muted">
+		{m.home_demo_caption()}
+	</p>
+	<ul class="mt-12 flex flex-wrap justify-center gap-x-8 gap-y-3 text-[15px] text-ink/80">
+		{#each strip as label (label)}
+			<li>{label()}</li>
 		{/each}
-	</section>
+	</ul>
+</section>
 
-	<section id="features" class="scroll-mt-3">
-		<SectionHeading title={m.home_features_title()} desc={m.home_features_desc()} />
-		<div class="grid grid-cols-2 gap-3 wide:grid-cols-4">
-			{#each features as feature (feature.title)}
-				<article
-					class="min-h-[208px] rounded-lg border border-line bg-white/86 p-3.5 shadow-[0_2px_9px_#1a766408] max:h-auto max:min-h-[190px] desk:min-h-[180px] desk:px-[17px] desk:pt-3 desk:pb-[15px] wide:min-h-[183px]"
-				>
-					<IconCircle icon={feature.icon} />
-					<h3 class="mt-2.5 mb-[7px] text-sm leading-[1.4] desk:text-[15.5px] desk:leading-[1.3]">
-						{feature.title()}
-					</h3>
-					<p class="text-xs leading-[1.65] text-muted desk:text-[13.5px] desk:leading-[1.4]">
-						{feature.desc()}
-					</p>
-				</article>
-			{/each}
-		</div>
-	</section>
+<section class="mt-24 bg-band px-5 py-24 desk:py-32">
+	<div class="mx-auto max-w-[1120px]">
+		<header class="mx-auto max-w-[44em] text-center text-balance">
+			<p class="text-[17px] font-semibold text-teal">{m.home_schemes_kicker()}</p>
+			<h2 class="mt-2 text-[34px] leading-[1.15] font-bold tracking-[-.01em] desk:text-[52px]">
+				{m.home_schemes_title()}
+			</h2>
+			<p class="mt-5 text-[17px] leading-[1.7] text-muted">{m.home_schemes_desc()}</p>
+		</header>
+		<div class="mt-16"><SchemeDemo /></div>
+	</div>
+</section>
 
-	<!-- 候选窗口长什么样：敲 kaifa 的前五个候选，切换学习语言看同一列译词的变化 -->
-	<section id="example" class="scroll-mt-3">
-		<SectionHeading title={m.home_example_title()} desc={m.home_example_desc()} />
-		<div class="mx-auto max-w-[560px] rounded-lg border border-line bg-white/86 p-4 desk:p-5">
-			<div class="mb-3 flex items-center justify-between">
-				<div class="text-[13px] text-[#777]">kai'fa</div>
-				<div
-					role="tablist"
-					aria-label={m.home_example_tabs()}
-					class="flex gap-1 rounded-full bg-[#eef3f1] p-[3px]"
-				>
-					{#each Object.entries(exampleCandidates) as [id, option] (id)}
-						<button
-							role="tab"
-							aria-selected={exampleLanguage === id}
-							class="rounded-full px-3 py-1 text-[12px] transition-colors {exampleLanguage === id
-								? 'bg-white font-medium text-teal shadow-[0_1px_3px_#1a766414]'
-								: 'text-muted hover:text-teal'}"
-							onclick={() => (exampleLanguage = id as 'en' | 'ja')}
-						>
-							{option.label()}
-						</button>
-					{/each}
-				</div>
-			</div>
-			<ol class="flex flex-col gap-[3px]">
-				{#each exampleCandidates[exampleLanguage].rows as row, i (row.word)}
-					<li
-						class="flex items-center gap-3 rounded-md px-2 py-[5px] {i === 0 ? 'bg-[#dce9ff]' : ''}"
-					>
-						<small class="w-3 text-xs text-[#aaa]">{i + 1}</small>
-						<strong class="text-[17px] font-medium" lang="zh-Hans">{row.word}</strong>
-						<span class="ml-auto text-[13px] {row.fresh ? 'text-[#d97a1a]' : 'text-[#888]'}"
-							>{row.gloss}</span
-						>
-					</li>
-				{/each}
-			</ol>
-			<p class="mt-3 text-[11px] leading-[1.6] text-muted">
-				{m.home_example_note()}
-			</p>
-		</div>
-	</section>
+<section class="px-5 py-24 desk:py-32">
+	<div class="mx-auto max-w-[1120px]">
+		<header class="mx-auto max-w-[44em] text-center text-balance">
+			<p class="text-[17px] font-semibold text-teal">{m.home_model_kicker()}</p>
+			<h2 class="mt-2 text-[34px] leading-[1.15] font-bold tracking-[-.01em] desk:text-[52px]">
+				{m.home_model_title()}
+			</h2>
+			<p class="mt-5 text-[17px] leading-[1.7] text-muted">{m.home_model_desc()}</p>
+			<!-- eslint-disable-next-line svelte/no-navigation-without-resolve -- 外部链接 -->
+			<a
+				class="mt-4 inline-flex items-center gap-1 text-[17px] text-teal hover:underline"
+				href="https://github.com/dd1000001000/zhiyi_ime"
+				target="_blank"
+				rel="noopener"
+			>
+				{m.home_model_partner()}<CaretRightIcon size={15} />
+			</a>
+		</header>
+		<div class="mt-16"><ModelDemo /></div>
+	</div>
+</section>
 
-	<section id="non-goals" class="scroll-mt-3">
-		<SectionHeading title={m.home_nongoals_title()} desc={m.home_nongoals_desc()} />
-		<ul class="mx-auto grid max-w-[760px] grid-cols-1 gap-2 desk:grid-cols-2">
-			{#each nonGoals as item (item)}
+<section class="bg-band px-5 py-24 desk:py-32">
+	<div class="mx-auto max-w-[1120px]">
+		<header class="mx-auto max-w-[44em] text-center text-balance">
+			<p class="text-[17px] font-semibold text-teal">{m.home_learn_kicker()}</p>
+			<h2 class="mt-2 text-[34px] leading-[1.15] font-bold tracking-[-.01em] desk:text-[52px]">
+				{m.home_learn_title()}
+			</h2>
+			<p class="mt-5 text-[17px] leading-[1.7] text-muted">{m.home_learn_desc()}</p>
+		</header>
+		<div class="mt-16"><LearningDemo /></div>
+	</div>
+</section>
+
+<section class="px-5 py-24 desk:py-32">
+	<div class="mx-auto max-w-[1120px]">
+		<header class="mx-auto max-w-[44em] text-center text-balance">
+			<p class="text-[17px] font-semibold text-teal">{m.home_privacy_kicker()}</p>
+			<h2 class="mt-2 text-[34px] leading-[1.15] font-bold tracking-[-.01em] desk:text-[52px]">
+				{m.home_privacy_title()}
+			</h2>
+			<p class="mt-5 text-[17px] leading-[1.7] text-muted">{m.home_privacy_desc()}</p>
+			<!-- eslint-disable svelte/no-navigation-without-resolve -- 站内链接经 localized()：先 resolve()，再加语言前缀 -->
+			<a
+				class="mt-4 inline-flex items-center gap-1 text-[17px] text-teal hover:underline"
+				href={localized(resolve('/privacy'))}
+			>
+				{m.home_privacy_more()}<CaretRightIcon size={15} />
+			</a>
+			<!-- eslint-enable svelte/no-navigation-without-resolve -->
+		</header>
+		<ul class="mt-16 grid grid-cols-2 gap-4 wide:grid-cols-4">
+			{#each privacy as label (label)}
 				<li
-					class="flex items-center gap-3 rounded-lg border border-line bg-white/86 px-4 py-3 text-[13px] desk:text-sm"
+					class="flex h-[140px] items-center justify-center rounded-[24px] bg-band px-4 text-center text-[20px] font-semibold desk:text-[24px]"
 				>
-					<XIcon size={16} class="shrink-0 text-[#c2513f]" />
-					{item()}
+					{label()}
 				</li>
 			{/each}
 		</ul>
-	</section>
-</div>
+	</div>
+</section>
+
+<section class="bg-band px-5 py-24 desk:py-32">
+	<div class="mx-auto max-w-[1120px]">
+		<header class="mx-auto max-w-[44em] text-center text-balance">
+			<p class="text-[17px] font-semibold text-teal">{m.home_native_kicker()}</p>
+			<h2 class="mt-2 text-[34px] leading-[1.15] font-bold tracking-[-.01em] desk:text-[52px]">
+				{m.home_native_title()}
+			</h2>
+			<p class="mt-5 text-[17px] leading-[1.7] text-muted">{m.home_native_desc()}</p>
+		</header>
+		<div class="mt-16"><NativeDemo /></div>
+	</div>
+</section>
+
+<section class="px-5 py-24 desk:py-32">
+	<div class="mx-auto max-w-[1120px]">
+		<header class="mx-auto max-w-[44em] text-center text-balance">
+			<p class="text-[17px] font-semibold text-teal">{m.home_more_kicker()}</p>
+			<h2 class="mt-2 text-[34px] leading-[1.15] font-bold tracking-[-.01em] desk:text-[52px]">
+				{m.home_more_title()}
+			</h2>
+			<p class="mt-5 text-[17px] leading-[1.7] text-muted">{m.home_more_desc()}</p>
+		</header>
+		<div class="mt-16 grid gap-4 wide:grid-cols-[3fr_2fr]">
+			<div class="flex flex-col gap-4">
+				<TranslationDemo />
+				<div class="px-2">
+					<h3 class="text-[20px] font-semibold">{m.home_more_translation()}</h3>
+					<p class="mt-1 text-[15px] leading-[1.7] text-muted">{m.home_more_translation_desc()}</p>
+				</div>
+			</div>
+			<ul class="grid gap-4">
+				{#each ecosystem as item (item.title)}
+					<li class="flex flex-col justify-center rounded-[24px] bg-band px-7 py-6">
+						<h3 class="text-[20px] font-semibold">{item.title()}</h3>
+						<p class="mt-1 text-[15px] leading-[1.7] text-muted">{item.desc()}</p>
+					</li>
+				{/each}
+			</ul>
+		</div>
+	</div>
+</section>
+
+<!-- 收尾用灰底，接在白底的生态后面；页脚是白底加细线 -->
+<section class="bg-band px-5 py-24 text-center desk:py-32">
+	<img src="/assets/logo.svg" alt="" class="mx-auto size-[72px] rounded-[17px]" />
+	<h2 class="mt-6 text-[34px] font-bold tracking-[-.01em] desk:text-[52px]">
+		{m.home_cta_title()}
+	</h2>
+	<p class="mt-3 text-[17px] text-muted">{m.home_cta_desc()}</p>
+	<div class="mt-8 flex justify-center">
+		<Button href={localized(resolve('/download'))}>
+			{downloadsOpen ? m.home_download() : m.home_download_soon()}
+			<ArrowDownIcon size={17} />
+		</Button>
+	</div>
+</section>

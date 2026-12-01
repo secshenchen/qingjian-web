@@ -1,0 +1,609 @@
+[
+  {
+    "file": "00-y.png",
+    "input": "y",
+    "context": null,
+    "committed": null,
+    "marked": "y",
+    "cursor": 1,
+    "window": {
+      "preedit": [
+        [
+          "y",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 1,
+      "rows": [
+        {
+          "index": "1",
+          "text": "有",
+          "annotation": [
+            [
+              "v. ",
+              "pos"
+            ],
+            [
+              "have",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "y",
+          "annotation": [
+            [
+              "n. ",
+              "pos"
+            ],
+            [
+              "Y",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "一",
+          "annotation": [
+            [
+              "num. ",
+              "pos"
+            ],
+            [
+              "one",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "也",
+          "annotation": [
+            [
+              "adv. ",
+              "pos"
+            ],
+            [
+              "also",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "要",
+          "annotation": [
+            [
+              "v. ",
+              "pos"
+            ],
+            [
+              "want",
+              "gloss"
+            ],
+            [
+              " · ",
+              "separator"
+            ],
+            [
+              "v. ",
+              "pos"
+            ],
+            [
+              "need",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/101",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "01-yi.png",
+    "input": "yi",
+    "context": null,
+    "committed": null,
+    "marked": "yi",
+    "cursor": 2,
+    "window": {
+      "preedit": [
+        [
+          "yi",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 2,
+      "rows": [
+        {
+          "index": "1",
+          "text": "一",
+          "annotation": [
+            [
+              "num. ",
+              "pos"
+            ],
+            [
+              "one",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "以",
+          "annotation": [
+            [
+              "prep. ",
+              "pos"
+            ],
+            [
+              "with",
+              "gloss"
+            ],
+            [
+              " · ",
+              "separator"
+            ],
+            [
+              "prep. ",
+              "pos"
+            ],
+            [
+              "by",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "已",
+          "annotation": [
+            [
+              "adv. ",
+              "pos"
+            ],
+            [
+              "already",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "亦",
+          "annotation": [
+            [
+              "adv. ",
+              "pos"
+            ],
+            [
+              "also",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "亿",
+          "annotation": [
+            [
+              "num. ",
+              "pos"
+            ],
+            [
+              "hundred million",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/100",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "02-yin.png",
+    "input": "yin",
+    "context": null,
+    "committed": null,
+    "marked": "yin",
+    "cursor": 3,
+    "window": {
+      "preedit": [
+        [
+          "yin",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 3,
+      "rows": [
+        {
+          "index": "1",
+          "text": "因",
+          "annotation": [
+            [
+              "conj. ",
+              "pos"
+            ],
+            [
+              "because",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "yin",
+          "annotation": [
+            [
+              "n. ",
+              "pos"
+            ],
+            [
+              "阴",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "☯",
+          "annotation": [
+            [
+              "yin",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "印",
+          "annotation": [
+            [
+              "n. ",
+              "pos"
+            ],
+            [
+              "seal",
+              "gloss"
+            ],
+            [
+              " · ",
+              "separator"
+            ],
+            [
+              "n. ",
+              "pos"
+            ],
+            [
+              "stamp",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "银",
+          "annotation": [
+            [
+              "n. ",
+              "pos"
+            ],
+            [
+              "silver",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/101",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "03-yiny.png",
+    "input": "yiny",
+    "context": null,
+    "committed": null,
+    "marked": "yin'y",
+    "cursor": 5,
+    "window": {
+      "preedit": [
+        [
+          "yin'y",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 5,
+      "rows": [
+        {
+          "index": "1",
+          "text": "音乐",
+          "annotation": [
+            [
+              "n. ",
+              "pos"
+            ],
+            [
+              "music",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "🎹",
+          "annotation": [
+            [
+              "音乐",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "🥁",
+          "annotation": [
+            [
+              "音乐",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "因应",
+          "annotation": [
+            [
+              "v. ",
+              "pos"
+            ],
+            [
+              "respond to",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "阴阳",
+          "annotation": [
+            [
+              "n. ",
+              "pos"
+            ],
+            [
+              "yin-yang",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/121",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "04-yinyu.png",
+    "input": "yinyu",
+    "context": null,
+    "committed": null,
+    "marked": "yin'yu",
+    "cursor": 6,
+    "window": {
+      "preedit": [
+        [
+          "yin'yu",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 6,
+      "rows": [
+        {
+          "index": "1",
+          "text": "因与",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "阴雨",
+          "annotation": [
+            [
+              "n. ",
+              "pos"
+            ],
+            [
+              "overcast and rainy",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "隐喻",
+          "annotation": [
+            [
+              "n. ",
+              "pos"
+            ],
+            [
+              "metaphor",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "音羽",
+          "annotation": [
+            [
+              "n. ",
+              "pos"
+            ],
+            [
+              "Otowa",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "音域",
+          "annotation": [
+            [
+              "n. ",
+              "pos"
+            ],
+            [
+              "range",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/121",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "05-yinyue.png",
+    "input": "yinyue",
+    "context": null,
+    "committed": null,
+    "marked": "yin'yue",
+    "cursor": 7,
+    "window": {
+      "preedit": [
+        [
+          "yin'yue",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 7,
+      "rows": [
+        {
+          "index": "1",
+          "text": "音乐",
+          "annotation": [
+            [
+              "n. ",
+              "pos"
+            ],
+            [
+              "music",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "🎹",
+          "annotation": [
+            [
+              "音乐",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "🥁",
+          "annotation": [
+            [
+              "音乐",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "隐约",
+          "annotation": [
+            [
+              "adj. ",
+              "pos"
+            ],
+            [
+              "faint",
+              "gloss"
+            ],
+            [
+              " · ",
+              "separator"
+            ],
+            [
+              "adj. ",
+              "pos"
+            ],
+            [
+              "vague",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "音悦",
+          "annotation": [
+            [
+              "n. ",
+              "pos"
+            ],
+            [
+              "music enjoyment",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/121",
+      "previous_page": false,
+      "next_page": true
+    }
+  }
+]

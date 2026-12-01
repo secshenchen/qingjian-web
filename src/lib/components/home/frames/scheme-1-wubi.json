@@ -1,0 +1,229 @@
+[
+  {
+    "file": "00-w.png",
+    "input": "w",
+    "context": null,
+    "committed": null,
+    "marked": "w",
+    "cursor": 1,
+    "window": {
+      "preedit": [
+        [
+          "w",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 1,
+      "rows": [
+        {
+          "index": "1",
+          "text": "人",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "八",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "我",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "w",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "为",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/100",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "01-wq.png",
+    "input": "wq",
+    "context": null,
+    "committed": null,
+    "marked": "w'q",
+    "cursor": 3,
+    "window": {
+      "preedit": [
+        [
+          "w'q",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 3,
+      "rows": [
+        {
+          "index": "1",
+          "text": "你",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "我去",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "完全",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "我请",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "武器",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/100",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "02-wqv.png",
+    "input": "wqv",
+    "context": null,
+    "committed": null,
+    "marked": "w'qu",
+    "cursor": 4,
+    "window": {
+      "preedit": [
+        [
+          "w'qu",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 4,
+      "rows": [
+        {
+          "index": "1",
+          "text": "我去",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "委屈",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "🙁",
+          "annotation": [
+            [
+              "委屈",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "☹",
+          "annotation": [
+            [
+              "委屈",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "(｡•́︿•̀｡)",
+          "annotation": [
+            [
+              "委屈",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/75",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "03-wqvb.png",
+    "input": "wqvb",
+    "context": null,
+    "committed": null,
+    "marked": "w'qu'b",
+    "cursor": 6,
+    "window": {
+      "preedit": [
+        [
+          "w'qu'b",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 6,
+      "rows": [
+        {
+          "index": "1",
+          "text": "你好",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "您好",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "我去吧",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "玩去吧",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "我去不了",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/32",
+      "previous_page": false,
+      "next_page": true
+    }
+  }
+]

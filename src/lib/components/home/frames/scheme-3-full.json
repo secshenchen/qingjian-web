@@ -1,0 +1,418 @@
+[
+  {
+    "file": "00-p.png",
+    "input": "p",
+    "context": null,
+    "committed": null,
+    "marked": "p",
+    "cursor": 1,
+    "window": {
+      "preedit": [
+        [
+          "p",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 1,
+      "rows": [
+        {
+          "index": "1",
+          "text": "怕",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "p",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "😨",
+          "annotation": [
+            [
+              "怕",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "胖",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "拍",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/101",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "01-pe.png",
+    "input": "pe",
+    "context": null,
+    "committed": null,
+    "marked": "p'e",
+    "cursor": 3,
+    "window": {
+      "preedit": [
+        [
+          "p'e",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 3,
+      "rows": [
+        {
+          "index": "1",
+          "text": "配额",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "PE",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "票额",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "赔额",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "陪",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/101",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "02-pen.png",
+    "input": "pen",
+    "context": null,
+    "committed": null,
+    "marked": "pen",
+    "cursor": 3,
+    "window": {
+      "preedit": [
+        [
+          "pen",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 3,
+      "rows": [
+        {
+          "index": "1",
+          "text": "盆",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "pen",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "🖊",
+          "annotation": [
+            [
+              "pen",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "🖋",
+          "annotation": [
+            [
+              "pen",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "喷",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/101",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "03-peng.png",
+    "input": "peng",
+    "context": null,
+    "committed": null,
+    "marked": "peng",
+    "cursor": 4,
+    "window": {
+      "preedit": [
+        [
+          "peng",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 4,
+      "rows": [
+        {
+          "index": "1",
+          "text": "彭",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "蓬",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "碰",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "鹏",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "捧",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/100",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "04-pengy.png",
+    "input": "pengy",
+    "context": null,
+    "committed": null,
+    "marked": "peng'y",
+    "cursor": 6,
+    "window": {
+      "preedit": [
+        [
+          "peng'y",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 6,
+      "rows": [
+        {
+          "index": "1",
+          "text": "朋友",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "👥",
+          "annotation": [
+            [
+              "朋友",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "👬",
+          "annotation": [
+            [
+              "朋友",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "碰硬",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "朋友圈",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/96",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "05-pengyo.png",
+    "input": "pengyo",
+    "context": null,
+    "committed": null,
+    "marked": "peng'yo",
+    "cursor": 7,
+    "window": {
+      "preedit": [
+        [
+          "peng'yo",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 7,
+      "rows": [
+        {
+          "index": "1",
+          "text": "朋友",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "👥",
+          "annotation": [
+            [
+              "朋友",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "👬",
+          "annotation": [
+            [
+              "朋友",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "朋友圈",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "朋友的",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/71",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "06-pengyou.png",
+    "input": "pengyou",
+    "context": null,
+    "committed": null,
+    "marked": "peng'you",
+    "cursor": 8,
+    "window": {
+      "preedit": [
+        [
+          "peng'you",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 8,
+      "rows": [
+        {
+          "index": "1",
+          "text": "朋友",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "👥",
+          "annotation": [
+            [
+              "朋友",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "👬",
+          "annotation": [
+            [
+              "朋友",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "朋友圈",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "朋友的",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/71",
+      "previous_page": false,
+      "next_page": true
+    }
+  }
+]

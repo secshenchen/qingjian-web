@@ -1,0 +1,1014 @@
+[
+  {
+    "file": "00-b.png",
+    "input": "b",
+    "context": null,
+    "committed": null,
+    "marked": "b",
+    "cursor": 1,
+    "window": {
+      "preedit": [
+        [
+          "b",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 1,
+      "rows": [
+        {
+          "index": "1",
+          "text": "不",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "b",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "🅱",
+          "annotation": [
+            [
+              "b",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "并",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "被",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/101",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "01-ba.png",
+    "input": "ba",
+    "context": null,
+    "committed": null,
+    "marked": "ba",
+    "cursor": 2,
+    "window": {
+      "preedit": [
+        [
+          "ba",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 2,
+      "rows": [
+        {
+          "index": "1",
+          "text": "把",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "BA",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "吧",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "巴",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "八",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/101",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "02-ban.png",
+    "input": "ban",
+    "context": null,
+    "committed": null,
+    "marked": "ban",
+    "cursor": 3,
+    "window": {
+      "preedit": [
+        [
+          "ban",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 3,
+      "rows": [
+        {
+          "index": "1",
+          "text": "班",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "ban",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "版",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "半",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "办",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/101",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "03-bang.png",
+    "input": "bang",
+    "context": null,
+    "committed": null,
+    "marked": "bang",
+    "cursor": 4,
+    "window": {
+      "preedit": [
+        [
+          "bang",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 4,
+      "rows": [
+        {
+          "index": "1",
+          "text": "帮",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "bang",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "棒",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "邦",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "榜",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/101",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "04-bangw.png",
+    "input": "bangw",
+    "context": null,
+    "committed": null,
+    "marked": "bang'w",
+    "cursor": 6,
+    "window": {
+      "preedit": [
+        [
+          "bang'w",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 6,
+      "rows": [
+        {
+          "index": "1",
+          "text": "帮我",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "傍晚",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "榜文",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "傍午",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "帮我看看",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/114",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "05-bangwo.png",
+    "input": "bangwo",
+    "context": null,
+    "committed": null,
+    "marked": "bang'wo",
+    "cursor": 7,
+    "window": {
+      "preedit": [
+        [
+          "bang'wo",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 7,
+      "rows": [
+        {
+          "index": "1",
+          "text": "帮我",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "帮我看看",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "帮我代购",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "帮我问下",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "帮",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/111",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "06-bangwon.png",
+    "input": "bangwon",
+    "context": null,
+    "committed": null,
+    "marked": "bang'wo'n",
+    "cursor": 9,
+    "window": {
+      "preedit": [
+        [
+          "bang'wo'n",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 9,
+      "rows": [
+        {
+          "index": "1",
+          "text": "帮我",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "帮我拿",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "帮我弄",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "颁给我",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "傍晚",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/110",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "07-bangwona.png",
+    "input": "bangwona",
+    "context": null,
+    "committed": null,
+    "marked": "bang'wo'na",
+    "cursor": 10,
+    "window": {
+      "preedit": [
+        [
+          "bang'wo'na",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 10,
+      "rows": [
+        {
+          "index": "1",
+          "text": "帮我那",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "帮我拿",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "帮我",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "帮",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "棒",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/112",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "08-bangwonay.png",
+    "input": "bangwonay",
+    "context": null,
+    "committed": null,
+    "marked": "bang'wo'na'y",
+    "cursor": 12,
+    "window": {
+      "preedit": [
+        [
+          "bang'wo'na'y",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 12,
+      "rows": [
+        {
+          "index": "1",
+          "text": "帮我哪有",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "帮我那样",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "帮我那也",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "帮我拿",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "帮我",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/113",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "09-bangwonayi.png",
+    "input": "bangwonayi",
+    "context": null,
+    "committed": null,
+    "marked": "bang'wo'na'yi",
+    "cursor": 13,
+    "window": {
+      "preedit": [
+        [
+          "bang'wo'na'yi",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 13,
+      "rows": [
+        {
+          "index": "1",
+          "text": "帮我哪一",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "帮我那以",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "帮我那已",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "帮我",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "傍晚",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/113",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "10-bangwonayix.png",
+    "input": "bangwonayix",
+    "context": null,
+    "committed": null,
+    "marked": "bang'wo'na'yi'x",
+    "cursor": 15,
+    "window": {
+      "preedit": [
+        [
+          "bang'wo'na'yi'x",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 15,
+      "rows": [
+        {
+          "index": "1",
+          "text": "帮我那一下",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "帮我拿一些",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "帮我哪一项",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "帮我",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "傍晚",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/113",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "11-bangwonayixi.png",
+    "input": "bangwonayixi",
+    "context": null,
+    "committed": null,
+    "marked": "bang'wo'na'yi'xi",
+    "cursor": 16,
+    "window": {
+      "preedit": [
+        [
+          "bang'wo'na'yi'xi",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 16,
+      "rows": [
+        {
+          "index": "1",
+          "text": "帮我那议席",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "帮我那以西",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "帮我哪一洗",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "帮我",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "傍晚",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/113",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "12-bangwonayixia.png",
+    "input": "bangwonayixia",
+    "context": null,
+    "committed": null,
+    "marked": "bang'wo'na'yi'xia",
+    "cursor": 17,
+    "window": {
+      "preedit": [
+        [
+          "bang'wo'na'yi'xia",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 17,
+      "rows": [
+        {
+          "index": "1",
+          "text": "帮我那一下",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "帮我那以下",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "帮我哪一下",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "帮我",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "傍晚",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/113",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "13-bangwonayixiak.png",
+    "input": "bangwonayixiak",
+    "context": null,
+    "committed": null,
+    "marked": "bang'wo'na'yi'xia'k",
+    "cursor": 19,
+    "window": {
+      "preedit": [
+        [
+          "bang'wo'na'yi'xia'k",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 19,
+      "rows": [
+        {
+          "index": "1",
+          "text": "帮我那一下看",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "帮我那一下课",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "帮我那一下快",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "帮我",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "傍晚",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/113",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "14-bangwonayixiaku.png",
+    "input": "bangwonayixiaku",
+    "context": null,
+    "committed": null,
+    "marked": "bang'wo'na'yi'xia'ku",
+    "cursor": 20,
+    "window": {
+      "preedit": [
+        [
+          "bang'wo'na'yi'xia'ku",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 20,
+      "rows": [
+        {
+          "index": "1",
+          "text": "帮我那一下哭",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "帮我那一下酷",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "帮我那一下苦",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "帮我",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "傍晚",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/113",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "15-bangwonayixiakua.png",
+    "input": "bangwonayixiakua",
+    "context": null,
+    "committed": null,
+    "marked": "bang'wo'na'yi'xia'kua",
+    "cursor": 21,
+    "window": {
+      "preedit": [
+        [
+          "bang'wo'na'yi'xia'kua",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 21,
+      "rows": [
+        {
+          "index": "1",
+          "text": "帮我那一下跨",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "帮我那一下夸",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "帮我那一下垮",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "帮我",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "傍晚",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/113",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "16-bangwonayixiakuai.png",
+    "input": "bangwonayixiakuai",
+    "context": null,
+    "committed": null,
+    "marked": "bang'wo'na'yi'xia'kuai",
+    "cursor": 22,
+    "window": {
+      "preedit": [
+        [
+          "bang'wo'na'yi'xia'kuai",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 22,
+      "rows": [
+        {
+          "index": "1",
+          "text": "帮我那一下快",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "帮我那一下块",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "帮我那一下会",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "帮我",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "傍晚",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/113",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "17-bangwonayixiakuaid.png",
+    "input": "bangwonayixiakuaid",
+    "context": null,
+    "committed": null,
+    "marked": "bang'wo'na'yi'xia'kuai'd",
+    "cursor": 24,
+    "window": {
+      "preedit": [
+        [
+          "bang'wo'na'yi'xia'kuai'd",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 24,
+      "rows": [
+        {
+          "index": "1",
+          "text": "帮我那一下快递",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "帮我那一下快点",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "帮我那一下快的",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "帮我",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "傍晚",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/113",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "18-bangwonayixiakuaidi.png",
+    "input": "bangwonayixiakuaidi",
+    "context": null,
+    "committed": null,
+    "marked": "bang'wo'na'yi'xia'kuai'di",
+    "cursor": 25,
+    "window": {
+      "preedit": [
+        [
+          "bang'wo'na'yi'xia'kuai'di",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 25,
+      "rows": [
+        {
+          "index": "1",
+          "text": "帮我那一下快递",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "帮我那一下快滴",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "帮我那一下快地",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "帮我",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "傍晚",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/113",
+      "previous_page": false,
+      "next_page": true
+    }
+  }
+]

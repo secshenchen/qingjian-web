@@ -1,0 +1,239 @@
+[
+  {
+    "file": "00-p.png",
+    "input": "p",
+    "context": null,
+    "committed": null,
+    "marked": "p",
+    "cursor": 1,
+    "window": {
+      "preedit": [
+        [
+          "p",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 1,
+      "rows": [
+        {
+          "index": "1",
+          "text": "怕",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "p",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "😨",
+          "annotation": [
+            [
+              "怕",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "胖",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "拍",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/101",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "01-pg.png",
+    "input": "pg",
+    "context": null,
+    "committed": null,
+    "marked": "peng",
+    "cursor": 4,
+    "window": {
+      "preedit": [
+        [
+          "peng",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 4,
+      "rows": [
+        {
+          "index": "1",
+          "text": "彭",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "PG",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "蓬",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "碰",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "鹏",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/63",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "02-pgy.png",
+    "input": "pgy",
+    "context": null,
+    "committed": null,
+    "marked": "peng'y",
+    "cursor": 6,
+    "window": {
+      "preedit": [
+        [
+          "peng'y",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 6,
+      "rows": [
+        {
+          "index": "1",
+          "text": "朋友",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "👥",
+          "annotation": [
+            [
+              "朋友",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "👬",
+          "annotation": [
+            [
+              "朋友",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "碰硬",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "朋友圈",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/27",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "03-pgyz.png",
+    "input": "pgyz",
+    "context": null,
+    "committed": null,
+    "marked": "peng'you",
+    "cursor": 8,
+    "window": {
+      "preedit": [
+        [
+          "peng'you",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 8,
+      "rows": [
+        {
+          "index": "1",
+          "text": "朋友",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "👥",
+          "annotation": [
+            [
+              "朋友",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "👬",
+          "annotation": [
+            [
+              "朋友",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "朋友圈",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "朋友的",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/23",
+      "previous_page": false,
+      "next_page": true
+    }
+  }
+]

@@ -1,0 +1,214 @@
+[
+  {
+    "file": "00-y.png",
+    "input": "y",
+    "context": null,
+    "committed": null,
+    "marked": "y",
+    "cursor": 1,
+    "window": {
+      "preedit": [
+        [
+          "y",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 1,
+      "rows": [
+        {
+          "index": "1",
+          "text": "主",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "言",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "有",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "y",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "一",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/100",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "01-yt.png",
+    "input": "yt",
+    "context": null,
+    "committed": null,
+    "marked": "y't",
+    "cursor": 3,
+    "window": {
+      "preedit": [
+        [
+          "y't",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 3,
+      "rows": [
+        {
+          "index": "1",
+          "text": "放",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "一天",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "YT",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "一条",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "月台",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/100",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "02-yty.png",
+    "input": "yty",
+    "context": null,
+    "committed": null,
+    "marked": "y't'y",
+    "cursor": 5,
+    "window": {
+      "preedit": [
+        [
+          "y't'y",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 5,
+      "rows": [
+        {
+          "index": "1",
+          "text": "放",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "訸",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "已停用",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "一条鱼",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "也同样",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/100",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "03-ytyt.png",
+    "input": "ytyt",
+    "context": null,
+    "committed": null,
+    "marked": "y't'y't",
+    "cursor": 7,
+    "window": {
+      "preedit": [
+        [
+          "y't'y't",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 7,
+      "rows": [
+        {
+          "index": "1",
+          "text": "谢谢",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "旌旗",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "旖旎",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "一天一天",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "一套一套",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/100",
+      "previous_page": false,
+      "next_page": true
+    }
+  }
+]

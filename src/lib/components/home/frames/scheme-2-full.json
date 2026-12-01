@@ -1,0 +1,375 @@
+[
+  {
+    "file": "00-x.png",
+    "input": "x",
+    "context": null,
+    "committed": null,
+    "marked": "x",
+    "cursor": 1,
+    "window": {
+      "preedit": [
+        [
+          "x",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 1,
+      "rows": [
+        {
+          "index": "1",
+          "text": "想",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "x",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "🤔",
+          "annotation": [
+            [
+              "想",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "小",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "🔸",
+          "annotation": [
+            [
+              "小",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/101",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "01-xi.png",
+    "input": "xi",
+    "context": null,
+    "committed": null,
+    "marked": "xi",
+    "cursor": 2,
+    "window": {
+      "preedit": [
+        [
+          "xi",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 2,
+      "rows": [
+        {
+          "index": "1",
+          "text": "嘻",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "xi",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "ξ",
+          "annotation": [
+            [
+              "xi",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "西",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "系",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/101",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "02-xie.png",
+    "input": "xie",
+    "context": null,
+    "committed": null,
+    "marked": "xie",
+    "cursor": 3,
+    "window": {
+      "preedit": [
+        [
+          "xie",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 3,
+      "rows": [
+        {
+          "index": "1",
+          "text": "谢",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "写",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "✍",
+          "annotation": [
+            [
+              "写",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "蟹",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "🦀",
+          "annotation": [
+            [
+              "蟹",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/101",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "03-xiex.png",
+    "input": "xiex",
+    "context": null,
+    "committed": null,
+    "marked": "xie'x",
+    "cursor": 5,
+    "window": {
+      "preedit": [
+        [
+          "xie'x",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 5,
+      "rows": [
+        {
+          "index": "1",
+          "text": "谢谢",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "🙏",
+          "annotation": [
+            [
+              "谢谢",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "(人＾▽＾)",
+          "annotation": [
+            [
+              "谢谢",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "写信",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "些许",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/120",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "04-xiexi.png",
+    "input": "xiexi",
+    "context": null,
+    "committed": null,
+    "marked": "xie'xi",
+    "cursor": 6,
+    "window": {
+      "preedit": [
+        [
+          "xie'xi",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 6,
+      "rows": [
+        {
+          "index": "1",
+          "text": "歇息",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "谢谢",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "🙏",
+          "annotation": [
+            [
+              "谢谢",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "(人＾▽＾)",
+          "annotation": [
+            [
+              "谢谢",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "写信",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/120",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "05-xiexie.png",
+    "input": "xiexie",
+    "context": null,
+    "committed": null,
+    "marked": "xie'xie",
+    "cursor": 7,
+    "window": {
+      "preedit": [
+        [
+          "xie'xie",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 7,
+      "rows": [
+        {
+          "index": "1",
+          "text": "谢谢",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "🙏",
+          "annotation": [
+            [
+              "谢谢",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "(人＾▽＾)",
+          "annotation": [
+            [
+              "谢谢",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "泄泻",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "写些",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/121",
+      "previous_page": false,
+      "next_page": true
+    }
+  }
+]

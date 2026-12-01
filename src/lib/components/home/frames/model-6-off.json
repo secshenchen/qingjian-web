@@ -1,0 +1,1120 @@
+[
+  {
+    "file": "00-q.png",
+    "input": "q",
+    "context": null,
+    "committed": null,
+    "marked": "q",
+    "cursor": 1,
+    "window": {
+      "preedit": [
+        [
+          "q",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 1,
+      "rows": [
+        {
+          "index": "1",
+          "text": "去",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "q",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "其",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "求",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "请",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/101",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "01-qi.png",
+    "input": "qi",
+    "context": null,
+    "committed": null,
+    "marked": "qi",
+    "cursor": 2,
+    "window": {
+      "preedit": [
+        [
+          "qi",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 2,
+      "rows": [
+        {
+          "index": "1",
+          "text": "其",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "起",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "七",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "齐",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "期",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/100",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "02-qin.png",
+    "input": "qin",
+    "context": null,
+    "committed": null,
+    "marked": "qin",
+    "cursor": 3,
+    "window": {
+      "preedit": [
+        [
+          "qin",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 3,
+      "rows": [
+        {
+          "index": "1",
+          "text": "亲",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "秦",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "琴",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "钦",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "勤",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/100",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "03-qing.png",
+    "input": "qing",
+    "context": null,
+    "committed": null,
+    "marked": "qing",
+    "cursor": 4,
+    "window": {
+      "preedit": [
+        [
+          "qing",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 4,
+      "rows": [
+        {
+          "index": "1",
+          "text": "请",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "清",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "青",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "🍏",
+          "annotation": [
+            [
+              "青",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "轻",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/101",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "04-qingb.png",
+    "input": "qingb",
+    "context": null,
+    "committed": null,
+    "marked": "qing'b",
+    "cursor": 6,
+    "window": {
+      "preedit": [
+        [
+          "qing'b",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 6,
+      "rows": [
+        {
+          "index": "1",
+          "text": "情报",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "请帮",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "清兵",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "清白",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "轻便",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/120",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "05-qingba.png",
+    "input": "qingba",
+    "context": null,
+    "committed": null,
+    "marked": "qing'ba",
+    "cursor": 7,
+    "window": {
+      "preedit": [
+        [
+          "qing'ba",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 7,
+      "rows": [
+        {
+          "index": "1",
+          "text": "请把",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "情报",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "请帮",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "清白",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "请",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/120",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "06-qingbax.png",
+    "input": "qingbax",
+    "context": null,
+    "committed": null,
+    "marked": "qing'ba'x",
+    "cursor": 9,
+    "window": {
+      "preedit": [
+        [
+          "qing'ba'x",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 9,
+      "rows": [
+        {
+          "index": "1",
+          "text": "请把小",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "情报",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "请帮",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "清兵",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "清白",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/120",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "07-qingbaxi.png",
+    "input": "qingbaxi",
+    "context": null,
+    "committed": null,
+    "marked": "qing'ba'xi",
+    "cursor": 10,
+    "window": {
+      "preedit": [
+        [
+          "qing'ba'xi",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 10,
+      "rows": [
+        {
+          "index": "1",
+          "text": "请巴西",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "情报",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "请帮",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "清兵",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "清白",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/120",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "08-qingbaxia.png",
+    "input": "qingbaxia",
+    "context": null,
+    "committed": null,
+    "marked": "qing'ba'xia",
+    "cursor": 11,
+    "window": {
+      "preedit": [
+        [
+          "qing'ba'xia",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 11,
+      "rows": [
+        {
+          "index": "1",
+          "text": "请把下",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "情报",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "请帮",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "清兵",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "清白",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/120",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "09-qingbaxian.png",
+    "input": "qingbaxian",
+    "context": null,
+    "committed": null,
+    "marked": "qing'ba'xian",
+    "cursor": 12,
+    "window": {
+      "preedit": [
+        [
+          "qing'ba'xian",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 12,
+      "rows": [
+        {
+          "index": "1",
+          "text": "请把线",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "情报",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "请帮",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "清兵",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "清白",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/61",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "10-qingbaxiang.png",
+    "input": "qingbaxiang",
+    "context": null,
+    "committed": null,
+    "marked": "qing'ba'xiang",
+    "cursor": 13,
+    "window": {
+      "preedit": [
+        [
+          "qing'ba'xiang",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 13,
+      "rows": [
+        {
+          "index": "1",
+          "text": "请把想",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "情报",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "请帮",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "清兵",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "清白",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/61",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "11-qingbaxiangz.png",
+    "input": "qingbaxiangz",
+    "context": null,
+    "committed": null,
+    "marked": "qing'ba'xiang'z",
+    "cursor": 15,
+    "window": {
+      "preedit": [
+        [
+          "qing'ba'xiang'z",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 15,
+      "rows": [
+        {
+          "index": "1",
+          "text": "请把箱子",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "请把象征",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "请把想着",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "情报",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "请帮",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/54",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "12-qingbaxiangzi.png",
+    "input": "qingbaxiangzi",
+    "context": null,
+    "committed": null,
+    "marked": "qing'ba'xiang'zi",
+    "cursor": 16,
+    "window": {
+      "preedit": [
+        [
+          "qing'ba'xiang'zi",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 16,
+      "rows": [
+        {
+          "index": "1",
+          "text": "请把箱子",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "请把巷子",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "请把香子",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "情报",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "请帮",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/62",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "13-qingbaxiangzis.png",
+    "input": "qingbaxiangzis",
+    "context": null,
+    "committed": null,
+    "marked": "qing'ba'xiang'zi's",
+    "cursor": 18,
+    "window": {
+      "preedit": [
+        [
+          "qing'ba'xiang'zi's",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 18,
+      "rows": [
+        {
+          "index": "1",
+          "text": "请把箱子是",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "请把箱子上",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "请把箱子送",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "情报",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "请帮",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/54",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "14-qingbaxiangzish.png",
+    "input": "qingbaxiangzish",
+    "context": null,
+    "committed": null,
+    "marked": "qing'ba'xiang'zi'sh",
+    "cursor": 19,
+    "window": {
+      "preedit": [
+        [
+          "qing'ba'xiang'zi'sh",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 19,
+      "rows": [
+        {
+          "index": "1",
+          "text": "请把箱子是",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "请把箱子上",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "请把箱子说",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "情报",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "请帮",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/49",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "15-qingbaxiangzisha.png",
+    "input": "qingbaxiangzisha",
+    "context": null,
+    "committed": null,
+    "marked": "qing'ba'xiang'zi'sha",
+    "cursor": 20,
+    "window": {
+      "preedit": [
+        [
+          "qing'ba'xiang'zi'sha",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 20,
+      "rows": [
+        {
+          "index": "1",
+          "text": "请把想自杀",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "请把箱子啥",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "请把箱子傻",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "情报",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "请帮",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/62",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "16-qingbaxiangzishan.png",
+    "input": "qingbaxiangzishan",
+    "context": null,
+    "committed": null,
+    "marked": "qing'ba'xiang'zi'shan",
+    "cursor": 21,
+    "window": {
+      "preedit": [
+        [
+          "qing'ba'xiang'zi'shan",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 21,
+      "rows": [
+        {
+          "index": "1",
+          "text": "请把箱子山",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "请把箱子删",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "请把箱子善",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "情报",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "请帮",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/62",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "17-qingbaxiangzishang.png",
+    "input": "qingbaxiangzishang",
+    "context": null,
+    "committed": null,
+    "marked": "qing'ba'xiang'zi'shang",
+    "cursor": 22,
+    "window": {
+      "preedit": [
+        [
+          "qing'ba'xiang'zi'shang",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 22,
+      "rows": [
+        {
+          "index": "1",
+          "text": "请把箱子上",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "请把箱子伤",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "请把箱子商",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "情报",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "请帮",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/62",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "18-qingbaxiangzishangs.png",
+    "input": "qingbaxiangzishangs",
+    "context": null,
+    "committed": null,
+    "marked": "qing'ba'xiang'zi'shang's",
+    "cursor": 24,
+    "window": {
+      "preedit": [
+        [
+          "qing'ba'xiang'zi'shang's",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 24,
+      "rows": [
+        {
+          "index": "1",
+          "text": "请把箱子上是",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "请把箱子上说",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "请把箱子上上",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "情报",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "请帮",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/49",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "19-qingbaxiangzishangsu.png",
+    "input": "qingbaxiangzishangsu",
+    "context": null,
+    "committed": null,
+    "marked": "qing'ba'xiang'zi'shang'su",
+    "cursor": 25,
+    "window": {
+      "preedit": [
+        [
+          "qing'ba'xiang'zi'shang'su",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 25,
+      "rows": [
+        {
+          "index": "1",
+          "text": "请把箱子上诉",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "请把箱子上苏",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "请把箱子上素",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "情报",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "请帮",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/62",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "20-qingbaxiangzishangsuo.png",
+    "input": "qingbaxiangzishangsuo",
+    "context": null,
+    "committed": null,
+    "marked": "qing'ba'xiang'zi'shang'suo",
+    "cursor": 26,
+    "window": {
+      "preedit": [
+        [
+          "qing'ba'xiang'zi'shang'suo",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 26,
+      "rows": [
+        {
+          "index": "1",
+          "text": "请把箱子上所",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "请把箱子上索",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "请把箱子上缩",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "情报",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "请帮",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/26",
+      "previous_page": false,
+      "next_page": true
+    }
+  }
+]

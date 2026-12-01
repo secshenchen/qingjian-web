@@ -1,0 +1,297 @@
+[
+  {
+    "file": "00-n.png",
+    "input": "n",
+    "context": null,
+    "committed": null,
+    "marked": "n",
+    "cursor": 1,
+    "window": {
+      "preedit": [
+        [
+          "n",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 1,
+      "rows": [
+        {
+          "index": "1",
+          "text": "你",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "n",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "年",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "那",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "能",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/101",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "01-ni.png",
+    "input": "ni",
+    "context": null,
+    "committed": null,
+    "marked": "ni",
+    "cursor": 2,
+    "window": {
+      "preedit": [
+        [
+          "ni",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 2,
+      "rows": [
+        {
+          "index": "1",
+          "text": "你",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "Ni",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "尼",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "妮",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "拟",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/101",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "02-nih.png",
+    "input": "nih",
+    "context": null,
+    "committed": null,
+    "marked": "ni'h",
+    "cursor": 4,
+    "window": {
+      "preedit": [
+        [
+          "ni'h",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 4,
+      "rows": [
+        {
+          "index": "1",
+          "text": "NIH",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "你好",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "👋",
+          "annotation": [
+            [
+              "你好",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "(＾▽＾)ノ",
+          "annotation": [
+            [
+              "你好",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "你会",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/89",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "03-niha.png",
+    "input": "niha",
+    "context": null,
+    "committed": null,
+    "marked": "ni'ha",
+    "cursor": 5,
+    "window": {
+      "preedit": [
+        [
+          "ni'ha",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 5,
+      "rows": [
+        {
+          "index": "1",
+          "text": "你哈",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "你好",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "👋",
+          "annotation": [
+            [
+              "你好",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "(＾▽＾)ノ",
+          "annotation": [
+            [
+              "你好",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "腻害",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/59",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "04-nihao.png",
+    "input": "nihao",
+    "context": null,
+    "committed": null,
+    "marked": "ni'hao",
+    "cursor": 6,
+    "window": {
+      "preedit": [
+        [
+          "ni'hao",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 6,
+      "rows": [
+        {
+          "index": "1",
+          "text": "你好",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "👋",
+          "annotation": [
+            [
+              "你好",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "(＾▽＾)ノ",
+          "annotation": [
+            [
+              "你好",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "泥嚎",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "拟好",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/42",
+      "previous_page": false,
+      "next_page": true
+    }
+  }
+]

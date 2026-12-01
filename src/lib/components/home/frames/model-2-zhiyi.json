@@ -1,0 +1,1120 @@
+[
+  {
+    "file": "00-b.png",
+    "input": "b",
+    "context": "下周要去北京出差，",
+    "committed": null,
+    "marked": "b",
+    "cursor": 1,
+    "window": {
+      "preedit": [
+        [
+          "b",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 1,
+      "rows": [
+        {
+          "index": "1",
+          "text": "不",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "b",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "🅱",
+          "annotation": [
+            [
+              "b",
+              "gloss"
+            ]
+          ],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "并",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "被",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/101",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "01-ba.png",
+    "input": "ba",
+    "context": "下周要去北京出差，",
+    "committed": null,
+    "marked": "ba",
+    "cursor": 2,
+    "window": {
+      "preedit": [
+        [
+          "ba",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 2,
+      "rows": [
+        {
+          "index": "1",
+          "text": "把",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "BA",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "吧",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "巴",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "八",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/101",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "02-ban.png",
+    "input": "ban",
+    "context": "下周要去北京出差，",
+    "committed": null,
+    "marked": "ban",
+    "cursor": 3,
+    "window": {
+      "preedit": [
+        [
+          "ban",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 3,
+      "rows": [
+        {
+          "index": "1",
+          "text": "班",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "ban",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "版",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "半",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "办",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/101",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "03-bang.png",
+    "input": "bang",
+    "context": "下周要去北京出差，",
+    "committed": null,
+    "marked": "bang",
+    "cursor": 4,
+    "window": {
+      "preedit": [
+        [
+          "bang",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 4,
+      "rows": [
+        {
+          "index": "1",
+          "text": "帮",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "bang",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "棒",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "邦",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "榜",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/101",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "04-bangw.png",
+    "input": "bangw",
+    "context": "下周要去北京出差，",
+    "committed": null,
+    "marked": "bang'w",
+    "cursor": 6,
+    "window": {
+      "preedit": [
+        [
+          "bang'w",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 6,
+      "rows": [
+        {
+          "index": "1",
+          "text": "帮我",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "傍晚",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "榜文",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "傍午",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "帮我看看",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/114",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "05-bangwo.png",
+    "input": "bangwo",
+    "context": "下周要去北京出差，",
+    "committed": null,
+    "marked": "bang'wo",
+    "cursor": 7,
+    "window": {
+      "preedit": [
+        [
+          "bang'wo",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 7,
+      "rows": [
+        {
+          "index": "1",
+          "text": "帮我",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "帮我看看",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "帮我代购",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "帮我问下",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "帮",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/111",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "06-bangwod.png",
+    "input": "bangwod",
+    "context": "下周要去北京出差，",
+    "committed": null,
+    "marked": "bang'wo'd",
+    "cursor": 9,
+    "window": {
+      "preedit": [
+        [
+          "bang'wo'd",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 9,
+      "rows": [
+        {
+          "index": "1",
+          "text": "帮我代购",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "帮我",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "帮我带",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "帮我多",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "帮我打",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/111",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "07-bangwodi.png",
+    "input": "bangwodi",
+    "context": "下周要去北京出差，",
+    "committed": null,
+    "marked": "bang'wo'di",
+    "cursor": 10,
+    "window": {
+      "preedit": [
+        [
+          "bang'wo'di",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 10,
+      "rows": [
+        {
+          "index": "1",
+          "text": "帮我滴",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "帮我点",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "帮我订",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "帮我定",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "帮我",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/110",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "08-bangwodin.png",
+    "input": "bangwodin",
+    "context": "下周要去北京出差，",
+    "committed": null,
+    "marked": "bang'wo'din",
+    "cursor": 11,
+    "window": {
+      "preedit": [
+        [
+          "bang'wo'din",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 11,
+      "rows": [
+        {
+          "index": "1",
+          "text": "帮我订",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "帮我",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "帮我定",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "帮我顶",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "颁给我",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/105",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "09-bangwoding.png",
+    "input": "bangwoding",
+    "context": "下周要去北京出差，",
+    "committed": null,
+    "marked": "bang'wo'ding",
+    "cursor": 12,
+    "window": {
+      "preedit": [
+        [
+          "bang'wo'ding",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 12,
+      "rows": [
+        {
+          "index": "1",
+          "text": "帮我订",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "帮我定",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "帮我顶",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "帮我",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "帮",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/113",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "10-bangwodingy.png",
+    "input": "bangwodingy",
+    "context": "下周要去北京出差，",
+    "committed": null,
+    "marked": "bang'wo'ding'y",
+    "cursor": 14,
+    "window": {
+      "preedit": [
+        [
+          "bang'wo'ding'y",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 14,
+      "rows": [
+        {
+          "index": "1",
+          "text": "帮我定义",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "帮我定于",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "帮我订阅",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "帮我订",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "帮我定",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/114",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "11-bangwodingyi.png",
+    "input": "bangwodingyi",
+    "context": "下周要去北京出差，",
+    "committed": null,
+    "marked": "bang'wo'ding'yi",
+    "cursor": 15,
+    "window": {
+      "preedit": [
+        [
+          "bang'wo'ding'yi",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 15,
+      "rows": [
+        {
+          "index": "1",
+          "text": "帮我定义",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "帮我订一",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "帮我定一",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "帮我",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "傍晚",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/114",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "12-bangwodingyix.png",
+    "input": "bangwodingyix",
+    "context": "下周要去北京出差，",
+    "committed": null,
+    "marked": "bang'wo'ding'yi'x",
+    "cursor": 17,
+    "window": {
+      "preedit": [
+        [
+          "bang'wo'ding'yi'x",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 17,
+      "rows": [
+        {
+          "index": "1",
+          "text": "帮我订一下",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "帮我顶一下",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "帮我定义下",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "帮我",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "傍晚",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/114",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "13-bangwodingyixi.png",
+    "input": "bangwodingyixi",
+    "context": "下周要去北京出差，",
+    "committed": null,
+    "marked": "bang'wo'ding'yi'xi",
+    "cursor": 18,
+    "window": {
+      "preedit": [
+        [
+          "bang'wo'ding'yi'xi",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 18,
+      "rows": [
+        {
+          "index": "1",
+          "text": "帮我订议席",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "帮我定义嘻",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "帮我顶一下",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "帮我",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "傍晚",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/114",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "14-bangwodingyixia.png",
+    "input": "bangwodingyixia",
+    "context": "下周要去北京出差，",
+    "committed": null,
+    "marked": "bang'wo'ding'yi'xia",
+    "cursor": 19,
+    "window": {
+      "preedit": [
+        [
+          "bang'wo'ding'yi'xia",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 19,
+      "rows": [
+        {
+          "index": "1",
+          "text": "帮我订一下",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "帮我顶一下",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "帮我定义下",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "帮我",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "傍晚",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/106",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "15-bangwodingyixiaj.png",
+    "input": "bangwodingyixiaj",
+    "context": "下周要去北京出差，",
+    "committed": null,
+    "marked": "bang'wo'ding'yi'xia'j",
+    "cursor": 21,
+    "window": {
+      "preedit": [
+        [
+          "bang'wo'ding'yi'xia'j",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 21,
+      "rows": [
+        {
+          "index": "1",
+          "text": "帮我订一下就",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "帮我顶一下就",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "帮我定义夏季",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "帮我",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "傍晚",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/106",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "16-bangwodingyixiaji.png",
+    "input": "bangwodingyixiaji",
+    "context": "下周要去北京出差，",
+    "committed": null,
+    "marked": "bang'wo'ding'yi'xia'ji",
+    "cursor": 22,
+    "window": {
+      "preedit": [
+        [
+          "bang'wo'ding'yi'xia'ji",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 22,
+      "rows": [
+        {
+          "index": "1",
+          "text": "帮我订一下几",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "帮我定义夏季",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "帮我顶一下几",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "帮我",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "傍晚",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/106",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "17-bangwodingyixiajip.png",
+    "input": "bangwodingyixiajip",
+    "context": "下周要去北京出差，",
+    "committed": null,
+    "marked": "bang'wo'ding'yi'xia'ji'p",
+    "cursor": 24,
+    "window": {
+      "preedit": [
+        [
+          "bang'wo'ding'yi'xia'ji'p",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 24,
+      "rows": [
+        {
+          "index": "1",
+          "text": "帮我订一下机票",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "帮我顶一下机票",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "帮我顶一下极品",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "帮我",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "傍晚",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/106",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "18-bangwodingyixiajipi.png",
+    "input": "bangwodingyixiajipi",
+    "context": "下周要去北京出差，",
+    "committed": null,
+    "marked": "bang'wo'ding'yi'xia'ji'pi",
+    "cursor": 25,
+    "window": {
+      "preedit": [
+        [
+          "bang'wo'ding'yi'xia'ji'pi",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 25,
+      "rows": [
+        {
+          "index": "1",
+          "text": "帮我订一下几批",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "帮我顶一下几批",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "帮我顶一下几匹",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "帮我",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "傍晚",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/106",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "19-bangwodingyixiajipia.png",
+    "input": "bangwodingyixiajipia",
+    "context": "下周要去北京出差，",
+    "committed": null,
+    "marked": "bang'wo'ding'yi'xia'ji'pia",
+    "cursor": 26,
+    "window": {
+      "preedit": [
+        [
+          "bang'wo'ding'yi'xia'ji'pia",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 26,
+      "rows": [
+        {
+          "index": "1",
+          "text": "帮我订一下机票",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "帮我顶一下机票",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "帮我顶一下几片",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "帮我",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "傍晚",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/113",
+      "previous_page": false,
+      "next_page": true
+    }
+  },
+  {
+    "file": "20-bangwodingyixiajipiao.png",
+    "input": "bangwodingyixiajipiao",
+    "context": "下周要去北京出差，",
+    "committed": null,
+    "marked": "bang'wo'ding'yi'xia'ji'piao",
+    "cursor": 27,
+    "window": {
+      "preedit": [
+        [
+          "bang'wo'ding'yi'xia'ji'piao",
+          "typed"
+        ]
+      ],
+      "preedit_cursor": 27,
+      "rows": [
+        {
+          "index": "1",
+          "text": "帮我订一下机票",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "2",
+          "text": "帮我顶一下机票",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "3",
+          "text": "帮我顶一下计票",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "4",
+          "text": "帮我",
+          "annotation": [],
+          "cloud": false
+        },
+        {
+          "index": "5",
+          "text": "傍晚",
+          "annotation": [],
+          "cloud": false
+        }
+      ],
+      "highlighted": 0,
+      "footer": "1/113",
+      "previous_page": false,
+      "next_page": true
+    }
+  }
+]

@@ -4,9 +4,6 @@
 @theme {
 	--font-sans:
 		Inter, -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif;
-	/* 标题与品牌字同正文一族，只靠字重与字号分层 */
-	--font-song: var(--font-sans);
-	--font-brand: var(--font-sans);
 
 	--color-teal: #336f33;
 	--color-teal-dark: #285a28;
@@ -27,35 +24,30 @@
 /*
  * 各语言页面的字体。缺省那套以简体中文为准，别的语言要换：
  * 西文页面（英西越德）正文先用西文字体，不然没装 Inter 时弯引号这类标点会落到中文字体上、显示成全角；
- * 标题与手写点缀换成西文衬线，宋体、楷体缺越南语等带附加符号的字母，会一个词里混两种字体。
  * 日文与繁体页面换成各自的字体，汉字才是日本 / 台湾的字形。
  */
 :root:not(:lang(zh)):not(:lang(ja)) {
 	--font-sans:
 		Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial,
 		'PingFang SC', 'Microsoft YaHei', sans-serif;
-	--font-song: var(--font-sans);
 }
 
 :root:lang(ja) {
 	--font-sans:
 		Inter, -apple-system, BlinkMacSystemFont, 'Hiragino Sans', 'Hiragino Kaku Gothic ProN',
 		'Yu Gothic UI', 'Yu Gothic', Meiryo, sans-serif;
-	--font-song: var(--font-sans);
 }
 
 /* 别的语言页面里嵌着的中文原文（还没翻译的文档正文、更新日志）换回中文字体 */
 :not(:root)[lang='zh-Hans'] {
 	--font-sans:
 		Inter, -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif;
-	--font-song: var(--font-sans);
 	font-family: var(--font-sans);
 }
 
 :root:lang(zh-Hant) {
 	--font-sans:
 		Inter, -apple-system, BlinkMacSystemFont, 'PingFang TC', 'Microsoft JhengHei', sans-serif;
-	--font-song: var(--font-sans);
 }
 
 /* 编辑区光标闪烁 */
@@ -153,11 +145,4 @@ kbd .glyph {
 .keys .plus {
 	font-size: 11px;
 	color: #9aa5b1;
-}
-
-@layer components {
-	/* 主内容栅格：窄屏留百分比边距，宽屏定宽居中 */
-	.wrap {
-		@apply mx-[6%] max-w-[1010px] max:max-w-[1152px] desk:mx-[5%] min-[1061px]:mx-auto;
-	}
 }

@@ -21,11 +21,9 @@
 />
 
 <!-- eslint-disable svelte/no-navigation-without-resolve -- 站内链接经 localized()：先 resolve()，再加语言前缀 -->
-<div class="wrap min-h-[65vh] py-[30px] pb-[45px] desk:py-[60px] desk:pb-20">
+<div class="mx-auto min-h-[65vh] max-w-[1120px] px-5 py-[30px] pb-[45px] desk:py-[60px] desk:pb-20">
 	<div class="mx-auto max-w-[820px]">
-		<h1
-			class="my-3.5 font-song text-[30px] leading-[1.4] font-bold text-[#141414] desk:text-[36px]"
-		>
+		<h1 class="my-3.5 text-[30px] leading-[1.4] font-bold text-[#141414] desk:text-[36px]">
 			公开说明
 		</h1>
 		<p class="mb-8 text-base leading-[1.7] text-[#3d3d3d]">青简涉及的争议，以及我的说明。</p>

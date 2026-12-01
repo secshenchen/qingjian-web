@@ -28,7 +28,7 @@
 />
 
 <!-- eslint-disable svelte/no-navigation-without-resolve -- 站内链接经 localized()：先 resolve()，再加语言前缀 -->
-<div class="wrap min-h-[65vh] py-[30px] pb-[45px] desk:py-[50px] desk:pb-20">
+<div class="mx-auto min-h-[65vh] max-w-[1120px] px-5 py-[30px] pb-[45px] desk:py-[50px] desk:pb-20">
 	<article
 		class="mx-auto max-w-[820px] rounded-2xl border border-[#e4e4e0] bg-white px-5 py-7 desk:px-12 desk:py-10"
 	>
@@ -38,9 +38,7 @@
 		>
 			← 公开说明
 		</a>
-		<h1
-			class="my-3.5 font-song text-[30px] leading-[1.4] font-bold text-[#141414] desk:text-[36px]"
-		>
+		<h1 class="my-3.5 text-[30px] leading-[1.4] font-bold text-[#141414] desk:text-[36px]">
 			{data.title}
 		</h1>
 		{#if data.docs.length > 1}

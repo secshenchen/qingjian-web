@@ -4,7 +4,6 @@
 	import Footer from '$lib/components/Footer.svelte';
 	import Header from '$lib/components/Header.svelte';
 	import LanguageBanner from '$lib/components/LanguageBanner.svelte';
-	import Modal from '$lib/components/Modal.svelte';
 	import { ogLocales } from '$lib/i18n';
 	import { m } from '$lib/paraglide/messages';
 	import { getLocale } from '$lib/paraglide/runtime';
@@ -61,8 +60,4 @@
 	</main>
 
 	<Footer />
-
-	{#if ui.modal}
-		<Modal />
-	{/if}
 </div>

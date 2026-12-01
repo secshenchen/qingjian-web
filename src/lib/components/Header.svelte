@@ -1,6 +1,6 @@
 <script lang="ts">
-	import GithubLogoIcon from 'phosphor-svelte/lib/GithubLogoIcon';
 	import ListIcon from 'phosphor-svelte/lib/ListIcon';
+	import { siGithub } from 'simple-icons';
 	import { resolve } from '$app/paths';
 	import { page } from '$app/state';
 	import Brand from './Brand.svelte';
@@ -46,7 +46,10 @@
 				aria-label={m.nav_github_label()}
 				onclick={() => (menu = false)}
 			>
-				<GithubLogoIcon size={18} />
+				<!-- GitHub 官方标志，取自 Simple Icons（CC0） -->
+				<svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+					<path d={siGithub.path} />
+				</svg>
 				<span class="desk:hidden">GitHub</span>
 			</a>
 		</nav>

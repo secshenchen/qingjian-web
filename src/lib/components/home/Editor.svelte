@@ -39,7 +39,7 @@
 		lang="zh-Hans"
 	>
 		<!-- 候选窗挂在 marked text 开头的下方：macOS 壳取 marked text 第 0 个字符的位置 -->
-		<p>
+		<div>
 			{context}{committed}<span class="relative"
 				>{#if shot}<span class="absolute top-[30px] left-0 z-1"
 						><CandidateWindow frame={shot.window} /></span
@@ -50,6 +50,6 @@
 			></i>{#if shot && after}<span class="underline decoration-[#1d1d1f]/60 underline-offset-[3px]"
 					>{after}</span
 				>{/if}
-		</p>
+		</div>
 	</div>
 </div>

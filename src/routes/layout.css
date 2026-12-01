@@ -155,16 +155,6 @@ kbd .glyph {
 	color: #9aa5b1;
 }
 
-/* 当前页标记：一段中间断开的青色线，取「竹节」的形，用在文档目录左侧。 */
-@utility bamboo-joint-y {
-	background-image: linear-gradient(
-		to bottom,
-		var(--color-teal) 0 42%,
-		transparent 42% 58%,
-		var(--color-teal) 58% 100%
-	);
-}
-
 @layer components {
 	/* 主内容栅格：窄屏留百分比边距，宽屏定宽居中 */
 	.wrap {

@@ -335,5 +335,22 @@
 	"about_license_kicker": "Open Source",
 	"about_license_p1": "Der Quellcode steht unter GPL-3.0-or-later: Du darfst ihn frei nutzen, ändern und weitergeben; geänderte Versionen müssen unter derselben Lizenz verbreitet werden. Name und Symbol von Qingjian sind von der Lizenz ausgenommen.",
 	"about_license_source": "Quellcode auf GitHub ansehen",
-	"about_credit_shuishan_link": "Zu Metasequoia IME"
+	"about_credit_shuishan_link": "Zu Metasequoia IME",
+	"home_sync_kicker": "Zwischenablage-Sync",
+	"home_sync_title": "Am Computer kopieren. Am Handy einfügen.",
+	"home_sync_desc": "Kopierte Texte und Bilder wandern zwischen macOS, Windows und Android. Alles wird verschlüsselt direkt zwischen deinen Geräten übertragen und läuft nie über einen Server. Das ist eine experimentelle Funktion, die du in den Einstellungen einschaltest.",
+	"home_sync_more": "Mehr zur Synchronisierung im lokalen Netzwerk",
+	"home_sync_label": "Eine am Computer kopierte Adresse erscheint sofort in der Zwischenablage der Handytastatur und wird mit einem Tippen in die Adressleiste des Browsers eingefügt",
+	"home_sync_mac_title": "Notizen",
+	"home_sync_note_before": "Dienstreise",
+	"home_sync_text": "Yanggong-Damm 18, Hangzhou",
+	"home_sync_note_after": "Anreise Mittwoch, Abreise Freitag",
+	"home_sync_channel": "Lokales Netzwerk · Verschlüsselt",
+	"home_sync_old_1": "https://qingjian.app",
+	"home_sync_old_2": "Meeting-ID: 618 204 337",
+	"home_sync_old_3": "Morgen an den Schirm denken",
+	"home_sync_search": "Suchen oder URL eingeben",
+	"home_sync_history_1": "Wetter Hangzhou Wochenende",
+	"home_sync_history_2": "Zugfahrplan",
+	"home_sync_history_3": "Bootszeiten Westsee"
 }

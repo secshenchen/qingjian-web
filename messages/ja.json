@@ -335,5 +335,22 @@
 	"about_license_kicker": "オープンソース",
 	"about_license_p1": "ソースコードは GPL-3.0-or-later で公開されています。自由に使用・改変・再配布でき、改変版を配布する場合は同じライセンスで公開する必要があります。「青簡」の名称とアイコンはライセンスの対象外です。",
 	"about_license_source": "GitHub でソースコードを見る",
-	"about_credit_shuishan_link": "水杉輸入法のサイトへ"
+	"about_credit_shuishan_link": "水杉輸入法のサイトへ",
+	"home_sync_kicker": "クリップボード同期",
+	"home_sync_title": "パソコンでコピー、スマホでペースト。",
+	"home_sync_desc": "macOS、Windows、Android の間でコピーしたテキストや画像をやり取りできます。内容は自分の端末どうしで暗号化して送られ、サーバーを一切経由しません。設定でオンにする試験的な機能です。",
+	"home_sync_more": "ローカルネットワーク同期について",
+	"home_sync_label": "パソコンで住所をコピーすると、スマホのキーボードのクリップボードにすぐ現れ、タップひとつでブラウザのアドレスバーに貼り付けられる",
+	"home_sync_mac_title": "メモ",
+	"home_sync_note_before": "出張の宿泊先",
+	"home_sync_text": "杭州市西湖区楊公堤 18 号",
+	"home_sync_note_after": "水曜チェックイン、金曜チェックアウト",
+	"home_sync_channel": "ローカルネットワーク · 暗号化",
+	"home_sync_old_1": "https://qingjian.app",
+	"home_sync_old_2": "会議 ID：618 204 337",
+	"home_sync_old_3": "明日は傘を忘れずに",
+	"home_sync_search": "検索または URL を入力",
+	"home_sync_history_1": "杭州 週末 天気",
+	"home_sync_history_2": "新幹線 時刻表",
+	"home_sync_history_3": "西湖 遊覧船 時間"
 }

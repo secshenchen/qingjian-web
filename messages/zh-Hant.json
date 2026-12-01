@@ -335,5 +335,22 @@
 	"about_license_kicker": "開源",
 	"about_license_p1": "原始碼以 GPL-3.0-or-later 授權發布，可自由使用、修改和再散布；散布修改版本時須以相同授權開源。「青簡」名稱與圖示不在授權範圍之內。",
 	"about_license_source": "在 GitHub 上查看原始碼",
-	"about_credit_shuishan_link": "前往水杉輸入法"
+	"about_credit_shuishan_link": "前往水杉輸入法",
+	"home_sync_kicker": "剪貼簿同步",
+	"home_sync_title": "在電腦上複製，在手機上貼上。",
+	"home_sync_desc": "macOS、Windows 與 Android 之間互傳複製的文字和圖片。內容只在你的裝置之間加密傳輸，不經過任何伺服器。這是實驗功能，在設定裡開啟。",
+	"home_sync_more": "了解區域網路同步",
+	"home_sync_label": "在電腦上複製一個地址，手機鍵盤的剪貼簿裡隨即出現這一條，點一下貼進瀏覽器網址列",
+	"home_sync_mac_title": "備忘錄",
+	"home_sync_note_before": "出差住宿",
+	"home_sync_text": "杭州市西湖區楊公堤 18 號",
+	"home_sync_note_after": "週三入住，週五退房",
+	"home_sync_channel": "區域網路 · 加密傳輸",
+	"home_sync_old_1": "https://qingjian.app",
+	"home_sync_old_2": "會議號：618 204 337",
+	"home_sync_old_3": "明天記得帶傘",
+	"home_sync_search": "搜尋或輸入網址",
+	"home_sync_history_1": "杭州週末天氣",
+	"home_sync_history_2": "高鐵時刻表",
+	"home_sync_history_3": "西湖遊船幾點開"
 }

@@ -335,5 +335,22 @@
 	"about_license_kicker": "Mã nguồn mở",
 	"about_license_p1": "Mã nguồn phát hành theo GPL-3.0-or-later: bạn được tự do sử dụng, sửa đổi và phân phối lại; bản sửa đổi khi phân phối phải mở mã theo cùng giấy phép. Tên và biểu tượng Qingjian không thuộc phạm vi giấy phép.",
 	"about_license_source": "Xem mã nguồn trên GitHub",
-	"about_credit_shuishan_link": "Truy cập Metasequoia IME"
+	"about_credit_shuishan_link": "Truy cập Metasequoia IME",
+	"home_sync_kicker": "Đồng bộ bộ nhớ tạm",
+	"home_sync_title": "Sao chép trên máy tính. Dán trên điện thoại.",
+	"home_sync_desc": "Truyền văn bản và hình ảnh đã sao chép giữa macOS, Windows và Android. Nội dung chỉ được mã hóa truyền giữa các thiết bị của bạn, không đi qua bất kỳ máy chủ nào. Đây là tính năng thử nghiệm, bật trong phần cài đặt.",
+	"home_sync_more": "Tìm hiểu đồng bộ mạng nội bộ",
+	"home_sync_label": "Một địa chỉ sao chép trên máy tính lập tức xuất hiện trong bộ nhớ tạm của bàn phím điện thoại, chạm một lần là dán vào thanh địa chỉ trình duyệt",
+	"home_sync_mac_title": "Ghi chú",
+	"home_sync_note_before": "Chuyến công tác",
+	"home_sync_text": "18 đê Dương Công, Hàng Châu",
+	"home_sync_note_after": "Nhận phòng thứ Tư, trả phòng thứ Sáu",
+	"home_sync_channel": "Mạng nội bộ · Mã hóa",
+	"home_sync_old_1": "https://qingjian.app",
+	"home_sync_old_2": "Mã cuộc họp: 618 204 337",
+	"home_sync_old_3": "Mai nhớ mang ô",
+	"home_sync_search": "Tìm kiếm hoặc nhập URL",
+	"home_sync_history_1": "Thời tiết Hàng Châu cuối tuần",
+	"home_sync_history_2": "Lịch tàu cao tốc",
+	"home_sync_history_3": "Giờ thuyền Tây Hồ"
 }

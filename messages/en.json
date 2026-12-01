@@ -335,5 +335,22 @@
 	"about_license_kicker": "Open source",
 	"about_license_p1": "The source code is released under GPL-3.0-or-later: you may use, modify and redistribute it freely, and modified versions must be distributed under the same license. The Qingjian name and icon are not covered by the license.",
 	"about_license_source": "View the source on GitHub",
-	"about_credit_shuishan_link": "Visit Metasequoia IME"
+	"about_credit_shuishan_link": "Visit Metasequoia IME",
+	"home_sync_kicker": "Clipboard sync",
+	"home_sync_title": "Copy on your computer. Paste on your phone.",
+	"home_sync_desc": "Send copied text and images between macOS, Windows and Android. Everything travels encrypted between your own devices and never passes through a server. It’s an experimental feature you can turn on in Settings.",
+	"home_sync_more": "About local network sync",
+	"home_sync_label": "An address copied on the computer appears in the phone keyboard’s clipboard right away, and one tap pastes it into the browser’s address bar",
+	"home_sync_mac_title": "Notes",
+	"home_sync_note_before": "Business trip",
+	"home_sync_text": "18 Yanggong Causeway, Hangzhou",
+	"home_sync_note_after": "Check in Wednesday, out Friday",
+	"home_sync_channel": "Local network · Encrypted",
+	"home_sync_old_1": "https://qingjian.app",
+	"home_sync_old_2": "Meeting ID: 618 204 337",
+	"home_sync_old_3": "Bring an umbrella tomorrow",
+	"home_sync_search": "Search or type URL",
+	"home_sync_history_1": "Hangzhou weekend weather",
+	"home_sync_history_2": "Train timetable",
+	"home_sync_history_3": "West Lake boat times"
 }

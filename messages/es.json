@@ -335,5 +335,22 @@
 	"about_license_kicker": "Código abierto",
 	"about_license_p1": "El código fuente se publica bajo GPL-3.0-or-later: puedes usarlo, modificarlo y redistribuirlo libremente, y las versiones modificadas deben distribuirse con la misma licencia. El nombre y el icono de Qingjian no están incluidos en la licencia.",
 	"about_license_source": "Ver el código en GitHub",
-	"about_credit_shuishan_link": "Visitar Metasequoia IME"
+	"about_credit_shuishan_link": "Visitar Metasequoia IME",
+	"home_sync_kicker": "Portapapeles sincronizado",
+	"home_sync_title": "Copia en el ordenador. Pega en el móvil.",
+	"home_sync_desc": "Envía texto e imágenes copiados entre macOS, Windows y Android. Todo viaja cifrado entre tus propios dispositivos y nunca pasa por un servidor. Es una función experimental que puedes activar en los ajustes.",
+	"home_sync_more": "Sobre la sincronización en red local",
+	"home_sync_label": "Una dirección copiada en el ordenador aparece al instante en el portapapeles del teclado del móvil y con un toque se pega en la barra de direcciones del navegador",
+	"home_sync_mac_title": "Notas",
+	"home_sync_note_before": "Viaje de trabajo",
+	"home_sync_text": "Calzada Yanggong 18, Hangzhou",
+	"home_sync_note_after": "Entrada el miércoles, salida el viernes",
+	"home_sync_channel": "Red local · Cifrado",
+	"home_sync_old_1": "https://qingjian.app",
+	"home_sync_old_2": "ID de reunión: 618 204 337",
+	"home_sync_old_3": "Mañana, llevar paraguas",
+	"home_sync_search": "Busca o escribe una URL",
+	"home_sync_history_1": "Tiempo en Hangzhou el fin de semana",
+	"home_sync_history_2": "Horarios de tren",
+	"home_sync_history_3": "Horario de barcos del Lago del Oeste"
 }

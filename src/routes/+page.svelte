@@ -4,6 +4,7 @@
 	import CaretRightIcon from 'phosphor-svelte/lib/CaretRightIcon';
 	import Button from '$lib/components/Button.svelte';
 	import Seo from '$lib/components/Seo.svelte';
+	import ClipboardSyncDemo from '$lib/components/home/ClipboardSyncDemo.svelte';
 	import CorrectionDemo from '$lib/components/home/CorrectionDemo.svelte';
 	import LearningDemo from '$lib/components/home/LearningDemo.svelte';
 	import ModelDemo from '$lib/components/home/ModelDemo.svelte';
@@ -168,6 +169,27 @@
 <section class="px-5 py-24 desk:py-32">
 	<div class="mx-auto max-w-[1120px]">
 		<header class="mx-auto max-w-[44em] text-center text-balance">
+			<p class="text-[17px] font-semibold text-teal">{m.home_sync_kicker()}</p>
+			<h2 class="mt-2 text-[34px] leading-[1.15] font-bold tracking-[-.01em] desk:text-[52px]">
+				{m.home_sync_title()}
+			</h2>
+			<p class="mt-5 text-[17px] leading-[1.7] text-muted">{m.home_sync_desc()}</p>
+			<!-- eslint-disable svelte/no-navigation-without-resolve -- 站内链接经 localized()：先 resolve()，再加语言前缀 -->
+			<a
+				class="mt-4 inline-flex items-center gap-1 text-[17px] text-teal hover:underline"
+				href={localized(resolve('/docs/[...path]', { path: 'personalize/clipboard-sync' }))}
+			>
+				{m.home_sync_more()}<CaretRightIcon size={15} />
+			</a>
+			<!-- eslint-enable svelte/no-navigation-without-resolve -->
+		</header>
+		<div class="mt-16"><ClipboardSyncDemo /></div>
+	</div>
+</section>
+
+<section class="bg-band px-5 py-24 desk:py-32">
+	<div class="mx-auto max-w-[1120px]">
+		<header class="mx-auto max-w-[44em] text-center text-balance">
 			<p class="text-[17px] font-semibold text-teal">{m.home_more_kicker()}</p>
 			<h2 class="mt-2 text-[34px] leading-[1.15] font-bold tracking-[-.01em] desk:text-[52px]">
 				{m.home_more_title()}
@@ -184,7 +206,7 @@
 			</div>
 			<ul class="grid gap-4">
 				{#each ecosystem as item (item.title)}
-					<li class="flex flex-col justify-center rounded-[24px] bg-band px-7 py-6">
+					<li class="flex flex-col justify-center rounded-[24px] bg-white px-7 py-6">
 						<h3 class="text-[20px] font-semibold">{item.title()}</h3>
 						<p class="mt-1 text-[15px] leading-[1.7] text-muted">{item.desc()}</p>
 					</li>
@@ -194,8 +216,8 @@
 	</div>
 </section>
 
-<!-- 收尾用灰底，接在白底的生态后面；页脚是白底加细线 -->
-<section class="bg-band px-5 py-24 text-center desk:py-32">
+<!-- 收尾用白底，接在灰底的生态后面；页脚另有细线隔开 -->
+<section class="px-5 py-24 text-center desk:py-32">
 	<img src="/assets/logo.svg" alt="" class="mx-auto size-[72px] rounded-[17px]" />
 	<h2 class="mt-6 text-[34px] font-bold tracking-[-.01em] desk:text-[52px]">
 		{m.home_cta_title()}

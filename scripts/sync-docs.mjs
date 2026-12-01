@@ -10,7 +10,7 @@
 //   QINGJIAN_DOCS_REPO   仓库地址，缺省 https://github.com/qingjian-team/qingjian.git
 //   QINGJIAN_DOCS_REF    分支、标签或提交号；缺省是 src/content/upstream.json 里记的主仓库提交（主仓库发版 workflow
 //                        写进来的，文档只随发版更新），没有就 main
-//   QINGJIAN_DOCS_TOKEN  只读令牌，仅在主仓库私有时需要（现在公开，留空即可）
+//   GITHUB_TOKEN         构建共用的只读令牌，有就用；主仓库公开，没有也能拉
 //
 // 产物（都在 .gitignore 里）：
 //   src/content/docs/     所有 .md，目录结构原样（各语言译本在 i18n/<语言>/ 下）
@@ -71,7 +71,7 @@ function upstreamDocsRef() {
 function cloneDocs() {
 	const repo = process.env.QINGJIAN_DOCS_REPO ?? 'https://github.com/qingjian-team/qingjian.git';
 	const ref = process.env.QINGJIAN_DOCS_REF ?? upstreamDocsRef() ?? 'main';
-	const token = process.env.QINGJIAN_DOCS_TOKEN;
+	const token = process.env.GITHUB_TOKEN;
 	// 令牌塞进 URL 只在这个子进程里出现，日志里只打印去掉令牌的地址
 	const url =
 		token && repo.startsWith('https://')

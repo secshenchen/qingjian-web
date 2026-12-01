@@ -1,8 +1,4 @@
-import AndroidLogoIcon from 'phosphor-svelte/lib/AndroidLogoIcon';
-import AppleLogoIcon from 'phosphor-svelte/lib/AppleLogoIcon';
-import LinuxLogoIcon from 'phosphor-svelte/lib/LinuxLogoIcon';
-import WindowsLogoIcon from 'phosphor-svelte/lib/WindowsLogoIcon';
-import type { PhosphorIcon, Text } from '$lib/data';
+import type { Text } from '$lib/data';
 import { m } from '$lib/paraglide/messages';
 import feed from '../content/releases.json';
 
@@ -12,46 +8,36 @@ export type PlatformId = 'macos' | 'windows' | 'linux' | 'android';
 export type Platform = {
 	id: PlatformId;
 	name: string;
-	icon: PhosphorIcon;
 	/** 系统接入的输入法框架 */
 	api: string;
-	/** 最低系统要求；计划中的平台留空 */
+	/** 最低系统要求 */
 	requirement: Text;
-	available: boolean;
 };
 
 export const platforms: Platform[] = [
 	{
 		id: 'macos',
 		name: 'macOS',
-		icon: AppleLogoIcon,
 		api: 'Input Method Kit (IMK)',
-		requirement: m.platform_req_macos,
-		available: true
+		requirement: m.platform_req_macos
 	},
 	{
 		id: 'windows',
 		name: 'Windows',
-		icon: WindowsLogoIcon,
 		api: 'Text Services Framework (TSF)',
-		requirement: m.platform_req_windows,
-		available: true
+		requirement: m.platform_req_windows
 	},
 	{
 		id: 'linux',
 		name: 'Linux',
-		icon: LinuxLogoIcon,
 		api: 'Fcitx5',
-		requirement: m.platform_req_linux,
-		available: true
+		requirement: m.platform_req_linux
 	},
 	{
 		id: 'android',
 		name: 'Android',
-		icon: AndroidLogoIcon,
 		api: 'InputMethodService',
-		requirement: m.platform_req_android,
-		available: true
+		requirement: m.platform_req_android
 	}
 ];
 
@@ -238,7 +224,8 @@ export function previewPlatforms(notes: string[]): PlatformId[] {
 		if (/^Windows[：:]/.test(note)) found.add('windows');
 		else if (/^macOS[：:]/.test(note)) found.add('macos');
 		else if (/^Linux[：:]/.test(note)) found.add('linux');
-		else if (/^Android[：:]/.test(note)) found.add('android');
+		// 0.3.4 及更早的日志里有写成「安卓：」的
+		else if (/^(?:安卓|Android)[：:]/.test(note)) found.add('android');
 		else if (!/^\*\*已知问题/.test(note)) return ['macos', 'windows', 'linux', 'android'];
 	}
 	return found.size > 0 ? [...found] : ['macos', 'windows', 'linux', 'android'];
@@ -300,6 +287,27 @@ export const releasedPlatforms: Platform[] = platforms.filter((p) =>
 );
 
 /**
+ * 下载页详细介绍的那一版：最近一次各平台一起发的版本。之后只给个别平台发的补丁版不算，
+ * 免得页面主体只剩一两行；它们见 patchGroups。
+ */
+export const featuredGroup: ReleaseGroup =
+	releaseGroups.find(
+		(g) => !g.preview && releasedPlatforms.every((p) => g.builds.some((b) => b.platform === p.id))
+	) ??
+	releaseGroups.find((g) => !g.preview) ??
+	releaseGroups[0];
+
+/** 比 featuredGroup 新、已发布的补丁版，从新到旧，下载页放在主体上方 */
+export const patchGroups: ReleaseGroup[] = releaseGroups
+	.slice(0, releaseGroups.indexOf(featuredGroup))
+	.filter((g) => !g.preview);
+
+/** 「往期版本」页列的：比 featuredGroup 旧的，外加本地开发时的未发布预览（排最前） */
+export const pastGroups: ReleaseGroup[] = releaseGroups.filter(
+	(g) => g.preview || releaseGroups.indexOf(g) > releaseGroups.indexOf(featuredGroup)
+);
+
+/**
  * 某个平台最新的一版：各平台版本号独立（macOS 0.1.1 与 Windows 0.1.0-alpha.1 各自发布），
  * 下载页主按钮按访问者的平台取有该平台安装包的最新版本，而不是全局最新。没有就为 null。
  * 有正式版就取最新的正式版（测试渠道的版本只出现在「全部版本」里），一个正式版都没有才取最新一版。
@@ -316,12 +324,6 @@ export const unsignedHints: Record<PlatformId, Text> = {
 	linux: m.unsigned_linux,
 	android: m.unsigned_android
 };
-
-/**
- * 下载是否已公开。关着时下载页显示「即将开放」，只保留版本号、更新日志与平台一览，不列安装包；
- * 开着时主按钮与「全部版本」表都从 releases.json 来。
- */
-export const downloadsOpen = true;
 
 export function channelLabel(channel: Channel): string {
 	return CHANNEL_LABELS[channel]();

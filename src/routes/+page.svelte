@@ -12,7 +12,6 @@
 	import TranslationDemo from '$lib/components/home/TranslationDemo.svelte';
 	import { localized } from '$lib/i18n';
 	import { m } from '$lib/paraglide/messages';
-	import { downloadsOpen } from '$lib/releases';
 
 	const strip = [
 		m.home_strip_model,
@@ -54,7 +53,7 @@
 	</p>
 	<div class="mt-8 flex flex-wrap items-center justify-center gap-x-4 gap-y-3">
 		<Button href={localized(resolve('/download'))}>
-			{downloadsOpen ? m.home_download() : m.home_download_soon()}
+			{m.home_download()}
 			<ArrowDownIcon size={17} />
 		</Button>
 		<Button variant="outline" href={localized(resolve('/docs'))}>
@@ -204,7 +203,7 @@
 	<p class="mt-3 text-[17px] text-muted">{m.home_cta_desc()}</p>
 	<div class="mt-8 flex justify-center">
 		<Button href={localized(resolve('/download'))}>
-			{downloadsOpen ? m.home_download() : m.home_download_soon()}
+			{m.home_download()}
 			<ArrowDownIcon size={17} />
 		</Button>
 	</div>

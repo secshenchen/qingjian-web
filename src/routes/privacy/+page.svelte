@@ -1,191 +1,316 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
+	import CaretRightIcon from 'phosphor-svelte/lib/CaretRightIcon';
 	import CloudSlashIcon from 'phosphor-svelte/lib/CloudSlashIcon';
 	import HardDrivesIcon from 'phosphor-svelte/lib/HardDrivesIcon';
 	import UserCircleMinusIcon from 'phosphor-svelte/lib/UserCircleMinusIcon';
-	import IconCircle from '$lib/components/IconCircle.svelte';
+	import PlatformLogo from '$lib/components/PlatformLogo.svelte';
 	import Seo from '$lib/components/Seo.svelte';
-	import SectionHeading from '$lib/components/SectionHeading.svelte';
-	import Subpage from '$lib/components/Subpage.svelte';
 	import type { Entry, Text } from '$lib/data';
 	import { localized } from '$lib/i18n';
 	import { m } from '$lib/paraglide/messages';
+	import type { PlatformId } from '$lib/releases';
 
-	/** 三条总原则，与主仓库 README「隐私」一节一致 */
+	/** 内容与主仓库 docs/user/help/privacy.md 一致；那边改了，这里跟着改 */
+
+	const heading = 'text-[34px] leading-[1.15] font-bold tracking-[-.01em] desk:text-[52px]';
+	const lead = 'mt-5 text-[17px] leading-[1.7] text-muted';
+	const code = 'rounded-[6px] bg-white px-1.5 py-0.5 text-[0.9em] break-all text-ink';
+	const card = 'rounded-[22px] p-7 desk:p-9';
+	const bullets = 'mt-4 flex list-disc flex-col gap-1.5 pl-5 text-[15px] leading-[1.7] text-muted';
+
 	const principles: Entry[] = [
 		{
 			icon: UserCircleMinusIcon,
-			title: m.principle_account_title,
-			desc: m.principle_account_desc
+			title: m.privacy_principle_account_title,
+			desc: m.privacy_principle_account_desc
 		},
-		{ icon: HardDrivesIcon, title: m.principle_local_title, desc: m.principle_local_desc },
-		{ icon: CloudSlashIcon, title: m.principle_cloud_title, desc: m.principle_cloud_desc }
+		{
+			icon: HardDrivesIcon,
+			title: m.privacy_principle_local_title,
+			desc: m.privacy_principle_local_desc
+		},
+		{
+			icon: CloudSlashIcon,
+			title: m.privacy_principle_choice_title,
+			desc: m.privacy_principle_choice_desc
+		}
 	];
 
-	/**
-	 * 本机数据目录里的文件。「含你打的内容」按实际记录的东西写：
-	 * 词级学习记的是选过的词，输入日志记的是敲的键与上屏的文字。
-	 */
-	const files: { name: string | Text; what: Text; typed: Text }[] = [
-		{ name: 'config.toml', what: m.file_config, typed: m.typed_no },
-		{ name: '.env', what: m.file_env, typed: m.typed_no },
-		{ name: 'user.tsv', what: m.file_user, typed: m.typed_words },
-		{ name: 'user-words.tsv', what: m.file_user_words, typed: m.typed_words },
-		{ name: 'user-choices.tsv', what: m.file_user_choices, typed: m.typed_pinyin_words },
-		{ name: 'user-english.tsv', what: m.file_user_english, typed: m.typed_english },
-		{ name: 'user-typos.tsv', what: m.file_user_typos, typed: m.typed_syllables },
-		{ name: 'user-ngram.tsv', what: m.file_user_ngram, typed: m.typed_sequences },
-		{ name: m.file_glossary_name, what: m.file_user_glossary, typed: m.typed_glosses },
-		{ name: 'user-vocab.tsv', what: m.file_user_vocab, typed: m.typed_vocab },
-		{ name: 'usage.tsv', what: m.file_usage, typed: m.typed_no },
-		{ name: 'input-log.jsonl', what: m.file_input_log, typed: m.typed_keys },
-		{ name: 'dicts/', what: m.file_dicts, typed: m.typed_no }
+	/** 联网的四种情况；off 为缺省关闭，标签用灰色，其余用暖色提醒 */
+	const network: { title: Text; badge: Text; desc: Text; off: boolean }[] = [
+		{
+			title: m.privacy_net_update_title,
+			badge: m.privacy_net_update_badge,
+			desc: m.privacy_net_update_desc,
+			off: false
+		},
+		{
+			title: m.privacy_net_ai_title,
+			badge: m.privacy_net_ai_badge,
+			desc: m.privacy_net_ai_desc,
+			off: true
+		},
+		{
+			title: m.privacy_net_voice_title,
+			badge: m.privacy_net_voice_badge,
+			desc: m.privacy_net_voice_desc,
+			off: false
+		},
+		{
+			title: m.privacy_net_clip_title,
+			badge: m.privacy_net_clip_badge,
+			desc: m.privacy_net_clip_desc,
+			off: true
+		}
 	];
 
-	const fileName = (name: string | Text) => (typeof name === 'string' ? name : name());
+	const recorded = [
+		m.privacy_local_settings,
+		m.privacy_local_habits,
+		m.privacy_local_vocab,
+		m.privacy_local_stats,
+		m.privacy_local_logs,
+		m.privacy_local_custom
+	];
+
+	const platformName: Record<PlatformId, string> = {
+		macos: 'macOS',
+		windows: 'Windows',
+		linux: 'Linux',
+		android: 'Android'
+	};
+	const platforms: PlatformId[] = ['macos', 'windows', 'linux', 'android'];
+
+	const MAC_UNINSTALL =
+		'/Library/Input\\ Methods/Qingjian.app/Contents/Resources/uninstall.sh --purge';
+
+	const docs = (path: string) => localized(resolve('/docs/[...path]', { path }));
 </script>
 
 <!-- eslint-disable svelte/no-navigation-without-resolve -- 站内链接经 localized()：先 resolve()，再加语言前缀 -->
 
 <Seo title={m.privacy_seo_title()} description={m.privacy_seo_desc()} />
 
-<Subpage title={m.privacy_title()} desc={m.privacy_desc()}>
-	<div class="grid gap-3 desk:grid-cols-3">
-		{#each principles as card (card.title)}
-			<article
-				class="flex min-h-[76px] items-center gap-[13px] rounded-[11px] border border-[#e8f1f0] bg-white/85 px-[15px] py-[14px] shadow-[0_3px_9px_#224b4905]"
-			>
-				<IconCircle icon={card.icon} size={21} class="size-9 rounded-2xl" />
-				<div>
-					<h3 class="text-[13px]">{card.title()}</h3>
-					<p class="mt-[2px] text-[11px] leading-[1.55] text-muted">{card.desc()}</p>
-				</div>
-			</article>
+{#snippet badge(text: string, off: boolean)}
+	<span
+		class="rounded-full px-2.5 py-0.5 text-[12px] font-medium whitespace-nowrap {off
+			? 'bg-band text-muted'
+			: 'bg-[#fff1dc] text-[#9a5200]'}">{text}</span
+	>
+{/snippet}
+
+{#snippet more(text: string, href: string)}
+	<a class="mt-4 inline-flex items-center gap-1 text-[15px] text-teal hover:underline" {href}
+		>{text}<CaretRightIcon size={14} /></a
+	>
+{/snippet}
+
+<section class="px-5 pt-16 pb-20 text-center desk:pt-24 desk:pb-24">
+	<h1
+		class="mx-auto max-w-[16em] text-[40px] leading-[1.1] font-bold tracking-[-.02em] text-balance desk:text-[64px]"
+	>
+		{m.privacy_title()}
+	</h1>
+	<p class="mx-auto mt-5 max-w-[36em] text-[17px] leading-[1.7] text-balance text-muted">
+		{m.privacy_desc()}
+	</p>
+	<ul class="mx-auto mt-14 grid max-w-[1120px] gap-5 text-left desk:grid-cols-3">
+		{#each principles as item (item.title)}
+			<li class="{card} bg-band">
+				<item.icon size={30} class="text-teal" />
+				<h2 class="mt-4 text-[21px] leading-[1.35] font-semibold">{item.title()}</h2>
+				<p class="mt-2 text-[15px] leading-[1.7] text-muted">{item.desc()}</p>
+			</li>
 		{/each}
+	</ul>
+</section>
+
+<!-- 什么时候联网 -->
+<section id="network" class="scroll-mt-16 bg-band px-5 py-24 desk:py-32">
+	<div class="mx-auto max-w-[1120px]">
+		<header class="mx-auto max-w-[44em] text-center text-balance">
+			<h2 class={heading}>{m.privacy_net_title()}</h2>
+			<p class={lead}>{m.privacy_net_desc()}</p>
+		</header>
+		<div class="mt-16 grid gap-5 desk:grid-cols-2">
+			{#each network as item (item.title)}
+				<article class="{card} bg-white">
+					<div class="flex flex-wrap items-center gap-2.5">
+						<h3 class="text-[21px] leading-[1.35] font-semibold">{item.title()}</h3>
+						{@render badge(item.badge(), item.off)}
+					</div>
+					<p class="mt-3 text-[15px] leading-[1.75] text-muted">{item.desc()}</p>
+				</article>
+			{/each}
+		</div>
 	</div>
+</section>
 
-	<!-- 两处会产生数据 -->
-	<section id="data-sources" class="scroll-mt-3">
-		<SectionHeading title={m.privacy_sources_title()} desc={m.privacy_sources_desc()} />
-		<div class="grid gap-4 desk:grid-cols-2">
-			<article class="rounded-2xl border border-line bg-white/86 p-5 desk:p-6">
-				<div class="mb-2 flex items-center gap-2">
-					<h3 class="text-[16px]">{m.privacy_cloud_title()}</h3>
-					<span class="rounded-[20px] bg-[#f1f2f4] px-2 py-[2px] text-[11px] text-[#84909d]"
-						>{m.privacy_cloud_badge()}</span
-					>
-				</div>
-				<p class="mb-2 text-[13px] leading-[1.75] text-muted">
-					{m.privacy_cloud_p_a()}<strong class="font-medium text-ink"
-						>{m.privacy_cloud_p_b()}</strong
-					>{m.privacy_cloud_p_c()}
-				</p>
-				<ul class="flex flex-col gap-1.5 text-[13px] leading-[1.7] text-muted">
-					<li>{m.privacy_cloud_li1()}</li>
-					<li>{m.privacy_cloud_li2()}</li>
-					<li>{m.privacy_cloud_li3()}</li>
-				</ul>
-			</article>
-			<article class="rounded-2xl border border-line bg-white/86 p-5 desk:p-6">
-				<div class="mb-2 flex items-center gap-2">
-					<h3 class="text-[16px]">{m.privacy_log_title()}</h3>
-					<span class="rounded-[20px] bg-[#fff1dc] px-2 py-[2px] text-[11px] text-[#b25f00]"
-						>{m.privacy_log_badge()}</span
-					>
-				</div>
-				<p class="mb-2 text-[13px] leading-[1.75] text-muted">
-					{m.privacy_log_p_a()}<strong class="font-medium text-ink">{m.privacy_log_p_b()}</strong
-					>{m.privacy_log_p_c()}
-				</p>
-				<ul class="flex flex-col gap-1.5 text-[13px] leading-[1.7] text-muted">
-					<li>{m.privacy_log_li1()}</li>
-					<li>{m.privacy_log_li2()}</li>
-					<li>{m.privacy_log_li3()}</li>
-				</ul>
-			</article>
-		</div>
-	</section>
-
-	<!-- 本机文件 -->
-	<section id="files" class="scroll-mt-3">
-		<SectionHeading title={m.privacy_files_title()} desc={m.privacy_files_desc()} />
-		<div class="overflow-x-auto rounded-lg border border-line bg-white/86">
-			<table class="w-full min-w-[560px] text-left text-[13px]">
-				<thead class="bg-[#f0f7f2] text-[12px] text-[#4d6b62]">
-					<tr>
-						<th class="px-3 py-2 font-medium">{m.privacy_col_file()}</th>
-						<th class="px-3 py-2 font-medium">{m.privacy_col_content()}</th>
-						<th class="px-3 py-2 font-medium">{m.privacy_col_typed()}</th>
-					</tr>
-				</thead>
-				<tbody>
-					{#each files as file (file.name)}
-						<tr class="border-t border-line">
-							<td class="px-3 py-2 whitespace-nowrap">
-								<code class="rounded bg-[#eef3f1] px-1.5 py-0.5 text-[12px] text-ink"
-									>{fileName(file.name)}</code
-								>
-							</td>
-							<td class="px-3 py-2 leading-[1.6] text-muted">{file.what()}</td>
-							<td class="px-3 py-2 text-muted">{file.typed()}</td>
-						</tr>
+<!-- 本机记了什么，数据在哪 -->
+<section id="local" class="scroll-mt-16 px-5 py-24 desk:py-32">
+	<div class="mx-auto max-w-[1120px]">
+		<header class="mx-auto max-w-[44em] text-center text-balance">
+			<h2 class={heading}>{m.privacy_local_title()}</h2>
+			<p class={lead}>{m.privacy_local_desc()}</p>
+		</header>
+		<div class="mt-16 grid gap-5 desk:grid-cols-2">
+			<article class="{card} bg-band">
+				<h3 class="text-[21px] leading-[1.35] font-semibold">{m.privacy_local_what()}</h3>
+				<ul class="mt-5 flex list-disc flex-col gap-2.5 pl-5 text-[15px] leading-[1.7] text-muted">
+					{#each recorded as item (item)}
+						<li>{item()}</li>
 					{/each}
-				</tbody>
-			</table>
+				</ul>
+			</article>
+			<article class="{card} bg-band">
+				<h3 class="text-[21px] leading-[1.35] font-semibold">{m.privacy_local_where()}</h3>
+				<dl class="mt-5 flex flex-col gap-4 text-[15px] leading-[1.7]">
+					{#each platforms as id (id)}
+						<div>
+							<dt class="flex items-center gap-2 font-medium">
+								<PlatformLogo {id} size={15} />{platformName[id]}
+							</dt>
+							<dd class="mt-1 text-muted">
+								{#if id === 'macos'}
+									<code class={code}>~/Library/Application Support/Qingjian/</code>
+								{:else if id === 'windows'}
+									<code class={code}>%APPDATA%\Qingjian</code><br />
+									{m.privacy_local_windows_extra()}
+									<code class={code}>%LOCALAPPDATA%\Qingjian</code>
+								{:else if id === 'linux'}
+									<code class={code}>~/.local/share/qingjian</code><br />
+									{m.privacy_local_linux_extra()} <code class={code}>~/.config/qingjian/</code>
+								{:else}
+									{m.privacy_local_android()}
+								{/if}
+							</dd>
+						</div>
+					{/each}
+				</dl>
+				{@render more(m.privacy_local_more(), docs('advanced/data-files'))}
+			</article>
 		</div>
-		<p class="mt-3 text-[12px] leading-[1.7] text-muted">{m.privacy_files_note()}</p>
-	</section>
+	</div>
+</section>
 
-	<!-- 日志与诊断 -->
-	<section id="logs" class="scroll-mt-3">
-		<SectionHeading title={m.privacy_logs_title()} desc={m.privacy_logs_desc()} />
-		<div class="grid gap-4 desk:grid-cols-2">
-			<article class="rounded-lg border border-line bg-white/86 p-4">
-				<h3 class="mb-2 text-[15px]">{m.privacy_runlog_title()}</h3>
-				<p class="text-[13px] leading-[1.7] text-muted">
-					{m.privacy_runlog_a()}<strong class="font-medium text-ink">{m.privacy_runlog_b()}</strong
-					>{m.privacy_runlog_c()}
+<!-- 不该记的不记 -->
+<section id="protect" class="scroll-mt-16 bg-band px-5 py-24 desk:py-32">
+	<div class="mx-auto max-w-[1120px]">
+		<header class="mx-auto max-w-[44em] text-center text-balance">
+			<h2 class={heading}>{m.privacy_protect_title()}</h2>
+			<p class={lead}>{m.privacy_protect_desc()}</p>
+		</header>
+		<div class="mt-16 grid gap-5 desk:grid-cols-2">
+			<article class="{card} bg-white">
+				<h3 class="text-[21px] leading-[1.35] font-semibold">
+					{m.privacy_protect_private_title()}
+				</h3>
+				<p class="mt-3 text-[15px] leading-[1.75] text-muted">{m.privacy_protect_private_desc()}</p>
+				<ul class={bullets}>
+					<li>{m.privacy_protect_private_1()}</li>
+					<li>{m.privacy_protect_private_2()}</li>
+					<li>{m.privacy_protect_private_3()}</li>
+				</ul>
+				<p class="mt-4 text-[13px] leading-[1.7] text-muted">
+					{m.privacy_protect_private_linux()}
 				</p>
 			</article>
-			<article class="rounded-lg border border-line bg-white/86 p-4">
-				<h3 class="mb-2 text-[15px]">{m.privacy_diag_title()}</h3>
-				<p class="text-[13px] leading-[1.7] text-muted">
-					{m.privacy_diag_a()}<strong class="font-medium text-ink">{m.privacy_diag_b()}</strong
-					>{m.privacy_diag_c()}
+			<article class="{card} bg-white">
+				<div class="flex flex-wrap items-center gap-2.5">
+					<h3 class="text-[21px] leading-[1.35] font-semibold">
+						{m.privacy_protect_contacts_title()}
+					</h3>
+					{@render badge(m.privacy_protect_contacts_badge(), true)}
+				</div>
+				<p class="mt-3 text-[15px] leading-[1.75] text-muted">
+					{m.privacy_protect_contacts_desc()}
 				</p>
+				<ul class={bullets}>
+					<li>{m.privacy_protect_contacts_1()}</li>
+					<li>{m.privacy_protect_contacts_2()}</li>
+					<li>{m.privacy_protect_contacts_3()}</li>
+				</ul>
 			</article>
 		</div>
-	</section>
+	</div>
+</section>
 
-	<!-- 删除 -->
-	<section id="delete" class="scroll-mt-3">
-		<SectionHeading title={m.privacy_delete_title()} desc={m.privacy_delete_desc()} />
-		<div class="rounded-2xl border border-line bg-white/86 p-5 desk:p-6">
-			<ul class="flex flex-col gap-2 text-[13px] leading-[1.7] text-muted">
-				<li>{m.privacy_delete_li1()}</li>
-				<li>
-					{m.privacy_delete_li2_a()}
-					<code class="rounded bg-[#eef3f1] px-1.5 py-0.5 text-[12px] text-ink"
-						>/Library/Input Methods/Qingjian.app/Contents/Resources/uninstall.sh --purge</code
-					>{m.privacy_delete_li2_b()}
-					<code class="rounded bg-[#eef3f1] px-1.5 py-0.5 text-[12px] text-ink">--purge</code>
-					{m.privacy_delete_li2_c()}
-				</li>
-				<li>
-					{m.privacy_delete_li3_a()}
-					<code class="rounded bg-[#eef3f1] px-1.5 py-0.5 text-[12px] text-ink">dicts/</code
-					>{m.privacy_delete_li3_b()}
-					<code class="rounded bg-[#eef3f1] px-1.5 py-0.5 text-[12px] text-ink">dicts/removed/</code
-					>{m.privacy_delete_li3_c()}
-				</li>
+<!-- 日志 -->
+<section id="logs" class="scroll-mt-16 px-5 py-24 desk:py-32">
+	<div class="mx-auto max-w-[1120px]">
+		<header class="mx-auto max-w-[44em] text-center text-balance">
+			<h2 class={heading}>{m.privacy_logs_title()}</h2>
+			<p class={lead}>{m.privacy_logs_desc()}</p>
+		</header>
+		<div class="mt-16 grid gap-5 desk:grid-cols-2">
+			<article class="{card} bg-band">
+				<div class="flex flex-wrap items-center gap-2.5">
+					<h3 class="text-[21px] leading-[1.35] font-semibold">{m.privacy_log_input_title()}</h3>
+					<span
+						class="rounded-full bg-[#fff1dc] px-2.5 py-0.5 text-[12px] font-medium whitespace-nowrap text-[#9a5200]"
+						>{m.privacy_log_input_badge()}</span
+					>
+				</div>
+				<p class="mt-3 text-[15px] leading-[1.75] text-muted">{m.privacy_log_input_desc()}</p>
+				<ul class={bullets}>
+					<li>{m.privacy_log_input_1()}</li>
+					<li>{m.privacy_log_input_2()}</li>
+					<li>{m.privacy_log_input_3()}</li>
+				</ul>
+			</article>
+			<article class="{card} bg-band">
+				<h3 class="text-[21px] leading-[1.35] font-semibold">{m.privacy_log_run_title()}</h3>
+				<p class="mt-3 text-[15px] leading-[1.75] text-muted">{m.privacy_log_run_desc()}</p>
+				<p class="mt-3 text-[15px] leading-[1.75] text-muted">{m.privacy_log_run_pack()}</p>
+			</article>
+		</div>
+	</div>
+</section>
+
+<!-- 删除 -->
+<section id="delete" class="scroll-mt-16 bg-band px-5 py-24 desk:py-32">
+	<div class="mx-auto max-w-[1120px]">
+		<header class="mx-auto max-w-[44em] text-center text-balance">
+			<h2 class={heading}>{m.privacy_delete_title()}</h2>
+			<p class={lead}>{m.privacy_delete_desc()}</p>
+		</header>
+		<div class="mt-16 grid gap-5 desk:grid-cols-2">
+			{#each platforms as id (id)}
+				<article class="{card} bg-white">
+					<h3 class="flex items-center gap-2.5 text-[21px] leading-[1.35] font-semibold">
+						<PlatformLogo {id} size={20} />{platformName[id]}
+					</h3>
+					<p class="mt-3 text-[15px] leading-[1.75] text-muted">
+						{#if id === 'macos'}
+							{m.privacy_delete_macos()}
+						{:else if id === 'windows'}
+							{m.privacy_delete_windows()}
+						{:else if id === 'android'}
+							{m.privacy_delete_android()}
+						{/if}
+					</p>
+					{#if id === 'macos'}
+						<pre
+							class="mt-4 overflow-x-auto rounded-[14px] bg-band px-4 py-3 text-[13px] leading-[1.6]"><code
+								>{MAC_UNINSTALL}</code
+							></pre>
+					{:else if id === 'linux'}
+						{@render more(m.privacy_delete_linux(), `${docs('platforms/linux')}#更新与卸载`)}
+					{/if}
+				</article>
+			{/each}
+		</div>
+		<article class="{card} mt-5 bg-white">
+			<h3 class="text-[21px] leading-[1.35] font-semibold">{m.privacy_delete_partial_title()}</h3>
+			<ul class={bullets}>
+				<li>{m.privacy_delete_partial_1()}</li>
+				<li>{m.privacy_delete_partial_2()}</li>
+				<li>{m.privacy_delete_partial_3()}</li>
 			</ul>
-			<p class="mt-4 text-[12px] text-muted">
-				{m.privacy_docs_a()}<a
-					class="text-teal underline"
-					href={localized(resolve('/docs/[...path]', { path: 'help/privacy' }))}
-					>{m.privacy_docs_link()}</a
-				>{m.privacy_docs_b()}
-			</p>
+		</article>
+		<div class="mt-10 text-center">
+			{@render more(m.privacy_docs(), docs('help/privacy'))}
 		</div>
-	</section>
-</Subpage>
+	</div>
+</section>

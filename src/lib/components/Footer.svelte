@@ -19,8 +19,8 @@
 </script>
 
 <!-- 两行：上面品牌一句话与链接，下面版权；链接横排，不撑高。白底，与上面的灰底收尾用细线隔开 -->
-<footer class="border-t border-black/8 px-5 text-[12px] text-muted">
-	<div class="mx-auto max-w-[1120px] py-8">
+<footer class="border-t border-black/8 text-[12px] text-muted">
+	<div class="mx-auto max-w-[1120px] px-5 py-8">
 		<div
 			class="flex flex-col gap-4 border-b border-black/10 pb-5 desk:flex-row desk:items-center desk:justify-between"
 		>

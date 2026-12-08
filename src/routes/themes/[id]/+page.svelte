@@ -7,11 +7,22 @@
 	import Seo from '$lib/components/Seo.svelte';
 	import { localized } from '$lib/i18n';
 	import { m } from '$lib/paraglide/messages';
-	import { appearanceLabel, screenshotLabel } from '$lib/themes';
+	import { appearanceLabel, screenshotGroups } from '$lib/themes';
 	import '$lib/docs/doc.css';
 
 	let { data } = $props();
 	const theme = $derived(data.theme);
+	const groups = $derived(screenshotGroups(theme.screenshots));
+	const hasDark = $derived(groups.some((group) => group.dark));
+
+	let dark = $state(false);
+	/** 当前外观下逐张显示；某个显示面缺这种外观的图时用另一张顶上 */
+	const shown = $derived(
+		groups.map((group) => {
+			const shot = dark ? (group.dark ?? group.light) : (group.light ?? group.dark);
+			return { group, shot: shot!, isDark: shot === group.dark };
+		})
+	);
 </script>
 
 <!-- eslint-disable svelte/no-navigation-without-resolve -- 站内链接经 localized()：先 resolve()，再加语言前缀 -->
@@ -46,16 +57,44 @@
 
 	<div class="mt-10 grid gap-10 desk:grid-cols-[minmax(0,1fr)_300px]">
 		<div class="min-w-0">
+			{#if hasDark}
+				<div class="mb-4 flex justify-end">
+					<div
+						class="flex gap-1 rounded-full bg-band p-1"
+						role="group"
+						aria-label={m.theme_appearance()}
+					>
+						{#each [false, true] as value (value)}
+							<button
+								type="button"
+								aria-pressed={dark === value}
+								class="rounded-full px-3.5 py-1 text-[13px] transition-colors {dark === value
+									? 'bg-white text-ink shadow-sm'
+									: 'text-muted hover:text-ink'}"
+								onclick={() => (dark = value)}
+							>
+								{value ? m.shot_dark() : m.shot_light()}
+							</button>
+						{/each}
+					</div>
+				</div>
+			{/if}
 			<div class="grid gap-5">
-				{#each theme.screenshots as shot (shot.name)}
-					<figure class="rounded-[22px] bg-band p-6 desk:p-10">
+				{#each shown as { group, shot, isDark } (group.id)}
+					<figure
+						class="rounded-[22px] p-6 transition-colors desk:p-10 {isDark
+							? 'bg-[#26282a]'
+							: 'bg-band'}"
+					>
 						<img
 							src={shot.src}
-							alt="{theme.name} · {screenshotLabel(shot.name)}"
-							class="mx-auto max-h-[520px] w-auto max-w-full rounded-[12px]"
+							alt="{theme.name} · {group.label}"
+							class="mx-auto max-h-[520px] w-auto max-w-full"
 						/>
-						<figcaption class="mt-4 text-center text-[13px] text-muted">
-							{screenshotLabel(shot.name)}
+						<figcaption
+							class="mt-4 text-center text-[13px] {isDark ? 'text-white/60' : 'text-muted'}"
+						>
+							{group.label}
 						</figcaption>
 					</figure>
 				{/each}

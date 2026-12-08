@@ -9,7 +9,7 @@ import index from '../content/themes.json';
 export type ThemeScreenshot = {
 	src: string;
 
-	/** 文件名：vertical.png / horizontal.png / vertical-dark.png / 01-xxx.png */
+	/** 文件名：五个显示面 vertical / horizontal / panel / keyboard / status（深色加 -dark），或作者的额外截图 01-xxx.png */
 	name: string;
 };
 
@@ -66,12 +66,41 @@ export function themeReadme(id: string): string {
 	return readmes[`/src/content/themes/${id}.md`] ?? '';
 }
 
-/** 截图的说明文字 */
-export function screenshotLabel(name: string): string {
-	if (name === 'vertical.png') return m.shot_vertical();
-	if (name === 'horizontal.png') return m.shot_horizontal();
-	if (name === 'vertical-dark.png') return m.shot_vertical_dark();
-	return name.replace(/^\d{2}-/, '').replace(/\.png$/, '');
+/** 青简画的五个显示面，详情页按这个顺序排 */
+const SURFACES = [
+	['vertical', () => m.shot_vertical()],
+	['horizontal', () => m.shot_horizontal()],
+	['panel', () => m.shot_panel()],
+	['keyboard', () => m.shot_keyboard()],
+	['status', () => m.shot_status()]
+] as const;
+
+/** 详情页的一项截图：显示面有浅色、深色两张（锁定外观的主题只有一张），作者的额外截图各占一项 */
+export type ShotGroup = {
+	id: string;
+
+	label: string;
+
+	light: ThemeScreenshot | null;
+
+	dark: ThemeScreenshot | null;
+};
+
+export function screenshotGroups(screenshots: ThemeScreenshot[]): ShotGroup[] {
+	const byName = new Map(screenshots.map((shot) => [shot.name, shot]));
+	const groups: ShotGroup[] = SURFACES.map(([id, label]) => ({
+		id,
+		label: label(),
+		light: byName.get(`${id}.png`) ?? null,
+		dark: byName.get(`${id}-dark.png`) ?? null
+	})).filter((group) => group.light || group.dark);
+	const known = new Set(SURFACES.flatMap(([id]) => [`${id}.png`, `${id}-dark.png`]));
+	for (const shot of screenshots) {
+		if (known.has(shot.name)) continue;
+		const label = shot.name.replace(/^\d{2}-/, '').replace(/\.png$/, '');
+		groups.push({ id: shot.name, label, light: shot, dark: null });
+	}
+	return groups;
 }
 
 /** 外观的说明文字 */

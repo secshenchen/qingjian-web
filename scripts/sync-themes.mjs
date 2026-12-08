@@ -163,8 +163,10 @@ function themeFiles(dir, id) {
 	return files;
 }
 
-/** 截图顺序：竖排、横排、深色竖排，然后按文件名（01-、02-…） */
-const SCREENSHOT_ORDER = ['vertical.png', 'horizontal.png', 'vertical-dark.png'];
+/** 截图顺序：五个显示面（各带深色），然后按文件名（01-、02-…）；与主题仓库 tools/check.py 的 SURFACES 一致 */
+const SCREENSHOT_ORDER = ['vertical', 'horizontal', 'panel', 'keyboard', 'status'].flatMap(
+	(surface) => [`${surface}.png`, `${surface}-dark.png`]
+);
 
 function readTheme(dir, example) {
 	const id = dir.split(/[/\\]/).at(-1);

@@ -7,6 +7,7 @@
 	import ClipboardSyncDemo from '$lib/components/home/ClipboardSyncDemo.svelte';
 	import CorrectionDemo from '$lib/components/home/CorrectionDemo.svelte';
 	import LearningDemo from '$lib/components/home/LearningDemo.svelte';
+	import ModelBenchmarks from '$lib/components/home/ModelBenchmarks.svelte';
 	import ModelDemo from '$lib/components/home/ModelDemo.svelte';
 	import NativeDemo from '$lib/components/home/NativeDemo.svelte';
 	import SchemeDemo from '$lib/components/home/SchemeDemo.svelte';
@@ -97,17 +98,28 @@
 				{m.home_model_title()}
 			</h2>
 			<p class="mt-5 text-[17px] leading-[1.7] text-muted">{m.home_model_desc()}</p>
-			<!-- eslint-disable-next-line svelte/no-navigation-without-resolve -- 外部链接 -->
-			<a
-				class="mt-4 inline-flex items-center gap-1 text-[17px] text-teal hover:underline"
-				href="https://github.com/dd1000001000/zhiyi_ime"
-				target="_blank"
-				rel="noopener"
-			>
-				{m.home_model_partner()}<CaretRightIcon size={15} />
-			</a>
+			<div class="mt-4 flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
+				<!-- eslint-disable svelte/no-navigation-without-resolve -- 站内链接经 localized()：先 resolve()，再加语言前缀 -->
+				<a
+					class="inline-flex items-center gap-1 text-[17px] text-teal hover:underline"
+					href={localized(resolve('/docs/[...path]', { path: 'input/sentence' }))}
+				>
+					{m.home_model_guide()}<CaretRightIcon size={15} />
+				</a>
+				<!-- eslint-enable svelte/no-navigation-without-resolve -->
+				<!-- eslint-disable-next-line svelte/no-navigation-without-resolve -- 外部链接 -->
+				<a
+					class="inline-flex items-center gap-1 text-[17px] text-teal hover:underline"
+					href="https://github.com/dd1000001000/zhiyi_ime"
+					target="_blank"
+					rel="noopener"
+				>
+					{m.home_model_partner()}<CaretRightIcon size={15} />
+				</a>
+			</div>
 		</header>
 		<div class="mt-16"><ModelDemo /></div>
+		<ModelBenchmarks />
 	</div>
 </section>
 

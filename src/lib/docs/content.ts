@@ -124,6 +124,11 @@ export function navigation(locale: Locale) {
 	return tree(locale).navigation;
 }
 
+/** 某一语言的全部文档页（按阅读顺序），给构建时生成搜索索引使用 */
+export function allPages(locale: Locale): DocPage[] {
+	return tree(locale).sequence;
+}
+
 export function findPage(slug: string, locale: Locale = baseLocale): DocPage | null {
 	return tree(locale).pages.get(slug) ?? null;
 }

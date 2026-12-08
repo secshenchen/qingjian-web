@@ -22,6 +22,13 @@
 	line-height: 1.4;
 	scroll-margin-top: 92px;
 }
+.doc h4 {
+	margin: 24px 0 8px;
+	font-size: 16px;
+	font-weight: 600;
+	line-height: 1.45;
+	scroll-margin-top: 92px;
+}
 /* 标题右侧的 # 链接：平时隐形，鼠标悬停在标题上或键盘聚焦到它时出现 */
 .doc h2 .anchor,
 .doc h3 .anchor {
@@ -166,4 +173,47 @@
 }
 .doc .not-doc a {
 	text-decoration: none;
+}
+
+/* 搜索跳转到达后的短暂定位高亮：外扩柔和底色、不挤动版面，约 2.5 秒自然淡出 */
+@keyframes doc-search-flash {
+	0% {
+		background-color: color-mix(in srgb, var(--color-teal) 15%, transparent);
+		box-shadow: 0 0 0 8px color-mix(in srgb, var(--color-teal) 15%, transparent);
+	}
+	32% {
+		background-color: color-mix(in srgb, var(--color-teal) 15%, transparent);
+		box-shadow: 0 0 0 8px color-mix(in srgb, var(--color-teal) 15%, transparent);
+	}
+	100% {
+		background-color: transparent;
+		box-shadow: 0 0 0 8px transparent;
+	}
+}
+@keyframes doc-search-row-flash {
+	0%,
+	32% {
+		background-color: color-mix(in srgb, var(--color-teal) 13%, transparent);
+	}
+	100% {
+		background-color: transparent;
+	}
+}
+.doc .doc-search-hit:not(tr) {
+	border-radius: 6px;
+	animation: doc-search-flash 2.5s ease-out both;
+}
+.doc tr.doc-search-hit td {
+	animation: doc-search-row-flash 2.5s ease-out both;
+}
+@media (prefers-reduced-motion: reduce) {
+	.doc .doc-search-hit:not(tr) {
+		animation: none;
+		background-color: color-mix(in srgb, var(--color-teal) 13%, transparent);
+		box-shadow: 0 0 0 8px color-mix(in srgb, var(--color-teal) 13%, transparent);
+	}
+	.doc tr.doc-search-hit td {
+		animation: none;
+		background-color: color-mix(in srgb, var(--color-teal) 12%, transparent);
+	}
 }

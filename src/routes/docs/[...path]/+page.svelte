@@ -1,9 +1,12 @@
 <script lang="ts">
+	import { afterNavigate } from '$app/navigation';
 	import { resolve } from '$app/paths';
 	import ArrowLeftIcon from 'phosphor-svelte/lib/ArrowLeftIcon';
 	import ArrowRightIcon from 'phosphor-svelte/lib/ArrowRightIcon';
 	import CaretRightIcon from 'phosphor-svelte/lib/CaretRightIcon';
+	import DocSearch from '$lib/components/docs/DocSearch.svelte';
 	import Seo from '$lib/components/Seo.svelte';
+	import { consumeSearchJump, highlightSearchTarget } from '$lib/docs/search-highlight';
 	import { localized } from '$lib/i18n';
 	import { m } from '$lib/paraglide/messages';
 	import { getLocale } from '$lib/paraglide/runtime';
@@ -23,6 +26,24 @@
 
 	/** 页内目录高亮的二级标题：滚动时取最后一个顶部已越过导航栏下沿的；地址栏的 # 跟着它走，复制链接就是当前这一节 */
 	let active = $state('');
+
+	let docEl = $state<HTMLDivElement | null>(null);
+	let clearHighlight: (() => void) | null = null;
+
+	/** 搜索结果跳转到达后，短暂高亮对应的内容块 */
+	function applySearchHighlight() {
+		if (!docEl) return;
+		const jump = consumeSearchJump(data.slug);
+		if (!jump) return;
+		clearHighlight?.();
+		clearHighlight = highlightSearchTarget(docEl, jump);
+	}
+
+	afterNavigate(() => {
+		requestAnimationFrame(applySearchHighlight);
+	});
+
+	$effect(() => () => clearHighlight?.());
 
 	$effect(() => {
 		const OFFSET = 130;
@@ -80,12 +101,13 @@
 			class="border-b border-line pb-6 wide:sticky wide:top-[92px] wide:col-start-1 wide:row-start-1 wide:max-h-[calc(100vh-120px)] wide:self-start wide:overflow-y-auto wide:border-0 wide:pr-2"
 		>
 			<a
-				class="mb-5 block text-[17px] font-bold wide:px-2.5 {data.slug === ''
+				class="mb-4 block text-[17px] font-bold wide:px-2.5 {data.slug === ''
 					? 'text-teal'
 					: 'text-ink hover:text-teal'}"
 				href={href('')}
 				aria-current={data.slug === '' ? 'page' : undefined}>{m.docs_title()}</a
 			>
+			<DocSearch onjump={() => window.setTimeout(applySearchHighlight, 60)} />
 			<ul class="flex flex-wrap gap-x-6 gap-y-2 wide:flex-col wide:gap-y-4">
 				{#each data.navigation as group (group.slug)}
 					{@const open = isOpen(group.slug)}
@@ -157,7 +179,7 @@
 				{/if}
 			</header>
 
-			<div class="doc pt-8">
+			<div bind:this={docEl} class="doc pt-8">
 				<!-- eslint-disable-next-line svelte/no-at-html-tags -- 正文是主仓库 docs/user 的 Markdown 在构建时渲染的，不含用户输入 -->
 				{@html data.html}
 

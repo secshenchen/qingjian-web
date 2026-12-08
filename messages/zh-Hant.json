@@ -392,5 +392,6 @@
 	"home_bench_metric_top1": "首選",
 	"home_bench_axis_y_top3": "整句前三率（%，越高越準）",
 	"home_bench_ref_60hz": "16.7 ms · 60 Hz",
-	"home_bench_ref_30ms": "30 ms 感知線"
+	"home_bench_ref_30ms": "30 ms 感知線",
+	"home_bench_method_link": "評測方法說明"
 }

@@ -1,4 +1,7 @@
 <script lang="ts">
+	import { resolve } from '$app/paths';
+	import CaretRightIcon from 'phosphor-svelte/lib/CaretRightIcon';
+	import { localized } from '$lib/i18n';
 	import { m } from '$lib/paraglide/messages';
 
 	type Platform = 'mac' | 'win';
@@ -668,9 +671,19 @@
 		</div>
 	</div>
 
-	<p class="mt-5 text-[12.5px] leading-[1.65] text-muted">
-		{m.home_bench_footnote()}
-	</p>
+	<div class="mt-5 flex flex-wrap items-baseline justify-between gap-x-4 gap-y-2">
+		<p class="min-w-0 flex-1 text-[12.5px] leading-[1.65] text-muted">
+			{m.home_bench_footnote()}
+		</p>
+		<!-- eslint-disable svelte/no-navigation-without-resolve -- 站内链接经 localized()：先 resolve()，再加语言前缀 -->
+		<a
+			class="inline-flex shrink-0 items-center gap-0.5 text-[13px] font-medium text-teal hover:underline"
+			href={localized(resolve('/docs/[...path]', { path: 'input/model-benchmark' }))}
+		>
+			{m.home_bench_method_link()}<CaretRightIcon size={13} />
+		</a>
+		<!-- eslint-enable svelte/no-navigation-without-resolve -->
+	</div>
 </div>
 
 <style>

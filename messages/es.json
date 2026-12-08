@@ -392,5 +392,6 @@
 	"home_bench_metric_top1": "Top-1",
 	"home_bench_axis_y_top3": "Precisión Top-3 de frase (%, más alto es mejor)",
 	"home_bench_ref_60hz": "16.7 ms · 60 Hz",
-	"home_bench_ref_30ms": "Umbral 30 ms"
+	"home_bench_ref_30ms": "Umbral 30 ms",
+	"home_bench_method_link": "Metodología de evaluación"
 }

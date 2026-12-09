@@ -9,7 +9,8 @@
 //
 // 产物（在 .gitignore 里）：src/content/releases.json，以及原样发布给软件内「检查更新」读的
 // static/releases.json 与 static/releases.json.sig（ed25519 分离签名，字节不能动，所以不经 JSON 重排）。
-// 主仓库的 Release 上没有 .sig（0.1.3 及之前）时不发布这两个文件。
+// 新拉到的索引没有 .sig 时，原样沿用现网那一对已签名的文件：下载页照常用新索引，检查更新仍读得到旧的签名索引
+// （只是暂不提示新版本），不会因为一次没签名的发布让已装的青简全部查不到更新；现网也拉不到才不发布。
 // 拉不到时：本地已有上一次的产物就沿用并警告（离线开发），没有就报错（CI 不应该带着旧数据发布）。
 //
 // 本地开发（非 CI）还会把相邻主仓库的 CHANGELOG.md 合进来预览，与 sync-docs 拉本地文档一个道理：
@@ -31,9 +32,10 @@ import { fileURLToPath } from 'node:url';
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const TARGET = join(root, 'src/content/releases.json');
 const PUBLISHED = join(root, 'static/releases.json');
+const LIVE_INDEX = 'https://qingjian.app/releases.json';
 const DEFAULT_URLS = [
 	'https://gitlab.com/qingjian-team/qingjian/-/releases/permalink/latest/downloads/releases.json',
-	'https://qingjian.app/releases.json'
+	LIVE_INDEX
 ];
 
 function log(message) {
@@ -72,16 +74,35 @@ async function download(url) {
 	return Buffer.from(await response.arrayBuffer());
 }
 
-/** 把索引与它的签名原样放进 static/；签名拉不到就两个都不放（没签名的索引软件不认，放了也没用） */
-async function publish(source, bytes) {
+/** 把索引与它的签名原样放进 static/ */
+function writePublished(bytes, signature) {
+	mkdirSync(dirname(PUBLISHED), { recursive: true });
+	writeFileSync(PUBLISHED, bytes);
+	writeFileSync(`${PUBLISHED}.sig`, signature);
+}
+
+/** 新索引没签名时沿用现网已签名的那一对（没签名的索引软件不认，放了反而让检查更新失效） */
+async function publishLive(reason) {
+	log(`新的 releases.json 没有签名（${reason}），沿用现网已签名的 releases.json 与 .sig`);
 	try {
-		const signature = await download(`${source}.sig`);
-		writeFileSync(PUBLISHED, bytes);
-		writeFileSync(`${PUBLISHED}.sig`, signature);
-		log('static/releases.json 与 .sig 已就位（软件内检查更新读它）');
+		writePublished(await download(LIVE_INDEX), await download(`${LIVE_INDEX}.sig`));
+		log('static/releases.json 与 .sig 已就位（现网签名版，检查更新暂不提示新版本）');
 	} catch (error) {
-		log(`没有拉到 releases.json.sig（${error.message}），不发布 static/releases.json`);
+		log(`现网的签名索引也拉不到（${error.message}），不发布 static/releases.json`);
 	}
+}
+
+/** 把索引与它的签名原样放进 static/；签名拉不到就退回现网的签名索引 */
+async function publish(source, bytes) {
+	let signature;
+	try {
+		signature = await download(`${source}.sig`);
+	} catch (error) {
+		await publishLive(error.message);
+		return;
+	}
+	writePublished(bytes, signature);
+	log('static/releases.json 与 .sig 已就位（软件内检查更新读它）');
 }
 
 const override = process.env.QINGJIAN_RELEASES_SOURCE;
@@ -121,8 +142,9 @@ if (
 			validate(JSON.parse(readFileSync(path, 'utf8')));
 			copyFileSync(path, TARGET);
 			if (existsSync(`${path}.sig`)) {
-				copyFileSync(path, PUBLISHED);
-				copyFileSync(`${path}.sig`, `${PUBLISHED}.sig`);
+				writePublished(readFileSync(path), readFileSync(`${path}.sig`));
+			} else {
+				await publishLive(`${path}.sig 不存在`);
 			}
 		}
 	} catch (error) {

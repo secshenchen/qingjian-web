@@ -144,6 +144,7 @@
 	"theme_install_a": "解压后把",
 	"theme_install_b": "文件夹放进数据目录的",
 	"theme_install_c": "里，在「设置 → 候选窗口 → 主题」中选它。",
+	"theme_install_qjt": "下载后在青简「设置 → 外观」点击「导入主题…」，选中 .qjt 文件即可启用。",
 	"theme_builtin_note": "青简自带这个主题，在「设置 → 候选窗口 → 主题」中选「{name}」即可，不用下载。",
 	"theme_author": "作者",
 	"theme_version": "版本",

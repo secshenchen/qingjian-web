@@ -13,7 +13,7 @@
 // 产物（都在 .gitignore 里）：
 //   src/content/themes.json            主题列表（themes/ 与 examples/ 下的全部主题）
 //   src/content/themes/<id>.md         各主题的 README
-//   static/themes-assets/<id>/         preview/ 下的截图与 <id>.zip（主题文件夹，不含 preview/）
+//   static/themes-assets/<id>/         preview/ 下的截图与 <id>.qjt（ZIP 格式的主题包，不含 preview/）
 // 读不进来的主题跳过并警告；规则由主题仓库的 tools/check.py 把关，这里不重复校验。
 
 import {
@@ -187,7 +187,7 @@ function readTheme(dir, example) {
 	const assets = join(ASSETS_DIR, id);
 	mkdirSync(assets, { recursive: true });
 	for (const name of previews) cpSync(join(previewDir, name), join(assets, name));
-	writeFileSync(join(assets, `${id}.zip`), zip(themeFiles(dir, id)));
+	if (!example) writeFileSync(join(assets, `${id}.qjt`), zip(themeFiles(dir, id)));
 	const readme = join(dir, 'README.md');
 	if (existsSync(readme)) cpSync(readme, join(README_DIR, `${id}.md`));
 
@@ -205,7 +205,7 @@ function readTheme(dir, example) {
 		example,
 		cover: previews.includes('cover.png') ? `${base}/cover.png` : null,
 		screenshots: screenshots.map((name) => ({ src: `${base}/${name}`, name })),
-		download: example ? null : `${base}/${id}.zip`,
+		download: example ? null : `${base}/${id}.qjt`,
 		source: `${BROWSE}/${folder}/${id}`
 	};
 }

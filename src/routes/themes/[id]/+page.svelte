@@ -111,14 +111,12 @@
 		<aside class="desk:sticky desk:top-[92px] desk:self-start">
 			<div class="rounded-[22px] bg-band p-7">
 				{#if theme.download}
-					<Button href={theme.download} download class="w-full">
+					<Button href={theme.download} download={`${theme.id}.qjt`} class="w-full">
 						<DownloadSimpleIcon size={17} />
 						{m.theme_download()}
 					</Button>
 					<p class="mt-4 text-[13px] leading-[1.7] text-muted">
-						{m.theme_install_a()} <code>{theme.id}</code>
-						{m.theme_install_b()} <code>themes</code>
-						{m.theme_install_c()}
+						{m.theme_install_qjt()}
 					</p>
 				{:else}
 					<p class="text-[14px] leading-[1.7] text-muted">

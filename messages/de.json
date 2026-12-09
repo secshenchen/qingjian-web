@@ -144,6 +144,7 @@
 	"theme_install_a": "Entpacken, den Ordner",
 	"theme_install_b": "in den Ordner",
 	"theme_install_c": "im Datenordner legen und unter 设置 → 候选窗口 → 主题 (Einstellungen → Kandidatenfenster → Design) auswählen.",
+	"theme_install_qjt": "Öffnen Sie nach dem Herunterladen in Qingjian „Einstellungen → Erscheinungsbild“, klicken Sie auf „Design importieren…“ und wählen Sie die .qjt-Datei aus.",
 	"theme_builtin_note": "Dieses Design ist in Qingjian enthalten. Wähle einfach „{name}“ unter 设置 → 候选窗口 → 主题 (Einstellungen → Kandidatenfenster → Design); kein Download nötig.",
 	"theme_author": "Autor",
 	"theme_version": "Version",

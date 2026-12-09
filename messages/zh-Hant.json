@@ -144,6 +144,7 @@
 	"theme_install_a": "解壓縮後把",
 	"theme_install_b": "資料夾放進資料目錄的",
 	"theme_install_c": "裡，再到「設置 → 候選窗口 → 主題」選它。",
+	"theme_install_qjt": "下載後在青簡「設定 → 外觀」點擊「匯入主題…」，選取 .qjt 檔案即可啟用。",
 	"theme_builtin_note": "青簡內建這個主題，到「設置 → 候選窗口 → 主題」選「{name}」就好，不用下載。",
 	"theme_author": "作者",
 	"theme_version": "版本",

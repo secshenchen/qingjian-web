@@ -144,6 +144,7 @@
 	"theme_install_a": "Giải nén rồi đặt thư mục",
 	"theme_install_b": "vào thư mục",
 	"theme_install_c": "trong thư mục dữ liệu, sau đó chọn nó ở 设置 → 候选窗口 → 主题 (Cài đặt → Cửa sổ gợi ý → Giao diện).",
+	"theme_install_qjt": "Sau khi tải về, mở «Cài đặt → Giao diện» trong Qingjian, nhấn «Nhập chủ đề…» và chọn tệp .qjt.",
 	"theme_builtin_note": "Giao diện này có sẵn trong Qingjian, chỉ cần chọn «{name}» ở 设置 → 候选窗口 → 主题 (Cài đặt → Cửa sổ gợi ý → Giao diện), không cần tải về.",
 	"theme_author": "Tác giả",
 	"theme_version": "Phiên bản",

@@ -144,6 +144,7 @@
 	"theme_install_a": "Descomprímelo, pon la carpeta",
 	"theme_install_b": "dentro de",
 	"theme_install_c": "en tu carpeta de datos y elígelo en 设置 → 候选窗口 → 主题 (Ajustes → Ventana de candidatos → Tema).",
+	"theme_install_qjt": "Tras descargar, abre «Ajustes → Apariencia» en Qingjian, haz clic en «Importar tema…» y selecciona el archivo .qjt.",
 	"theme_builtin_note": "Este tema viene con Qingjian. Solo tienes que elegir «{name}» en 设置 → 候选窗口 → 主题 (Ajustes → Ventana de candidatos → Tema); no hace falta descargarlo.",
 	"theme_author": "Autor",
 	"theme_version": "Versión",

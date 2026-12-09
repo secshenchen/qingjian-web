@@ -144,6 +144,7 @@
 	"theme_install_a": "Unzip it, put the",
 	"theme_install_b": "folder into",
 	"theme_install_c": "inside your data folder, then pick it under 设置 → 候选窗口 → 主题 (Settings → Candidate window → Theme).",
+	"theme_install_qjt": "After downloading, open Settings → Appearance in Qingjian, click “Import theme…”, and select the .qjt file.",
 	"theme_builtin_note": "This theme ships with Qingjian. Just pick \"{name}\" under 设置 → 候选窗口 → 主题 (Settings → Candidate window → Theme); no download needed.",
 	"theme_author": "Author",
 	"theme_version": "Version",

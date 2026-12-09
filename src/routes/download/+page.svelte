@@ -191,14 +191,16 @@
 		</header>
 		<ReleaseHighlights notes={featuredGroup.notes} />
 		<div class="mt-16 flex flex-wrap gap-x-6 gap-y-2 text-[15px]">
-			<a
-				class="inline-flex items-center gap-1 text-teal hover:underline"
-				href={featuredBuild?.pageUrl}
-				target="_blank"
-				rel="noopener"
-			>
-				{m.dl_view_on_github()}<ArrowSquareOutIcon size={14} />
-			</a>
+			{#if featuredBuild?.gitlabPageUrl}
+				<a
+					class="inline-flex items-center gap-1 text-teal hover:underline"
+					href={featuredBuild.gitlabPageUrl}
+					target="_blank"
+					rel="noopener"
+				>
+					{m.dl_view_on_gitlab()}<ArrowSquareOutIcon size={14} />
+				</a>
+			{/if}
 			<a
 				class="inline-flex items-center gap-1 text-teal hover:underline"
 				href={featuredBuild?.giteePageUrl}
@@ -206,6 +208,14 @@
 				rel="noopener"
 			>
 				{m.dl_view_on_gitee()}<ArrowSquareOutIcon size={14} />
+			</a>
+			<a
+				class="inline-flex items-center gap-1 text-muted hover:text-ink hover:underline"
+				href={featuredBuild?.pageUrl}
+				target="_blank"
+				rel="noopener"
+			>
+				{m.dl_view_on_github()}<ArrowSquareOutIcon size={14} />
 			</a>
 		</div>
 	</div>

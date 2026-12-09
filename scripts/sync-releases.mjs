@@ -1,8 +1,8 @@
 // 把主仓库发版时生成的 releases.json（版本、更新日志、各平台安装包地址与 sha256）拉到本地，供下载页渲染。
 //
 // 来源：
-//   QINGJIAN_RELEASES_SOURCE  一个 URL 或本地文件路径；缺省是主仓库最新 Release 上的
-//                             https://github.com/qingjian-team/qingjian/releases/latest/download/releases.json
+//   QINGJIAN_RELEASES_SOURCE  一个 URL 或本地文件路径；缺省先拉 GitLab 最新 Release 上的 releases.json，
+//                             GitLab 暂缺时回退现网 https://qingjian.app/releases.json（GitHub 恢复前暂走 GitLab）
 //
 // 下载优先用 curl（会走 shell 的 https_proxy，超时 20 秒），没有 curl 再用 Node 的 fetch（不认代理环境变量）。
 // 本地开发（非 CI）时，一小时内拉过就直接用本地文件，不每次联网。
@@ -31,8 +31,10 @@ import { fileURLToPath } from 'node:url';
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const TARGET = join(root, 'src/content/releases.json');
 const PUBLISHED = join(root, 'static/releases.json');
-const DEFAULT_URL =
-	'https://github.com/qingjian-team/qingjian/releases/latest/download/releases.json';
+const DEFAULT_URLS = [
+	'https://gitlab.com/qingjian-team/qingjian/-/releases/permalink/latest/downloads/releases.json',
+	'https://qingjian.app/releases.json'
+];
 
 function log(message) {
 	console.log(`[sync-releases] ${message}`);
@@ -82,9 +84,10 @@ async function publish(source, bytes) {
 	}
 }
 
-const source = process.env.QINGJIAN_RELEASES_SOURCE ?? DEFAULT_URL;
+const override = process.env.QINGJIAN_RELEASES_SOURCE;
+const sources = override ? [override] : DEFAULT_URLS;
 mkdirSync(dirname(TARGET), { recursive: true });
-const isUrl = /^https?:\/\//.test(source);
+const isUrl = /^https?:\/\//.test(sources[0]);
 if (
 	isUrl &&
 	!process.env.CI &&
@@ -95,13 +98,25 @@ if (
 } else {
 	try {
 		if (isUrl) {
-			log(`从 ${source} 拉取`);
-			const bytes = await download(source);
-			validate(JSON.parse(bytes.toString('utf8')));
-			writeFileSync(TARGET, bytes);
-			await publish(source, bytes);
+			let loaded = null;
+			let lastError = null;
+			for (const url of sources) {
+				try {
+					log(`从 ${url} 拉取`);
+					const bytes = await download(url);
+					validate(JSON.parse(bytes.toString('utf8')));
+					loaded = { url, bytes };
+					break;
+				} catch (error) {
+					lastError = error;
+					log(`从 ${url} 拉取失败（${error.message}）`);
+				}
+			}
+			if (!loaded) throw lastError ?? new Error('releases.json 拉取失败');
+			writeFileSync(TARGET, loaded.bytes);
+			await publish(loaded.url, loaded.bytes);
 		} else {
-			const path = resolve(root, source);
+			const path = resolve(root, sources[0]);
 			log(`从本地文件读取 ${path}`);
 			validate(JSON.parse(readFileSync(path, 'utf8')));
 			copyFileSync(path, TARGET);

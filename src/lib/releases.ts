@@ -93,6 +93,8 @@ export type Release = {
 	tag: string;
 	/** GitHub Release 页面，看原文说明、校验和与构建信息 */
 	pageUrl: string;
+	/** GitLab 上同名的发行版页面（0.4.0 起在 GitLab 同步发版） */
+	gitlabPageUrl: string;
 	/** Gitee 上同名的发行版页面（只放安装包，不带更新日志） */
 	giteePageUrl: string;
 	/** 这条构建的平台：共用一个 GitHub Release 的多个平台在这里拆成各自一条，下游按平台取用不用区分新旧发布方式 */
@@ -117,8 +119,10 @@ export type ReleaseGroup = {
 	preview: boolean;
 };
 
-/** Gitee 上的镜像仓库，与 GitHub 同名；发版时在同名标签下建发行版 */
+/** Gitee / GitLab 上的镜像与托管仓库，与 GitHub 同名；0.4.0 起在 GitLab 同名标签下托管安装包 */
 const GITEE_REPO = `https://gitee.com/${feed.repository}`;
+const GITLAB_REPO = `https://gitlab.com/${feed.repository}`;
+const GITLAB_MIN_VERSION = '0.4.0';
 
 /**
  * 数据来自主仓库发版时生成的 releases.json（`scripts/sync-releases.mjs` 在构建前拉到 src/content/），
@@ -126,6 +130,9 @@ const GITEE_REPO = `https://gitee.com/${feed.repository}`;
  */
 export const releases: Release[] = feed.releases
 	.flatMap((release): Release[] => {
+		const preview = (release as { preview?: boolean }).preview === true;
+		const rawTag = preview ? '' : (tagOfAssetUrl(release.assets[0]?.url) ?? `v${release.version}`);
+		const onGitlab = !preview && compareVersions(release.version, GITLAB_MIN_VERSION) >= 0;
 		const assets: Asset[] = release.assets.flatMap((asset) =>
 			isPlatformId(asset.platform)
 				? [
@@ -134,15 +141,18 @@ export const releases: Release[] = feed.releases
 							arch: asset.arch,
 							cpu: archOfFile(asset.file),
 							file: asset.file,
-							url: asset.url,
+							// GitHub 组织申诉恢复前，0.4.0+ 的页面下载直链改走 GitLab Release（不动 static/releases.json 原签名文件）
+							url:
+								onGitlab && asset.url.startsWith('https://github.com/')
+									? `${GITLAB_REPO}/-/releases/${encodeURIComponent(rawTag)}/downloads/${encodeURIComponent(asset.file)}`
+									: asset.url,
 							size: asset.size,
 							sha256: asset.sha256
 						}
 					]
 				: []
 		);
-		const preview = (release as { preview?: boolean }).preview === true;
-		const tag = preview ? '' : (tagOfAssetUrl(assets[0]?.url) ?? `v${release.version}`);
+		const tag = rawTag;
 		const mirrors = (release as { mirrors?: Mirror[] }).mirrors ?? [];
 		const base = {
 			version: release.version,
@@ -154,6 +164,7 @@ export const releases: Release[] = feed.releases
 			builtAt: release.built_at,
 			tag,
 			pageUrl: preview ? '' : `https://github.com/${feed.repository}/releases/tag/${tag}`,
+			gitlabPageUrl: onGitlab ? `${GITLAB_REPO}/-/releases/${encodeURIComponent(tag)}` : '',
 			giteePageUrl: preview ? '' : `${GITEE_REPO}/releases/tag/${tag}`,
 			preview
 		};
@@ -344,10 +355,11 @@ export function formatBuiltAt(iso: string): string {
 	return iso ? `${iso.slice(0, 10)} ${iso.slice(11, 16)} UTC` : '';
 }
 
-/** 安装包地址形如 …/releases/download/<tag>/<file>，标签就在中间那段 */
+/** 安装包地址形如 GitHub `…/releases/download/<tag>/<file>` 或 GitLab `…/-/releases/<tag>/downloads/<file>`，标签就在中间那段 */
 function tagOfAssetUrl(url: string | undefined): string | null {
-	const m = url?.match(/\/releases\/download\/([^/]+)\//);
-	return m ? decodeURIComponent(m[1]) : null;
+	const match = url?.match(/\/releases\/(?:download\/([^/]+)\/|([^/]+)\/downloads\/)/);
+	const raw = match?.[1] ?? match?.[2];
+	return raw ? decodeURIComponent(raw) : null;
 }
 
 /** 语义化版本比较：主次修订按数字，带预发布后缀的排在同号正式版之前 */

@@ -7,10 +7,10 @@
 //   4. 都没有就从 git 拉。
 //
 // 从 git 拉是稀疏浅克隆，只取 docs/user：
-//   QINGJIAN_DOCS_REPO   仓库地址，缺省 https://github.com/qingjian-team/qingjian.git
+//   QINGJIAN_DOCS_REPO   仓库地址，缺省 https://gitlab.com/qingjian-team/qingjian.git（GitHub 组织申诉恢复前暂走 GitLab）
 //   QINGJIAN_DOCS_REF    分支、标签或提交号；缺省是 src/content/upstream.json 里记的主仓库提交（主仓库发版 workflow
 //                        写进来的，文档只随发版更新），没有就 main
-//   GITHUB_TOKEN         构建共用的只读令牌，有就用；主仓库公开，没有也能拉
+//   GITLAB_TOKEN / GITHUB_TOKEN  对应托管平台的只读令牌，有就用；主仓库公开，没有也能拉
 //
 // 产物（都在 .gitignore 里）：
 //   src/content/docs/     所有 .md，目录结构原样（各语言译本在 i18n/<语言>/ 下）
@@ -69,14 +69,15 @@ function upstreamDocsRef() {
 
 /** 稀疏浅克隆主仓库，只取 docs/user，返回那个目录的路径（临时目录，用完删） */
 function cloneDocs() {
-	const repo = process.env.QINGJIAN_DOCS_REPO ?? 'https://github.com/qingjian-team/qingjian.git';
+	const repo = process.env.QINGJIAN_DOCS_REPO ?? 'https://gitlab.com/qingjian-team/qingjian.git';
 	const ref = process.env.QINGJIAN_DOCS_REF ?? upstreamDocsRef() ?? 'main';
-	const token = process.env.GITHUB_TOKEN;
-	// 令牌塞进 URL 只在这个子进程里出现，日志里只打印去掉令牌的地址
-	const url =
-		token && repo.startsWith('https://')
-			? repo.replace('https://', `https://x-access-token:${token}@`)
-			: repo;
+	// 令牌按域名匹配，避免构建环境残留的 GITHUB_TOKEN 误带到 GitLab 触发 401；日志只打印去掉令牌的地址
+	let url = repo;
+	if (repo.startsWith('https://github.com/') && process.env.GITHUB_TOKEN) {
+		url = repo.replace('https://', `https://x-access-token:${process.env.GITHUB_TOKEN}@`);
+	} else if (repo.startsWith('https://gitlab.com/') && process.env.GITLAB_TOKEN) {
+		url = repo.replace('https://', `https://oauth2:${process.env.GITLAB_TOKEN}@`);
+	}
 	const tmp = mkdtempSync(join(tmpdir(), 'qingjian-docs-'));
 	log(`从 git 拉取 ${repo}@${ref} 的 ${DOCS_SUBDIR}`);
 	const git = (args, cwd = tmp) =>

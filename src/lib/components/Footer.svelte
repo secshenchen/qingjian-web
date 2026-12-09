@@ -13,8 +13,9 @@
 
 	/** 社区链接。X 账号还没开，先不列 */
 	const community = [
-		{ label: 'GitHub', href: 'https://github.com/qingjian-team' },
-		{ label: 'Gitee', href: 'https://gitee.com/qingjian-team' }
+		{ label: 'GitLab', href: 'https://gitlab.com/qingjian-team' },
+		{ label: 'Gitee', href: 'https://gitee.com/qingjian-team' },
+		{ label: 'GitHub', href: 'https://github.com/qingjian-team' }
 	];
 </script>
 

@@ -7,7 +7,7 @@
 //   4. 都没有就从 git 拉。
 //
 // 从 git 拉是浅克隆：
-//   QINGJIAN_THEMES_REPO   仓库地址，缺省 https://github.com/qingjian-team/qingjian-themes.git
+//   QINGJIAN_THEMES_REPO   仓库地址，缺省 https://gitlab.com/qingjian-team/qingjian-themes.git（GitHub 恢复前暂走 GitLab）
 //   QINGJIAN_THEMES_REF    分支或标签，缺省 main
 //
 // 产物（都在 .gitignore 里）：
@@ -39,10 +39,10 @@ const README_DIR = join(root, 'src/content/themes');
 const ASSETS_DIR = join(root, 'static/themes-assets');
 const LOCAL_SIBLING = resolve(root, '..', 'qingjian-themes');
 const REPO =
-	process.env.QINGJIAN_THEMES_REPO ?? 'https://github.com/qingjian-team/qingjian-themes.git';
+	process.env.QINGJIAN_THEMES_REPO ?? 'https://gitlab.com/qingjian-team/qingjian-themes.git';
 const REF = process.env.QINGJIAN_THEMES_REF ?? 'main';
-/** 详情页「查看源文件」链到 GitHub 上的这个分支 */
-const BROWSE = 'https://github.com/qingjian-team/qingjian-themes/tree/main';
+/** 详情页「查看源文件」链到 GitLab 上的这个分支（GitHub 恢复前暂走 GitLab） */
+const BROWSE = 'https://gitlab.com/qingjian-team/qingjian-themes/-/tree/main';
 
 function log(message) {
 	console.log(`[sync-themes] ${message}`);

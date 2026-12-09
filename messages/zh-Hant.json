@@ -67,6 +67,8 @@
 	"dl_view_on_github": "在 GitHub 上查看這一版",
 	"dl_view_on_gitlab": "在 GitLab 上查看這一版",
 	"dl_view_on_gitee": "在 Gitee 上查看這一版",
+	"dl_gitlab_release": "GitLab 發行版",
+	"dl_gitee_release": "Gitee 發行版",
 	"dl_whats_new": "本版更新",
 	"dl_highlights": "重點更新",
 	"dl_improvements": "新功能與改進",

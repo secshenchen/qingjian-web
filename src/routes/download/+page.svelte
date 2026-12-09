@@ -144,6 +144,26 @@
 		<a class="inline-flex items-center gap-1 text-teal hover:underline" href="#platforms">
 			{m.dl_other_platforms()}<CaretRightIcon size={14} />
 		</a>
+		{#if heroRelease.gitlabPageUrl}
+			<a
+				class="inline-flex items-center gap-1 text-teal hover:underline"
+				href={heroRelease.gitlabPageUrl}
+				target="_blank"
+				rel="noopener"
+			>
+				{m.dl_gitlab_release()}<ArrowSquareOutIcon size={14} />
+			</a>
+		{/if}
+		{#if heroRelease.giteePageUrl}
+			<a
+				class="inline-flex items-center gap-1 text-teal hover:underline"
+				href={heroRelease.giteePageUrl}
+				target="_blank"
+				rel="noopener"
+			>
+				{m.dl_gitee_release()}<ArrowSquareOutIcon size={14} />
+			</a>
+		{/if}
 	</div>
 </section>
 

@@ -67,6 +67,8 @@
 	"dl_view_on_github": "Diese Version auf GitHub ansehen",
 	"dl_view_on_gitlab": "Dieses Release auf GitLab ansehen",
 	"dl_view_on_gitee": "Diese Version auf Gitee ansehen",
+	"dl_gitlab_release": "GitLab-Release",
+	"dl_gitee_release": "Gitee-Release",
 	"dl_whats_new": "Neu in dieser Version",
 	"dl_highlights": "Highlight",
 	"dl_improvements": "Neue Funktionen und Verbesserungen",

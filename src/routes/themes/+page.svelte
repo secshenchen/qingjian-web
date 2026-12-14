@@ -5,7 +5,7 @@
 	import Seo from '$lib/components/Seo.svelte';
 	import { localized } from '$lib/i18n';
 	import { m } from '$lib/paraglide/messages';
-	import { themes } from '$lib/themes';
+	import { needsUnreleased, themes } from '$lib/themes';
 
 	const CONTRIBUTE = 'https://github.com/qingjian-team/qingjian-themes#提交主题';
 </script>
@@ -51,6 +51,11 @@
 										<span
 											class="rounded-full bg-white px-2.5 py-0.5 text-[12px] font-medium text-teal"
 											>{m.themes_builtin()}</span
+										>
+									{:else if theme.minQingjian && needsUnreleased(theme)}
+										<span
+											class="rounded-full bg-white px-2.5 py-0.5 text-[12px] font-medium text-muted"
+											>{m.themes_needs_version({ version: theme.minQingjian })}</span
 										>
 									{/if}
 									<CaretRightIcon

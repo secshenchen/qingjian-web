@@ -131,6 +131,10 @@
 					<dd>{theme.author}</dd>
 					<dt class="text-muted">{m.theme_version()}</dt>
 					<dd>{theme.version}</dd>
+					{#if theme.minQingjian}
+						<dt class="text-muted">{m.theme_requires()}</dt>
+						<dd>{m.theme_requires_value({ version: theme.minQingjian })}</dd>
+					{/if}
 					<dt class="text-muted">{m.theme_appearance()}</dt>
 					<dd>{appearanceLabel(theme.appearance)}</dd>
 					<dt class="text-muted">{m.theme_license()}</dt>

@@ -1,4 +1,5 @@
 import { m } from '$lib/paraglide/messages';
+import { compareVersions, latest } from '$lib/releases';
 import index from '../content/themes.json';
 
 /**
@@ -28,6 +29,9 @@ export type ThemeEntry = {
 
 	version: string;
 
+	/** 能正确显示这个主题的最低青简版本（主题的 meta.min_qingjian）；null 是没要求 */
+	minQingjian: string | null;
+
 	tags: string[];
 
 	/** 锁定的外观；null 是浅色深色都有 */
@@ -50,6 +54,11 @@ export type ThemeEntry = {
 export const themes: ThemeEntry[] = (index as ThemeEntry[]).toSorted(
 	(a, b) => Number(a.example) - Number(b.example) || a.name.localeCompare(b.name, 'zh')
 );
+
+/** 主题要求的青简版本还没发布：现在能下到的青简导入后可能显示不出来 */
+export function needsUnreleased(theme: ThemeEntry): boolean {
+	return theme.minQingjian !== null && compareVersions(theme.minQingjian, latest.version) > 0;
+}
 
 export function findTheme(id: string): ThemeEntry | undefined {
 	return themes.find((theme) => theme.id === id);

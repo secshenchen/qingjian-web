@@ -200,6 +200,7 @@ function readTheme(dir, example) {
 		license: meta.license ?? '',
 		description: meta.description ?? '',
 		version: meta.version ?? '',
+		minQingjian: typeof meta.min_qingjian === 'string' ? meta.min_qingjian : null,
 		tags: Array.isArray(meta.tags) ? meta.tags : [],
 		appearance: meta.appearance ?? null,
 		example,

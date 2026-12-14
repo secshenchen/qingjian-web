@@ -359,7 +359,7 @@ function tagOfAssetUrl(url: string | undefined): string | null {
 }
 
 /** 语义化版本比较：主次修订按数字，带预发布后缀的排在同号正式版之前 */
-function compareVersions(a: string, b: string): number {
+export function compareVersions(a: string, b: string): number {
 	const [ca, pa] = a.split('-', 2);
 	const [cb, pb] = b.split('-', 2);
 	const na = ca.split('.').map(Number);

@@ -1,6 +1,6 @@
 <script lang="ts">
 	import ListIcon from 'phosphor-svelte/lib/ListIcon';
-	import { siGitlab } from 'simple-icons';
+	import { siGithub } from 'simple-icons';
 	import { resolve } from '$app/paths';
 	import { page } from '$app/state';
 	import Brand from './Brand.svelte';
@@ -37,20 +37,20 @@
 				/>
 			{/each}
 			<LanguageMenu onpick={() => (menu = false)} />
-			<!-- eslint-disable-next-line svelte/no-navigation-without-resolve -- 外部链接（GitHub 申诉恢复前暂指 GitLab） -->
+			<!-- eslint-disable-next-line svelte/no-navigation-without-resolve -- 外部链接 -->
 			<a
 				class="flex items-center gap-1.5 text-ink/70 transition-colors hover:text-ink"
-				href="https://gitlab.com/qingjian-team/qingjian"
+				href="https://github.com/qingjian-team/qingjian"
 				target="_blank"
 				rel="noopener"
-				aria-label={m.nav_gitlab_label()}
+				aria-label={m.nav_github_label()}
 				onclick={() => (menu = false)}
 			>
-				<!-- GitLab 官方标志，取自 Simple Icons（CC0） -->
+				<!-- GitHub 官方标志，取自 Simple Icons（CC0） -->
 				<svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
-					<path d={siGitlab.path} />
+					<path d={siGithub.path} />
 				</svg>
-				<span class="desk:hidden">GitLab</span>
+				<span class="desk:hidden">GitHub</span>
 			</a>
 		</nav>
 	</div>

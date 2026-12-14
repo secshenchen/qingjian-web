@@ -119,7 +119,7 @@ export type ReleaseGroup = {
 	preview: boolean;
 };
 
-/** Gitee / GitLab 上的镜像与托管仓库，与 GitHub 同名；0.4.0 起在 GitLab 同名标签下托管安装包 */
+/** Gitee / GitLab 上的镜像仓库，与 GitHub 同名；0.4.0 起 GitLab 同名标签下也有一份安装包 */
 const GITEE_REPO = `https://gitee.com/${feed.repository}`;
 const GITLAB_REPO = `https://gitlab.com/${feed.repository}`;
 const GITLAB_MIN_VERSION = '0.4.0';
@@ -141,11 +141,7 @@ export const releases: Release[] = feed.releases
 							arch: asset.arch,
 							cpu: archOfFile(asset.file),
 							file: asset.file,
-							// GitHub 组织申诉恢复前，0.4.0+ 的页面下载直链改走 GitLab Release（不动 static/releases.json 原签名文件）
-							url:
-								onGitlab && asset.url.startsWith('https://github.com/')
-									? `${GITLAB_REPO}/-/releases/${encodeURIComponent(rawTag)}/downloads/${encodeURIComponent(asset.file)}`
-									: asset.url,
+							url: asset.url,
 							size: asset.size,
 							sha256: asset.sha256
 						}

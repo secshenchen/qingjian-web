@@ -104,6 +104,14 @@
 									>{/if}
 								<span>·</span>
 								<!-- eslint-disable svelte/no-navigation-without-resolve -- 外部链接 -->
+								<a
+									class="inline-flex items-center gap-1 text-teal hover:underline"
+									href={build.pageUrl}
+									target="_blank"
+									rel="noopener"
+								>
+									GitHub Release <ArrowSquareOutIcon size={13} />
+								</a>
 								{#if build.gitlabPageUrl}
 									<a
 										class="inline-flex items-center gap-1 text-teal hover:underline"
@@ -121,14 +129,6 @@
 									rel="noopener"
 								>
 									Gitee <ArrowSquareOutIcon size={13} />
-								</a>
-								<a
-									class="inline-flex items-center gap-1 text-teal hover:underline"
-									href={build.pageUrl}
-									target="_blank"
-									rel="noopener"
-								>
-									GitHub Release <ArrowSquareOutIcon size={13} />
 								</a>
 								<!-- eslint-enable svelte/no-navigation-without-resolve -->
 							</li>

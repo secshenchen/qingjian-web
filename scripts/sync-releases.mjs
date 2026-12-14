@@ -1,8 +1,8 @@
 // 把主仓库发版时生成的 releases.json（版本、更新日志、各平台安装包地址与 sha256）拉到本地，供下载页渲染。
 //
 // 来源：
-//   QINGJIAN_RELEASES_SOURCE  一个 URL 或本地文件路径；缺省先拉 GitLab 最新 Release 上的 releases.json，
-//                             GitLab 暂缺时回退现网 https://qingjian.app/releases.json（GitHub 恢复前暂走 GitLab）
+//   QINGJIAN_RELEASES_SOURCE  一个 URL 或本地文件路径；缺省按顺序试 GitHub 最新 Release、GitLab 最新 Release
+//                             上的 releases.json，都拉不到再用现网 https://qingjian.app/releases.json
 //
 // 下载优先用 curl（会走 shell 的 https_proxy，超时 20 秒），没有 curl 再用 Node 的 fetch（不认代理环境变量）。
 // 本地开发（非 CI）时，一小时内拉过就直接用本地文件，不每次联网。
@@ -34,6 +34,7 @@ const TARGET = join(root, 'src/content/releases.json');
 const PUBLISHED = join(root, 'static/releases.json');
 const LIVE_INDEX = 'https://qingjian.app/releases.json';
 const DEFAULT_URLS = [
+	'https://github.com/qingjian-team/qingjian/releases/latest/download/releases.json',
 	'https://gitlab.com/qingjian-team/qingjian/-/releases/permalink/latest/downloads/releases.json',
 	LIVE_INDEX
 ];

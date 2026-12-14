@@ -4,7 +4,6 @@
 	import Footer from '$lib/components/Footer.svelte';
 	import Header from '$lib/components/Header.svelte';
 	import LanguageBanner from '$lib/components/LanguageBanner.svelte';
-	import NoticeBanner from '$lib/components/NoticeBanner.svelte';
 	import { ogLocales } from '$lib/i18n';
 	import { m } from '$lib/paraglide/messages';
 	import { getLocale } from '$lib/paraglide/runtime';
@@ -53,7 +52,6 @@
 </svelte:head>
 
 <div class="relative isolate flex min-h-screen flex-col">
-	<NoticeBanner />
 	<LanguageBanner />
 	<Header />
 
